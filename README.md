@@ -9,7 +9,7 @@
 
 - raw-react/samples/ 保留原始 JSX 以及 meta.json。main.jsx 只负责挂载，未纳入基础样本。
 - projects/ 保留前端项目运行所需源码、样式、入口、依赖清单、锁文件及许可证，不包含上游部署脚本。ToDoList 项目根为 projects/React-ToDoList/reactjs-todolist，计算器为 projects/calculator-in-react。使用副本运行 npm ci 和 npm run dev。待办应用图标与字体使用 CDN。
-- [annotations/](annotations/README.md) 提供 7 份 JSX 标注与 2 份外置样式标注，按论文第 3.2 节组织。由 AI 结合源码与语法分析完成，未经过独立人工复核。六类关系的统计见 [dataset-summary.json](dataset-summary.json)。
+- [annotations/](annotations/README.md) 提供 7 份 JSX 标注与 2 份外置样式标注，按论文第 3.2 节组织。标注已通过程序一致性校验，尚未经过独立人工复核。六类关系的统计见 [dataset-summary.json](dataset-summary.json)。
 - decomponentized/ 提供用于候选排序的单调用位置内联样本。不要将答案边界或原子组件信息发送给模型。
 
 ## 复现与检查

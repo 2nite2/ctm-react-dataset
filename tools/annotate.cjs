@@ -9,7 +9,7 @@ const inputs=json('selected-files.json'), cases=json('decomponentized/manifest.j
 const crypto=require('crypto')
 const counter=(obj,k)=>obj[k]=(obj[k]||0)+1
 const totals={nodes:0,edges:0,anchors:0,resources:0,relations:0},byType={},bySample={}
-const status='ai-source-reviewed'
+const status='programmatically-annotated'
 const mkdir=p=>fs.mkdirSync(p,{recursive:true})
 mkdir('annotations/samples'); mkdir('annotations/styles')
 function point(s,i){return {line:s.slice(0,i).split('\n').length,column:i-s.lastIndexOf('\n',i-1),offset:i}}

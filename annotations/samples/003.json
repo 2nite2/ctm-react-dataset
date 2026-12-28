@@ -788,6 +788,6 @@
       "property": "todos"
     }
   ],
-  "annotationStatus": "ai-source-reviewed",
+  "annotationStatus": "programmatically-annotated",
   "styleContext": "annotations/styles/todo.json"
 }

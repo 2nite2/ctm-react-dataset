@@ -1,6 +1,6 @@
 # React 参考标注
 
-对应论文第三章第 3.2 节。标注范围为 selected-files.json 固定的 7 个原始组件和项目实际引入的 2 份 CSS。4 个去组件化文件另有候选边界，未重复计入。ai-source-reviewed 表示由 AI 对照源码制定逐文件规则，结合 Babel 解析和程序校验完成，未经过独立人工复核。
+对应论文第三章第 3.2 节。标注范围为 selected-files.json 固定的 7 个原始组件和项目实际引入的 2 份 CSS。4 个去组件化文件另有候选边界，未重复计入。标注依据源码和逐文件规则生成，使用 Babel 解析 JSX。annotationStatus 取值为 programmatically-annotated，表示程序标注，尚未经过独立人工复核。
 
 ## 结构与定位
 

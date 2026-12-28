@@ -314,6 +314,6 @@
       "to": "a4"
     }
   ],
-  "annotationStatus": "ai-source-reviewed",
+  "annotationStatus": "programmatically-annotated",
   "styleContext": "annotations/styles/calculator.json"
 }
