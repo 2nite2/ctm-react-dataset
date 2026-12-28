@@ -8,22 +8,6 @@
       "nodes": [
         {
           "id": "u1",
-          "kind": "documentSymbol",
-          "range": {
-            "start": {
-              "line": 1,
-              "column": 1,
-              "offset": 0
-            },
-            "end": {
-              "line": 16,
-              "column": 2,
-              "offset": 481
-            }
-          }
-        },
-        {
-          "id": "u2",
           "kind": "element",
           "range": {
             "start": {
@@ -36,10 +20,11 @@
               "column": 18,
               "offset": 473
             }
-          }
+          },
+          "name": "header"
         },
         {
-          "id": "u3",
+          "id": "u2",
           "kind": "element",
           "range": {
             "start": {
@@ -52,10 +37,11 @@
               "column": 46,
               "offset": 315
             }
-          }
+          },
+          "name": "input"
         },
         {
-          "id": "u4",
+          "id": "u3",
           "kind": "element",
           "range": {
             "start": {
@@ -68,10 +54,11 @@
               "column": 28,
               "offset": 455
             }
-          }
+          },
+          "name": "button"
         },
         {
-          "id": "u5",
+          "id": "u4",
           "kind": "text",
           "range": {
             "start": {
@@ -93,16 +80,12 @@
           "child": "u2"
         },
         {
-          "parent": "u2",
+          "parent": "u1",
           "child": "u3"
         },
         {
-          "parent": "u2",
+          "parent": "u3",
           "child": "u4"
-        },
-        {
-          "parent": "u4",
-          "child": "u5"
         }
       ]
     },
@@ -122,7 +105,8 @@
               "column": 2,
               "offset": 481
             }
-          }
+          },
+          "name": "module"
         },
         {
           "id": "s2",
@@ -142,6 +126,23 @@
         },
         {
           "id": "s3",
+          "kind": "documentSymbol",
+          "range": {
+            "start": {
+              "line": 1,
+              "column": 10,
+              "offset": 9
+            },
+            "end": {
+              "line": 1,
+              "column": 18,
+              "offset": 17
+            }
+          },
+          "name": "useState"
+        },
+        {
+          "id": "s4",
           "kind": "statement",
           "range": {
             "start": {
@@ -157,8 +158,8 @@
           }
         },
         {
-          "id": "s4",
-          "kind": "statement",
+          "id": "s5",
+          "kind": "documentSymbol",
           "range": {
             "start": {
               "line": 3,
@@ -170,10 +171,11 @@
               "column": 2,
               "offset": 481
             }
-          }
+          },
+          "name": "TodoInput"
         },
         {
-          "id": "s5",
+          "id": "s6",
           "kind": "block",
           "range": {
             "start": {
@@ -189,7 +191,7 @@
           }
         },
         {
-          "id": "s6",
+          "id": "s7",
           "kind": "statement",
           "range": {
             "start": {
@@ -205,7 +207,58 @@
           }
         },
         {
-          "id": "s7",
+          "id": "s8",
+          "kind": "documentSymbol",
+          "range": {
+            "start": {
+              "line": 4,
+              "column": 13,
+              "offset": 89
+            },
+            "end": {
+              "line": 4,
+              "column": 27,
+              "offset": 103
+            }
+          },
+          "name": "handleAddTodos"
+        },
+        {
+          "id": "s9",
+          "kind": "documentSymbol",
+          "range": {
+            "start": {
+              "line": 4,
+              "column": 29,
+              "offset": 105
+            },
+            "end": {
+              "line": 4,
+              "column": 38,
+              "offset": 114
+            }
+          },
+          "name": "todoValue"
+        },
+        {
+          "id": "s10",
+          "kind": "documentSymbol",
+          "range": {
+            "start": {
+              "line": 4,
+              "column": 40,
+              "offset": 116
+            },
+            "end": {
+              "line": 4,
+              "column": 52,
+              "offset": 128
+            }
+          },
+          "name": "setTodoValue"
+        },
+        {
+          "id": "s11",
           "kind": "statement",
           "range": {
             "start": {
@@ -221,7 +274,24 @@
           }
         },
         {
-          "id": "s8",
+          "id": "s12",
+          "kind": "documentSymbol",
+          "range": {
+            "start": {
+              "line": 7,
+              "column": 49,
+              "offset": 217
+            },
+            "end": {
+              "line": 7,
+              "column": 50,
+              "offset": 218
+            }
+          },
+          "name": "e"
+        },
+        {
+          "id": "s13",
           "kind": "block",
           "range": {
             "start": {
@@ -237,7 +307,7 @@
           }
         },
         {
-          "id": "s9",
+          "id": "s14",
           "kind": "statement",
           "range": {
             "start": {
@@ -253,7 +323,7 @@
           }
         },
         {
-          "id": "s10",
+          "id": "s15",
           "kind": "block",
           "range": {
             "start": {
@@ -269,7 +339,7 @@
           }
         },
         {
-          "id": "s11",
+          "id": "s16",
           "kind": "statement",
           "range": {
             "start": {
@@ -285,7 +355,7 @@
           }
         },
         {
-          "id": "s12",
+          "id": "s17",
           "kind": "statement",
           "range": {
             "start": {
@@ -307,11 +377,11 @@
           "child": "s2"
         },
         {
-          "parent": "s1",
+          "parent": "s2",
           "child": "s3"
         },
         {
-          "parent": "s3",
+          "parent": "s1",
           "child": "s4"
         },
         {
@@ -323,7 +393,7 @@
           "child": "s6"
         },
         {
-          "parent": "s5",
+          "parent": "s6",
           "child": "s7"
         },
         {
@@ -331,7 +401,7 @@
           "child": "s8"
         },
         {
-          "parent": "s8",
+          "parent": "s7",
           "child": "s9"
         },
         {
@@ -339,12 +409,32 @@
           "child": "s10"
         },
         {
-          "parent": "s10",
+          "parent": "s6",
           "child": "s11"
         },
         {
-          "parent": "s10",
+          "parent": "s11",
           "child": "s12"
+        },
+        {
+          "parent": "s11",
+          "child": "s13"
+        },
+        {
+          "parent": "s13",
+          "child": "s14"
+        },
+        {
+          "parent": "s11",
+          "child": "s15"
+        },
+        {
+          "parent": "s15",
+          "child": "s16"
+        },
+        {
+          "parent": "s15",
+          "child": "s17"
         }
       ]
     },
@@ -384,7 +474,7 @@
           "offset": 138
         }
       },
-      "ownerId": "s6"
+      "ownerId": "s7"
     },
     {
       "id": "a3",
@@ -400,7 +490,7 @@
           "offset": 73
         }
       },
-      "ownerId": "s4"
+      "ownerId": "s5"
     },
     {
       "id": "a4",
@@ -416,7 +506,7 @@
           "offset": 204
         }
       },
-      "ownerId": "u3"
+      "ownerId": "u2"
     },
     {
       "id": "a5",
@@ -432,7 +522,7 @@
           "offset": 114
         }
       },
-      "ownerId": "s6"
+      "ownerId": "s9"
     },
     {
       "id": "a6",
@@ -448,7 +538,7 @@
           "offset": 253
         }
       },
-      "ownerId": "u3"
+      "ownerId": "u2"
     },
     {
       "id": "a7",
@@ -464,7 +554,7 @@
           "offset": 128
         }
       },
-      "ownerId": "s6"
+      "ownerId": "s10"
     },
     {
       "id": "a8",
@@ -480,7 +570,7 @@
           "offset": 255
         }
       },
-      "ownerId": "u3"
+      "ownerId": "u2"
     },
     {
       "id": "a9",
@@ -496,7 +586,7 @@
           "offset": 218
         }
       },
-      "ownerId": "s7"
+      "ownerId": "s12"
     },
     {
       "id": "a10",
@@ -512,7 +602,7 @@
           "offset": 383
         }
       },
-      "ownerId": "u4"
+      "ownerId": "u3"
     },
     {
       "id": "a11",
@@ -528,7 +618,7 @@
           "offset": 103
         }
       },
-      "ownerId": "s6"
+      "ownerId": "s8"
     },
     {
       "id": "a12",
@@ -544,7 +634,7 @@
           "offset": 393
         }
       },
-      "ownerId": "u4"
+      "ownerId": "u3"
     },
     {
       "id": "a13",
@@ -560,7 +650,55 @@
           "offset": 423
         }
       },
-      "ownerId": "u4"
+      "ownerId": "u3"
+    },
+    {
+      "id": "a14",
+      "range": {
+        "start": {
+          "line": 6,
+          "column": 10,
+          "offset": 161
+        },
+        "end": {
+          "line": 6,
+          "column": 16,
+          "offset": 167
+        }
+      },
+      "ownerId": "u1"
+    },
+    {
+      "id": "a15",
+      "range": {
+        "start": {
+          "line": 7,
+          "column": 14,
+          "offset": 182
+        },
+        "end": {
+          "line": 7,
+          "column": 19,
+          "offset": 187
+        }
+      },
+      "ownerId": "u2"
+    },
+    {
+      "id": "a16",
+      "range": {
+        "start": {
+          "line": 10,
+          "column": 14,
+          "offset": 329
+        },
+        "end": {
+          "line": 10,
+          "column": 20,
+          "offset": 335
+        }
+      },
+      "ownerId": "u3"
     }
   ],
   "resources": [
@@ -592,7 +730,7 @@
       "to": "a7"
     },
     {
-      "type": "binding",
+      "type": "reference",
       "from": "a8",
       "to": "a9"
     },
@@ -610,7 +748,26 @@
       "type": "binding",
       "from": "a13",
       "to": "a7"
+    },
+    {
+      "type": "mapping",
+      "from": "a11",
+      "to": "a2",
+      "property": "handleAddTodos"
+    },
+    {
+      "type": "mapping",
+      "from": "a5",
+      "to": "a2",
+      "property": "todoValue"
+    },
+    {
+      "type": "mapping",
+      "from": "a7",
+      "to": "a2",
+      "property": "setTodoValue"
     }
   ],
-  "annotationStatus": "automatic-draft"
+  "annotationStatus": "ai-source-reviewed",
+  "styleContext": "annotations/styles/todo.json"
 }

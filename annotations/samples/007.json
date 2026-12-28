@@ -8,22 +8,6 @@
       "nodes": [
         {
           "id": "u1",
-          "kind": "documentSymbol",
-          "range": {
-            "start": {
-              "line": 1,
-              "column": 1,
-              "offset": 0
-            },
-            "end": {
-              "line": 5,
-              "column": 2,
-              "offset": 173
-            }
-          }
-        },
-        {
-          "id": "u2",
           "kind": "element",
           "range": {
             "start": {
@@ -36,10 +20,11 @@
               "column": 80,
               "offset": 165
             }
-          }
+          },
+          "name": "button"
         },
         {
-          "id": "u3",
+          "id": "u2",
           "kind": "interpolation",
           "range": {
             "start": {
@@ -59,10 +44,6 @@
         {
           "parent": "u1",
           "child": "u2"
-        },
-        {
-          "parent": "u2",
-          "child": "u3"
         }
       ]
     },
@@ -82,7 +63,8 @@
               "column": 2,
               "offset": 173
             }
-          }
+          },
+          "name": "module"
         },
         {
           "id": "s2",
@@ -102,7 +84,7 @@
         },
         {
           "id": "s3",
-          "kind": "statement",
+          "kind": "documentSymbol",
           "range": {
             "start": {
               "line": 1,
@@ -114,10 +96,45 @@
               "column": 2,
               "offset": 173
             }
-          }
+          },
+          "name": "OperationButton"
         },
         {
           "id": "s4",
+          "kind": "documentSymbol",
+          "range": {
+            "start": {
+              "line": 1,
+              "column": 43,
+              "offset": 42
+            },
+            "end": {
+              "line": 1,
+              "column": 58,
+              "offset": 57
+            }
+          },
+          "name": "chooseOperation"
+        },
+        {
+          "id": "s5",
+          "kind": "documentSymbol",
+          "range": {
+            "start": {
+              "line": 1,
+              "column": 60,
+              "offset": 59
+            },
+            "end": {
+              "line": 1,
+              "column": 69,
+              "offset": 68
+            }
+          },
+          "name": "operation"
+        },
+        {
+          "id": "s6",
           "kind": "block",
           "range": {
             "start": {
@@ -133,7 +150,7 @@
           }
         },
         {
-          "id": "s5",
+          "id": "s7",
           "kind": "statement",
           "range": {
             "start": {
@@ -163,8 +180,16 @@
           "child": "s4"
         },
         {
-          "parent": "s4",
+          "parent": "s3",
           "child": "s5"
+        },
+        {
+          "parent": "s3",
+          "child": "s6"
+        },
+        {
+          "parent": "s6",
+          "child": "s7"
         }
       ]
     },
@@ -188,7 +213,7 @@
           "offset": 132
         }
       },
-      "ownerId": "u2"
+      "ownerId": "u1"
     },
     {
       "id": "a2",
@@ -204,7 +229,7 @@
           "offset": 57
         }
       },
-      "ownerId": "s3"
+      "ownerId": "s4"
     },
     {
       "id": "a3",
@@ -220,7 +245,7 @@
           "offset": 142
         }
       },
-      "ownerId": "u2"
+      "ownerId": "u1"
     },
     {
       "id": "a4",
@@ -236,7 +261,7 @@
           "offset": 68
         }
       },
-      "ownerId": "s3"
+      "ownerId": "s5"
     },
     {
       "id": "a5",
@@ -252,7 +277,23 @@
           "offset": 155
         }
       },
-      "ownerId": "u3"
+      "ownerId": "u2"
+    },
+    {
+      "id": "a6",
+      "range": {
+        "start": {
+          "line": 3,
+          "column": 10,
+          "offset": 95
+        },
+        "end": {
+          "line": 3,
+          "column": 16,
+          "offset": 101
+        }
+      },
+      "ownerId": "u1"
     }
   ],
   "resources": [],
@@ -273,5 +314,6 @@
       "to": "a4"
     }
   ],
-  "annotationStatus": "automatic-draft"
+  "annotationStatus": "ai-source-reviewed",
+  "styleContext": "annotations/styles/calculator.json"
 }

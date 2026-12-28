@@ -8,22 +8,6 @@
       "nodes": [
         {
           "id": "u1",
-          "kind": "documentSymbol",
-          "range": {
-            "start": {
-              "line": 1,
-              "column": 1,
-              "offset": 0
-            },
-            "end": {
-              "line": 20,
-              "column": 1,
-              "offset": 449
-            }
-          }
-        },
-        {
-          "id": "u2",
           "kind": "element",
           "range": {
             "start": {
@@ -36,10 +20,11 @@
               "column": 14,
               "offset": 440
             }
-          }
+          },
+          "name": "ul"
         },
         {
-          "id": "u3",
+          "id": "u2",
           "kind": "interpolation",
           "range": {
             "start": {
@@ -55,7 +40,7 @@
           }
         },
         {
-          "id": "u4",
+          "id": "u3",
           "kind": "component",
           "range": {
             "start": {
@@ -68,10 +53,11 @@
               "column": 32,
               "offset": 392
             }
-          }
+          },
+          "name": "TodoCard"
         },
         {
-          "id": "u5",
+          "id": "u4",
           "kind": "element",
           "range": {
             "start": {
@@ -84,10 +70,11 @@
               "column": 38,
               "offset": 360
             }
-          }
+          },
+          "name": "p"
         },
         {
-          "id": "u6",
+          "id": "u5",
           "kind": "interpolation",
           "range": {
             "start": {
@@ -119,10 +106,6 @@
         {
           "parent": "u4",
           "child": "u5"
-        },
-        {
-          "parent": "u5",
-          "child": "u6"
         }
       ]
     },
@@ -142,7 +125,8 @@
               "column": 1,
               "offset": 449
             }
-          }
+          },
+          "name": "module"
         },
         {
           "id": "s2",
@@ -162,6 +146,23 @@
         },
         {
           "id": "s3",
+          "kind": "documentSymbol",
+          "range": {
+            "start": {
+              "line": 1,
+              "column": 8,
+              "offset": 7
+            },
+            "end": {
+              "line": 1,
+              "column": 13,
+              "offset": 12
+            }
+          },
+          "name": "React"
+        },
+        {
+          "id": "s4",
           "kind": "statement",
           "range": {
             "start": {
@@ -177,7 +178,24 @@
           }
         },
         {
-          "id": "s4",
+          "id": "s5",
+          "kind": "documentSymbol",
+          "range": {
+            "start": {
+              "line": 2,
+              "column": 8,
+              "offset": 33
+            },
+            "end": {
+              "line": 2,
+              "column": 16,
+              "offset": 41
+            }
+          },
+          "name": "TodoCard"
+        },
+        {
+          "id": "s6",
           "kind": "statement",
           "range": {
             "start": {
@@ -193,8 +211,8 @@
           }
         },
         {
-          "id": "s5",
-          "kind": "statement",
+          "id": "s7",
+          "kind": "documentSymbol",
           "range": {
             "start": {
               "line": 4,
@@ -206,10 +224,11 @@
               "column": 2,
               "offset": 448
             }
-          }
+          },
+          "name": "TodoList"
         },
         {
-          "id": "s6",
+          "id": "s8",
           "kind": "block",
           "range": {
             "start": {
@@ -225,7 +244,7 @@
           }
         },
         {
-          "id": "s7",
+          "id": "s9",
           "kind": "statement",
           "range": {
             "start": {
@@ -241,7 +260,24 @@
           }
         },
         {
-          "id": "s8",
+          "id": "s10",
+          "kind": "documentSymbol",
+          "range": {
+            "start": {
+              "line": 5,
+              "column": 13,
+              "offset": 115
+            },
+            "end": {
+              "line": 5,
+              "column": 18,
+              "offset": 120
+            }
+          },
+          "name": "todos"
+        },
+        {
+          "id": "s11",
           "kind": "statement",
           "range": {
             "start": {
@@ -257,7 +293,41 @@
           }
         },
         {
-          "id": "s9",
+          "id": "s12",
+          "kind": "documentSymbol",
+          "range": {
+            "start": {
+              "line": 10,
+              "column": 25,
+              "offset": 200
+            },
+            "end": {
+              "line": 10,
+              "column": 29,
+              "offset": 204
+            }
+          },
+          "name": "todo"
+        },
+        {
+          "id": "s13",
+          "kind": "documentSymbol",
+          "range": {
+            "start": {
+              "line": 10,
+              "column": 31,
+              "offset": 206
+            },
+            "end": {
+              "line": 10,
+              "column": 40,
+              "offset": 215
+            }
+          },
+          "name": "todoIndex"
+        },
+        {
+          "id": "s14",
           "kind": "block",
           "range": {
             "start": {
@@ -273,7 +343,7 @@
           }
         },
         {
-          "id": "s10",
+          "id": "s15",
           "kind": "statement",
           "range": {
             "start": {
@@ -295,7 +365,7 @@
           "child": "s2"
         },
         {
-          "parent": "s1",
+          "parent": "s2",
           "child": "s3"
         },
         {
@@ -307,7 +377,7 @@
           "child": "s5"
         },
         {
-          "parent": "s5",
+          "parent": "s1",
           "child": "s6"
         },
         {
@@ -315,7 +385,7 @@
           "child": "s7"
         },
         {
-          "parent": "s6",
+          "parent": "s7",
           "child": "s8"
         },
         {
@@ -325,6 +395,26 @@
         {
           "parent": "s9",
           "child": "s10"
+        },
+        {
+          "parent": "s8",
+          "child": "s11"
+        },
+        {
+          "parent": "s11",
+          "child": "s12"
+        },
+        {
+          "parent": "s11",
+          "child": "s13"
+        },
+        {
+          "parent": "s11",
+          "child": "s14"
+        },
+        {
+          "parent": "s14",
+          "child": "s15"
         }
       ]
     },
@@ -364,90 +454,10 @@
           "offset": 59
         }
       },
-      "ownerId": "s3"
+      "ownerId": "s4"
     },
     {
       "id": "a3",
-      "range": {
-        "start": {
-          "line": 5,
-          "column": 23,
-          "offset": 125
-        },
-        "end": {
-          "line": 5,
-          "column": 28,
-          "offset": 130
-        }
-      },
-      "ownerId": "s7"
-    },
-    {
-      "id": "a4",
-      "range": {
-        "start": {
-          "line": 4,
-          "column": 34,
-          "offset": 94
-        },
-        "end": {
-          "line": 4,
-          "column": 39,
-          "offset": 99
-        }
-      },
-      "ownerId": "s5"
-    },
-    {
-      "id": "a5",
-      "range": {
-        "start": {
-          "line": 10,
-          "column": 14,
-          "offset": 189
-        },
-        "end": {
-          "line": 10,
-          "column": 19,
-          "offset": 194
-        }
-      },
-      "ownerId": "u3"
-    },
-    {
-      "id": "a6",
-      "range": {
-        "start": {
-          "line": 5,
-          "column": 13,
-          "offset": 115
-        },
-        "end": {
-          "line": 5,
-          "column": 18,
-          "offset": 120
-        }
-      },
-      "ownerId": "s7"
-    },
-    {
-      "id": "a7",
-      "range": {
-        "start": {
-          "line": 12,
-          "column": 22,
-          "offset": 268
-        },
-        "end": {
-          "line": 12,
-          "column": 30,
-          "offset": 276
-        }
-      },
-      "ownerId": "u4"
-    },
-    {
-      "id": "a8",
       "range": {
         "start": {
           "line": 2,
@@ -460,7 +470,87 @@
           "offset": 41
         }
       },
-      "ownerId": "s3"
+      "ownerId": "s5"
+    },
+    {
+      "id": "a4",
+      "range": {
+        "start": {
+          "line": 5,
+          "column": 23,
+          "offset": 125
+        },
+        "end": {
+          "line": 5,
+          "column": 28,
+          "offset": 130
+        }
+      },
+      "ownerId": "s9"
+    },
+    {
+      "id": "a5",
+      "range": {
+        "start": {
+          "line": 4,
+          "column": 34,
+          "offset": 94
+        },
+        "end": {
+          "line": 4,
+          "column": 39,
+          "offset": 99
+        }
+      },
+      "ownerId": "s7"
+    },
+    {
+      "id": "a6",
+      "range": {
+        "start": {
+          "line": 10,
+          "column": 14,
+          "offset": 189
+        },
+        "end": {
+          "line": 10,
+          "column": 19,
+          "offset": 194
+        }
+      },
+      "ownerId": "u2"
+    },
+    {
+      "id": "a7",
+      "range": {
+        "start": {
+          "line": 5,
+          "column": 13,
+          "offset": 115
+        },
+        "end": {
+          "line": 5,
+          "column": 18,
+          "offset": 120
+        }
+      },
+      "ownerId": "s10"
+    },
+    {
+      "id": "a8",
+      "range": {
+        "start": {
+          "line": 12,
+          "column": 22,
+          "offset": 268
+        },
+        "end": {
+          "line": 12,
+          "column": 30,
+          "offset": 276
+        }
+      },
+      "ownerId": "u3"
     },
     {
       "id": "a9",
@@ -476,7 +566,7 @@
           "offset": 286
         }
       },
-      "ownerId": "u4"
+      "ownerId": "u3"
     },
     {
       "id": "a10",
@@ -492,7 +582,7 @@
           "offset": 302
         }
       },
-      "ownerId": "u4"
+      "ownerId": "u3"
     },
     {
       "id": "a11",
@@ -508,10 +598,26 @@
           "offset": 215
         }
       },
-      "ownerId": "s8"
+      "ownerId": "s13"
     },
     {
       "id": "a12",
+      "range": {
+        "start": {
+          "line": 12,
+          "column": 58,
+          "offset": 304
+        },
+        "end": {
+          "line": 12,
+          "column": 63,
+          "offset": 309
+        }
+      },
+      "ownerId": "u3"
+    },
+    {
+      "id": "a13",
       "range": {
         "start": {
           "line": 12,
@@ -524,10 +630,10 @@
           "offset": 320
         }
       },
-      "ownerId": "u4"
+      "ownerId": "u3"
     },
     {
-      "id": "a13",
+      "id": "a14",
       "range": {
         "start": {
           "line": 13,
@@ -540,10 +646,10 @@
           "offset": 355
         }
       },
-      "ownerId": "u6"
+      "ownerId": "u5"
     },
     {
-      "id": "a14",
+      "id": "a15",
       "range": {
         "start": {
           "line": 10,
@@ -556,7 +662,55 @@
           "offset": 204
         }
       },
-      "ownerId": "s8"
+      "ownerId": "s12"
+    },
+    {
+      "id": "a16",
+      "range": {
+        "start": {
+          "line": 9,
+          "column": 10,
+          "offset": 155
+        },
+        "end": {
+          "line": 9,
+          "column": 12,
+          "offset": 157
+        }
+      },
+      "ownerId": "u1"
+    },
+    {
+      "id": "a17",
+      "range": {
+        "start": {
+          "line": 9,
+          "column": 24,
+          "offset": 169
+        },
+        "end": {
+          "line": 9,
+          "column": 28,
+          "offset": 173
+        }
+      },
+      "ownerId": "u1"
+    },
+    {
+      "id": "a18",
+      "range": {
+        "start": {
+          "line": 13,
+          "column": 26,
+          "offset": 348
+        },
+        "end": {
+          "line": 13,
+          "column": 27,
+          "offset": 349
+        }
+      },
+      "ownerId": "u4"
     }
   ],
   "resources": [
@@ -583,40 +737,57 @@
       "to": "r2"
     },
     {
-      "type": "reference",
+      "type": "resource",
       "from": "a3",
-      "to": "a4"
+      "to": "r2"
+    },
+    {
+      "type": "reference",
+      "from": "a4",
+      "to": "a5"
     },
     {
       "type": "binding",
-      "from": "a5",
-      "to": "a6"
+      "from": "a6",
+      "to": "a7"
     },
     {
       "type": "binding",
-      "from": "a7",
-      "to": "a8"
+      "from": "a8",
+      "to": "a3"
     },
     {
       "type": "binding",
       "from": "a9",
-      "to": "a4"
+      "to": "a5"
     },
     {
-      "type": "binding",
+      "type": "reference",
       "from": "a10",
       "to": "a11"
     },
     {
-      "type": "binding",
+      "type": "mapping",
       "from": "a12",
+      "to": "a13"
+    },
+    {
+      "type": "reference",
+      "from": "a13",
       "to": "a11"
     },
     {
-      "type": "binding",
-      "from": "a13",
-      "to": "a14"
+      "type": "reference",
+      "from": "a14",
+      "to": "a15"
+    },
+    {
+      "type": "mapping",
+      "from": "a7",
+      "to": "a4",
+      "property": "todos"
     }
   ],
-  "annotationStatus": "automatic-draft"
+  "annotationStatus": "ai-source-reviewed",
+  "styleContext": "annotations/styles/todo.json"
 }
