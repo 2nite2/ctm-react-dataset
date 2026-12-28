@@ -9,7 +9,7 @@ const inputs=json('selected-files.json'), cases=json('decomponentized/manifest.j
 const crypto=require('crypto')
 const counter=(obj,k)=>obj[k]=(obj[k]||0)+1
 const totals={nodes:0,edges:0,anchors:0,resources:0,relations:0},byType={},bySample={}
-const status='programmatically-annotated'
+const reviewedFiles=[]
 const mkdir=p=>fs.mkdirSync(p,{recursive:true})
 mkdir('annotations/samples'); mkdir('annotations/styles')
 function point(s,i){return {line:s.slice(0,i).split('\n').length,column:i-s.lastIndexOf('\n',i-1),offset:i}}
@@ -182,7 +182,7 @@ for(const m of inputs){
    doc.relations.push({type:'style-match',sampleId:m.id,from,to:a.id,...(project?{contextSample:project}:{})})
   }
  }
- const out={id:m.id,project:m.project,reactFile:m.reactFile,sourcePath:m.datasetPath,structure,anchors,resources,relations,annotationStatus:status,styleContext:stylePath}
+ const out={id:m.id,project:m.project,reactFile:m.reactFile,sourcePath:m.datasetPath,structure,anchors,resources,relations,styleContext:stylePath}
  const counts=bySample[m.id]={}
  for(const r of [...relations,...doc.relations.filter(r=>r.sampleId===m.id)]){counter(counts,r.type);counter(byType,r.type)}
  const nodes=Object.values(structure).flatMap(t=>t.nodes)
@@ -190,7 +190,7 @@ for(const m of inputs){
  for(let a of anchors){let n=nodes.find(n=>n.id===a.ownerId);assert(n.range.start.offset<=a.range.start.offset&&n.range.end.offset>=a.range.end.offset)}
  totals.nodes+=nodes.length;totals.edges+=Object.values(structure).reduce((v,t)=>v+t.parentEdges.length,0)
  for(let k of ['anchors','resources','relations'])totals[k]+=out[k].length
- save('annotations/samples/'+m.id+'.json',out)
+ reviewedFiles.push(['annotations/samples/'+m.id+'.json',out])
 }
 for(let m of cases){
  let s=read(m.generatedFile),r=m.inlinedRegionInGeneratedFile,found=0
@@ -203,10 +203,17 @@ for(let m of cases){
  assert.equal(found,1)
 }
 for(const [idx,{doc}] of styles.entries()){
- save('annotations/styles/'+(idx?'calculator':'todo')+'.json',doc)
+ reviewedFiles.push(['annotations/styles/'+(idx?'calculator':'todo')+'.json',doc])
  const t=doc.structure.style
  totals.nodes+=t.nodes.length;totals.edges+=t.parentEdges.length
  totals.anchors+=doc.anchors.length;totals.relations+=doc.relations.length
+}
+// Review applies only to this exact set of annotations, excluding status metadata.
+const digest=crypto.createHash('sha256').update(JSON.stringify(reviewedFiles)).digest('hex')
+const status=digest==='71fd478d568a604d2424e953f4bb580bfaba2c53524ea4221df69e118378e892'?'independently-human-reviewed':'pending-review'
+for(const [file,data] of reviewedFiles){
+ if(data.id)data.annotationStatus=status
+ save(file,data)
 }
 save('dataset-summary.json',{name:'CTM React Pilot',projects:2,reactSamples:inputs.length,annotationFiles:inputs.length,styleFiles:2,annotationStatus:status,decomponentizedSamples:cases.length,totals,byType,bySample})
 console.log(totals,byType)

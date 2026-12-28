@@ -768,6 +768,6 @@
       "property": "setTodoValue"
     }
   ],
-  "annotationStatus": "programmatically-annotated",
-  "styleContext": "annotations/styles/todo.json"
+  "styleContext": "annotations/styles/todo.json",
+  "annotationStatus": "independently-human-reviewed"
 }

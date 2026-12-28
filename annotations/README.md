@@ -1,6 +1,6 @@
 # React 参考标注
 
-对应论文第三章第 3.2 节。标注范围为 selected-files.json 固定的 7 个原始组件和项目实际引入的 2 份 CSS。4 个去组件化文件另有候选边界，未重复计入。标注依据源码和逐文件规则生成，使用 Babel 解析 JSX。annotationStatus 取值为 programmatically-annotated，表示程序标注，尚未经过独立人工复核。
+对应论文第三章第 3.2 节。标注范围为 selected-files.json 固定的 7 个原始组件和项目实际引入的 2 份 CSS。4 个去组件化文件另有候选边界，未重复计入。标注依据源码和逐文件规则生成，使用 Babel 解析 JSX。本版本的 7 份 JSX 标注和 2 份外置样式标注均已完成独立人工复核，样本及汇总文件中的 `annotationStatus` 统一为 `independently-human-reviewed`。重新生成时，只有标注内容与本次复核版本一致才保留该状态。
 
 ## 结构与定位
 

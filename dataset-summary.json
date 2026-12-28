@@ -4,7 +4,7 @@
   "reactSamples": 7,
   "annotationFiles": 7,
   "styleFiles": 2,
-  "annotationStatus": "programmatically-annotated",
+  "annotationStatus": "independently-human-reviewed",
   "decomponentizedSamples": 4,
   "totals": {
     "nodes": 381,

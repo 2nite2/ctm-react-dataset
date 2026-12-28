@@ -6330,6 +6330,6 @@
       "to": "a21"
     }
   ],
-  "annotationStatus": "programmatically-annotated",
-  "styleContext": "annotations/styles/calculator.json"
+  "styleContext": "annotations/styles/calculator.json",
+  "annotationStatus": "independently-human-reviewed"
 }

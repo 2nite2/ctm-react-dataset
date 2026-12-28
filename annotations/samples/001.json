@@ -2756,6 +2756,6 @@
       "to": "a36"
     }
   ],
-  "annotationStatus": "programmatically-annotated",
-  "styleContext": "annotations/styles/todo.json"
+  "styleContext": "annotations/styles/todo.json",
+  "annotationStatus": "independently-human-reviewed"
 }
