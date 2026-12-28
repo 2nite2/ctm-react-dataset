@@ -1,0 +1,616 @@
+{
+  "id": "002",
+  "project": "React-ToDoList",
+  "reactFile": "TodoInput.jsx",
+  "sourcePath": "raw-react/samples/002/TodoInput.jsx",
+  "structure": {
+    "ui": {
+      "nodes": [
+        {
+          "id": "u1",
+          "kind": "documentSymbol",
+          "range": {
+            "start": {
+              "line": 1,
+              "column": 1,
+              "offset": 0
+            },
+            "end": {
+              "line": 16,
+              "column": 2,
+              "offset": 481
+            }
+          }
+        },
+        {
+          "id": "u2",
+          "kind": "element",
+          "range": {
+            "start": {
+              "line": 6,
+              "column": 9,
+              "offset": 160
+            },
+            "end": {
+              "line": 14,
+              "column": 18,
+              "offset": 473
+            }
+          }
+        },
+        {
+          "id": "u3",
+          "kind": "element",
+          "range": {
+            "start": {
+              "line": 7,
+              "column": 13,
+              "offset": 181
+            },
+            "end": {
+              "line": 9,
+              "column": 46,
+              "offset": 315
+            }
+          }
+        },
+        {
+          "id": "u4",
+          "kind": "element",
+          "range": {
+            "start": {
+              "line": 10,
+              "column": 13,
+              "offset": 328
+            },
+            "end": {
+              "line": 13,
+              "column": 28,
+              "offset": 455
+            }
+          }
+        },
+        {
+          "id": "u5",
+          "kind": "text",
+          "range": {
+            "start": {
+              "line": 13,
+              "column": 16,
+              "offset": 443
+            },
+            "end": {
+              "line": 13,
+              "column": 19,
+              "offset": 446
+            }
+          }
+        }
+      ],
+      "parentEdges": [
+        {
+          "parent": "u1",
+          "child": "u2"
+        },
+        {
+          "parent": "u2",
+          "child": "u3"
+        },
+        {
+          "parent": "u2",
+          "child": "u4"
+        },
+        {
+          "parent": "u4",
+          "child": "u5"
+        }
+      ]
+    },
+    "script": {
+      "nodes": [
+        {
+          "id": "s1",
+          "kind": "documentSymbol",
+          "range": {
+            "start": {
+              "line": 1,
+              "column": 1,
+              "offset": 0
+            },
+            "end": {
+              "line": 16,
+              "column": 2,
+              "offset": 481
+            }
+          }
+        },
+        {
+          "id": "s2",
+          "kind": "statement",
+          "range": {
+            "start": {
+              "line": 1,
+              "column": 1,
+              "offset": 0
+            },
+            "end": {
+              "line": 1,
+              "column": 33,
+              "offset": 32
+            }
+          }
+        },
+        {
+          "id": "s3",
+          "kind": "statement",
+          "range": {
+            "start": {
+              "line": 3,
+              "column": 1,
+              "offset": 34
+            },
+            "end": {
+              "line": 16,
+              "column": 2,
+              "offset": 481
+            }
+          }
+        },
+        {
+          "id": "s4",
+          "kind": "statement",
+          "range": {
+            "start": {
+              "line": 3,
+              "column": 16,
+              "offset": 49
+            },
+            "end": {
+              "line": 16,
+              "column": 2,
+              "offset": 481
+            }
+          }
+        },
+        {
+          "id": "s5",
+          "kind": "block",
+          "range": {
+            "start": {
+              "line": 3,
+              "column": 42,
+              "offset": 75
+            },
+            "end": {
+              "line": 16,
+              "column": 2,
+              "offset": 481
+            }
+          }
+        },
+        {
+          "id": "s6",
+          "kind": "statement",
+          "range": {
+            "start": {
+              "line": 4,
+              "column": 5,
+              "offset": 81
+            },
+            "end": {
+              "line": 4,
+              "column": 62,
+              "offset": 138
+            }
+          }
+        },
+        {
+          "id": "s7",
+          "kind": "statement",
+          "range": {
+            "start": {
+              "line": 5,
+              "column": 5,
+              "offset": 143
+            },
+            "end": {
+              "line": 15,
+              "column": 6,
+              "offset": 479
+            }
+          }
+        },
+        {
+          "id": "s8",
+          "kind": "block",
+          "range": {
+            "start": {
+              "line": 7,
+              "column": 55,
+              "offset": 223
+            },
+            "end": {
+              "line": 9,
+              "column": 14,
+              "offset": 283
+            }
+          }
+        },
+        {
+          "id": "s9",
+          "kind": "statement",
+          "range": {
+            "start": {
+              "line": 8,
+              "column": 17,
+              "offset": 241
+            },
+            "end": {
+              "line": 8,
+              "column": 45,
+              "offset": 269
+            }
+          }
+        },
+        {
+          "id": "s10",
+          "kind": "block",
+          "range": {
+            "start": {
+              "line": 10,
+              "column": 36,
+              "offset": 351
+            },
+            "end": {
+              "line": 13,
+              "column": 14,
+              "offset": 441
+            }
+          }
+        },
+        {
+          "id": "s11",
+          "kind": "statement",
+          "range": {
+            "start": {
+              "line": 11,
+              "column": 17,
+              "offset": 369
+            },
+            "end": {
+              "line": 11,
+              "column": 42,
+              "offset": 394
+            }
+          }
+        },
+        {
+          "id": "s12",
+          "kind": "statement",
+          "range": {
+            "start": {
+              "line": 12,
+              "column": 17,
+              "offset": 411
+            },
+            "end": {
+              "line": 12,
+              "column": 33,
+              "offset": 427
+            }
+          }
+        }
+      ],
+      "parentEdges": [
+        {
+          "parent": "s1",
+          "child": "s2"
+        },
+        {
+          "parent": "s1",
+          "child": "s3"
+        },
+        {
+          "parent": "s3",
+          "child": "s4"
+        },
+        {
+          "parent": "s4",
+          "child": "s5"
+        },
+        {
+          "parent": "s5",
+          "child": "s6"
+        },
+        {
+          "parent": "s5",
+          "child": "s7"
+        },
+        {
+          "parent": "s7",
+          "child": "s8"
+        },
+        {
+          "parent": "s8",
+          "child": "s9"
+        },
+        {
+          "parent": "s7",
+          "child": "s10"
+        },
+        {
+          "parent": "s10",
+          "child": "s11"
+        },
+        {
+          "parent": "s10",
+          "child": "s12"
+        }
+      ]
+    },
+    "style": {
+      "nodes": [],
+      "parentEdges": []
+    }
+  },
+  "anchors": [
+    {
+      "id": "a1",
+      "range": {
+        "start": {
+          "line": 1,
+          "column": 26,
+          "offset": 25
+        },
+        "end": {
+          "line": 1,
+          "column": 33,
+          "offset": 32
+        }
+      },
+      "ownerId": "s2"
+    },
+    {
+      "id": "a2",
+      "range": {
+        "start": {
+          "line": 4,
+          "column": 57,
+          "offset": 133
+        },
+        "end": {
+          "line": 4,
+          "column": 62,
+          "offset": 138
+        }
+      },
+      "ownerId": "s6"
+    },
+    {
+      "id": "a3",
+      "range": {
+        "start": {
+          "line": 3,
+          "column": 35,
+          "offset": 68
+        },
+        "end": {
+          "line": 3,
+          "column": 40,
+          "offset": 73
+        }
+      },
+      "ownerId": "s4"
+    },
+    {
+      "id": "a4",
+      "range": {
+        "start": {
+          "line": 7,
+          "column": 27,
+          "offset": 195
+        },
+        "end": {
+          "line": 7,
+          "column": 36,
+          "offset": 204
+        }
+      },
+      "ownerId": "u3"
+    },
+    {
+      "id": "a5",
+      "range": {
+        "start": {
+          "line": 4,
+          "column": 29,
+          "offset": 105
+        },
+        "end": {
+          "line": 4,
+          "column": 38,
+          "offset": 114
+        }
+      },
+      "ownerId": "s6"
+    },
+    {
+      "id": "a6",
+      "range": {
+        "start": {
+          "line": 8,
+          "column": 17,
+          "offset": 241
+        },
+        "end": {
+          "line": 8,
+          "column": 29,
+          "offset": 253
+        }
+      },
+      "ownerId": "u3"
+    },
+    {
+      "id": "a7",
+      "range": {
+        "start": {
+          "line": 4,
+          "column": 40,
+          "offset": 116
+        },
+        "end": {
+          "line": 4,
+          "column": 52,
+          "offset": 128
+        }
+      },
+      "ownerId": "s6"
+    },
+    {
+      "id": "a8",
+      "range": {
+        "start": {
+          "line": 8,
+          "column": 30,
+          "offset": 254
+        },
+        "end": {
+          "line": 8,
+          "column": 31,
+          "offset": 255
+        }
+      },
+      "ownerId": "u3"
+    },
+    {
+      "id": "a9",
+      "range": {
+        "start": {
+          "line": 7,
+          "column": 49,
+          "offset": 217
+        },
+        "end": {
+          "line": 7,
+          "column": 50,
+          "offset": 218
+        }
+      },
+      "ownerId": "s7"
+    },
+    {
+      "id": "a10",
+      "range": {
+        "start": {
+          "line": 11,
+          "column": 17,
+          "offset": 369
+        },
+        "end": {
+          "line": 11,
+          "column": 31,
+          "offset": 383
+        }
+      },
+      "ownerId": "u4"
+    },
+    {
+      "id": "a11",
+      "range": {
+        "start": {
+          "line": 4,
+          "column": 13,
+          "offset": 89
+        },
+        "end": {
+          "line": 4,
+          "column": 27,
+          "offset": 103
+        }
+      },
+      "ownerId": "s6"
+    },
+    {
+      "id": "a12",
+      "range": {
+        "start": {
+          "line": 11,
+          "column": 32,
+          "offset": 384
+        },
+        "end": {
+          "line": 11,
+          "column": 41,
+          "offset": 393
+        }
+      },
+      "ownerId": "u4"
+    },
+    {
+      "id": "a13",
+      "range": {
+        "start": {
+          "line": 12,
+          "column": 17,
+          "offset": 411
+        },
+        "end": {
+          "line": 12,
+          "column": 29,
+          "offset": 423
+        }
+      },
+      "ownerId": "u4"
+    }
+  ],
+  "resources": [
+    {
+      "id": "r1",
+      "path": "react",
+      "type": "package"
+    }
+  ],
+  "relations": [
+    {
+      "type": "resource",
+      "from": "a1",
+      "to": "r1"
+    },
+    {
+      "type": "reference",
+      "from": "a2",
+      "to": "a3"
+    },
+    {
+      "type": "binding",
+      "from": "a4",
+      "to": "a5"
+    },
+    {
+      "type": "binding",
+      "from": "a6",
+      "to": "a7"
+    },
+    {
+      "type": "binding",
+      "from": "a8",
+      "to": "a9"
+    },
+    {
+      "type": "binding",
+      "from": "a10",
+      "to": "a11"
+    },
+    {
+      "type": "binding",
+      "from": "a12",
+      "to": "a5"
+    },
+    {
+      "type": "binding",
+      "from": "a13",
+      "to": "a7"
+    }
+  ],
+  "annotationStatus": "automatic-draft"
+}

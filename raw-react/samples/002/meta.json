@@ -1,0 +1,13 @@
+{
+  "id": "002",
+  "project": "React-ToDoList",
+  "reactFile": "TodoInput.jsx",
+  "sourceRepository": "https://github.com/ravindudinushan/React-ToDoList",
+  "sourceCommit": "de6baf1de85808ed4ff51581f88088fb6da41ec8",
+  "sourceLicense": "MIT",
+  "projectRelativePath": "reactjs-todolist/src/components/TodoInput.jsx",
+  "datasetPath": "raw-react/samples/002/TodoInput.jsx",
+  "licenseName": "MIT License",
+  "redistribution": "source-included-under-upstream-license",
+  "sha256": "d81c1efbcf76e82aa46b6d525a826ec5be7e0f62207c4fa781dc5d56da017933"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "006",
+  "project": "calculator-in-react",
+  "reactFile": "DigitButton.jsx",
+  "sourceRepository": "https://github.com/Falcowoski/calculator-in-react",
+  "sourceCommit": "d4a777cf6848af0001c4d170df125a0d8baffbff",
+  "sourceLicense": "MIT",
+  "projectRelativePath": "src/components/DigitButton.jsx",
+  "datasetPath": "raw-react/samples/006/DigitButton.jsx",
+  "licenseName": "MIT License",
+  "redistribution": "source-included-under-upstream-license",
+  "sha256": "6cac5316533a9ca25b4cfa1039c7bf92b26023d0c7fad6c377fb694f0fc1305d"
+}

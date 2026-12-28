@@ -1,0 +1,49 @@
+{
+  "project": "calculator-in-react",
+  "sourceRepository": "https://github.com/Falcowoski/calculator-in-react",
+  "sourceCommit": "d4a777cf6848af0001c4d170df125a0d8baffbff",
+  "sourceLicense": "MIT",
+  "licenseName": "MIT License",
+  "redistribution": "source-included-under-upstream-license",
+  "id": "004",
+  "generatedFile": "decomponentized/samples/004/calculator-in-react__App__inline__OperationButton.jsx",
+  "description": "Replace the first OperationButton call only. Other call sites are unchanged.",
+  "replaces": {
+    "parentComponentCall": "OperationButton",
+    "parentImport": "./components/OperationButton",
+    "parentSample": "raw-react/samples/005/App.jsx",
+    "inlinedChildSample": "raw-react/samples/007/OperationButton.jsx",
+    "parentProjectRelativePath": "src/App.jsx",
+    "inlinedChildProjectRelativePath": "src/components/OperationButton.jsx"
+  },
+  "originalParentCall": "<OperationButton operation=\"÷\" chooseOperation={actions.chooseOperation}></OperationButton>",
+  "originalParentRange": {
+    "start": {
+      "line": 33,
+      "column": 7,
+      "offset": 1049
+    },
+    "end": {
+      "line": 33,
+      "column": 98,
+      "offset": 1140
+    }
+  },
+  "hasVFor": false,
+  "inlinedRegionInGeneratedFile": {
+    "start": {
+      "line": 33,
+      "column": 7,
+      "offset": 1049
+    },
+    "end": {
+      "line": 33,
+      "column": 70,
+      "offset": 1112
+    }
+  },
+  "referenceJSX": "<button onClick={() => actions.chooseOperation(\"÷\")}>÷</button>",
+  "generationNotes": [
+    "Textual JSX inlining with prop substitution. The original parent path is the compilation context."
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "CTM React Pilot",
+  "projects": 2,
+  "reactSamples": 7,
+  "annotationFiles": 7,
+  "annotationStatus": "automatic-draft",
+  "decomponentizedSamples": 4,
+  "totals": {
+    "nodes": 192,
+    "edges": 178,
+    "anchors": 243,
+    "resources": 14,
+    "relations": 172
+  }
+}

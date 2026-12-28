@@ -1,0 +1,4240 @@
+{
+  "id": "005",
+  "project": "calculator-in-react",
+  "reactFile": "App.jsx",
+  "sourcePath": "raw-react/samples/005/App.jsx",
+  "structure": {
+    "ui": {
+      "nodes": [
+        {
+          "id": "u1",
+          "kind": "documentSymbol",
+          "range": {
+            "start": {
+              "line": 1,
+              "column": 1,
+              "offset": 0
+            },
+            "end": {
+              "line": 118,
+              "column": 3,
+              "offset": 3971
+            }
+          }
+        },
+        {
+          "id": "u2",
+          "kind": "element",
+          "range": {
+            "start": {
+              "line": 22,
+              "column": 5,
+              "offset": 623
+            },
+            "end": {
+              "line": 58,
+              "column": 11,
+              "offset": 2401
+            }
+          }
+        },
+        {
+          "id": "u3",
+          "kind": "element",
+          "range": {
+            "start": {
+              "line": 25,
+              "column": 7,
+              "offset": 684
+            },
+            "end": {
+              "line": 28,
+              "column": 13,
+              "offset": 893
+            }
+          }
+        },
+        {
+          "id": "u4",
+          "kind": "element",
+          "range": {
+            "start": {
+              "line": 26,
+              "column": 9,
+              "offset": 717
+            },
+            "end": {
+              "line": 26,
+              "column": 93,
+              "offset": 801
+            }
+          }
+        },
+        {
+          "id": "u5",
+          "kind": "interpolation",
+          "range": {
+            "start": {
+              "line": 26,
+              "column": 43,
+              "offset": 751
+            },
+            "end": {
+              "line": 26,
+              "column": 75,
+              "offset": 783
+            }
+          }
+        },
+        {
+          "id": "u6",
+          "kind": "interpolation",
+          "range": {
+            "start": {
+              "line": 26,
+              "column": 76,
+              "offset": 784
+            },
+            "end": {
+              "line": 26,
+              "column": 87,
+              "offset": 795
+            }
+          }
+        },
+        {
+          "id": "u7",
+          "kind": "element",
+          "range": {
+            "start": {
+              "line": 27,
+              "column": 9,
+              "offset": 810
+            },
+            "end": {
+              "line": 27,
+              "column": 79,
+              "offset": 880
+            }
+          }
+        },
+        {
+          "id": "u8",
+          "kind": "interpolation",
+          "range": {
+            "start": {
+              "line": 27,
+              "column": 42,
+              "offset": 843
+            },
+            "end": {
+              "line": 27,
+              "column": 73,
+              "offset": 874
+            }
+          }
+        },
+        {
+          "id": "u9",
+          "kind": "element",
+          "range": {
+            "start": {
+              "line": 31,
+              "column": 7,
+              "offset": 921
+            },
+            "end": {
+              "line": 31,
+              "column": 71,
+              "offset": 985
+            }
+          }
+        },
+        {
+          "id": "u10",
+          "kind": "text",
+          "range": {
+            "start": {
+              "line": 31,
+              "column": 60,
+              "offset": 974
+            },
+            "end": {
+              "line": 31,
+              "column": 62,
+              "offset": 976
+            }
+          }
+        },
+        {
+          "id": "u11",
+          "kind": "element",
+          "range": {
+            "start": {
+              "line": 32,
+              "column": 7,
+              "offset": 992
+            },
+            "end": {
+              "line": 32,
+              "column": 57,
+              "offset": 1042
+            }
+          }
+        },
+        {
+          "id": "u12",
+          "kind": "text",
+          "range": {
+            "start": {
+              "line": 32,
+              "column": 45,
+              "offset": 1030
+            },
+            "end": {
+              "line": 32,
+              "column": 48,
+              "offset": 1033
+            }
+          }
+        },
+        {
+          "id": "u13",
+          "kind": "component",
+          "range": {
+            "start": {
+              "line": 33,
+              "column": 7,
+              "offset": 1049
+            },
+            "end": {
+              "line": 33,
+              "column": 98,
+              "offset": 1140
+            }
+          }
+        },
+        {
+          "id": "u14",
+          "kind": "component",
+          "range": {
+            "start": {
+              "line": 36,
+              "column": 7,
+              "offset": 1168
+            },
+            "end": {
+              "line": 36,
+              "column": 72,
+              "offset": 1233
+            }
+          }
+        },
+        {
+          "id": "u15",
+          "kind": "component",
+          "range": {
+            "start": {
+              "line": 37,
+              "column": 7,
+              "offset": 1240
+            },
+            "end": {
+              "line": 37,
+              "column": 72,
+              "offset": 1305
+            }
+          }
+        },
+        {
+          "id": "u16",
+          "kind": "component",
+          "range": {
+            "start": {
+              "line": 38,
+              "column": 7,
+              "offset": 1312
+            },
+            "end": {
+              "line": 38,
+              "column": 72,
+              "offset": 1377
+            }
+          }
+        },
+        {
+          "id": "u17",
+          "kind": "component",
+          "range": {
+            "start": {
+              "line": 39,
+              "column": 7,
+              "offset": 1384
+            },
+            "end": {
+              "line": 39,
+              "column": 98,
+              "offset": 1475
+            }
+          }
+        },
+        {
+          "id": "u18",
+          "kind": "component",
+          "range": {
+            "start": {
+              "line": 42,
+              "column": 7,
+              "offset": 1503
+            },
+            "end": {
+              "line": 42,
+              "column": 72,
+              "offset": 1568
+            }
+          }
+        },
+        {
+          "id": "u19",
+          "kind": "component",
+          "range": {
+            "start": {
+              "line": 43,
+              "column": 7,
+              "offset": 1575
+            },
+            "end": {
+              "line": 43,
+              "column": 72,
+              "offset": 1640
+            }
+          }
+        },
+        {
+          "id": "u20",
+          "kind": "component",
+          "range": {
+            "start": {
+              "line": 44,
+              "column": 7,
+              "offset": 1647
+            },
+            "end": {
+              "line": 44,
+              "column": 72,
+              "offset": 1712
+            }
+          }
+        },
+        {
+          "id": "u21",
+          "kind": "component",
+          "range": {
+            "start": {
+              "line": 45,
+              "column": 7,
+              "offset": 1719
+            },
+            "end": {
+              "line": 45,
+              "column": 98,
+              "offset": 1810
+            }
+          }
+        },
+        {
+          "id": "u22",
+          "kind": "component",
+          "range": {
+            "start": {
+              "line": 48,
+              "column": 7,
+              "offset": 1838
+            },
+            "end": {
+              "line": 48,
+              "column": 72,
+              "offset": 1903
+            }
+          }
+        },
+        {
+          "id": "u23",
+          "kind": "component",
+          "range": {
+            "start": {
+              "line": 49,
+              "column": 7,
+              "offset": 1910
+            },
+            "end": {
+              "line": 49,
+              "column": 72,
+              "offset": 1975
+            }
+          }
+        },
+        {
+          "id": "u24",
+          "kind": "component",
+          "range": {
+            "start": {
+              "line": 50,
+              "column": 7,
+              "offset": 1982
+            },
+            "end": {
+              "line": 50,
+              "column": 72,
+              "offset": 2047
+            }
+          }
+        },
+        {
+          "id": "u25",
+          "kind": "component",
+          "range": {
+            "start": {
+              "line": 51,
+              "column": 7,
+              "offset": 2054
+            },
+            "end": {
+              "line": 51,
+              "column": 98,
+              "offset": 2145
+            }
+          }
+        },
+        {
+          "id": "u26",
+          "kind": "component",
+          "range": {
+            "start": {
+              "line": 54,
+              "column": 7,
+              "offset": 2173
+            },
+            "end": {
+              "line": 54,
+              "column": 72,
+              "offset": 2238
+            }
+          }
+        },
+        {
+          "id": "u27",
+          "kind": "component",
+          "range": {
+            "start": {
+              "line": 55,
+              "column": 7,
+              "offset": 2245
+            },
+            "end": {
+              "line": 55,
+              "column": 72,
+              "offset": 2310
+            }
+          }
+        },
+        {
+          "id": "u28",
+          "kind": "element",
+          "range": {
+            "start": {
+              "line": 56,
+              "column": 7,
+              "offset": 2317
+            },
+            "end": {
+              "line": 56,
+              "column": 73,
+              "offset": 2383
+            }
+          }
+        },
+        {
+          "id": "u29",
+          "kind": "text",
+          "range": {
+            "start": {
+              "line": 56,
+              "column": 63,
+              "offset": 2373
+            },
+            "end": {
+              "line": 56,
+              "column": 64,
+              "offset": 2374
+            }
+          }
+        }
+      ],
+      "parentEdges": [
+        {
+          "parent": "u1",
+          "child": "u2"
+        },
+        {
+          "parent": "u2",
+          "child": "u3"
+        },
+        {
+          "parent": "u3",
+          "child": "u4"
+        },
+        {
+          "parent": "u4",
+          "child": "u5"
+        },
+        {
+          "parent": "u4",
+          "child": "u6"
+        },
+        {
+          "parent": "u3",
+          "child": "u7"
+        },
+        {
+          "parent": "u7",
+          "child": "u8"
+        },
+        {
+          "parent": "u2",
+          "child": "u9"
+        },
+        {
+          "parent": "u9",
+          "child": "u10"
+        },
+        {
+          "parent": "u2",
+          "child": "u11"
+        },
+        {
+          "parent": "u11",
+          "child": "u12"
+        },
+        {
+          "parent": "u2",
+          "child": "u13"
+        },
+        {
+          "parent": "u2",
+          "child": "u14"
+        },
+        {
+          "parent": "u2",
+          "child": "u15"
+        },
+        {
+          "parent": "u2",
+          "child": "u16"
+        },
+        {
+          "parent": "u2",
+          "child": "u17"
+        },
+        {
+          "parent": "u2",
+          "child": "u18"
+        },
+        {
+          "parent": "u2",
+          "child": "u19"
+        },
+        {
+          "parent": "u2",
+          "child": "u20"
+        },
+        {
+          "parent": "u2",
+          "child": "u21"
+        },
+        {
+          "parent": "u2",
+          "child": "u22"
+        },
+        {
+          "parent": "u2",
+          "child": "u23"
+        },
+        {
+          "parent": "u2",
+          "child": "u24"
+        },
+        {
+          "parent": "u2",
+          "child": "u25"
+        },
+        {
+          "parent": "u2",
+          "child": "u26"
+        },
+        {
+          "parent": "u2",
+          "child": "u27"
+        },
+        {
+          "parent": "u2",
+          "child": "u28"
+        },
+        {
+          "parent": "u28",
+          "child": "u29"
+        }
+      ]
+    },
+    "script": {
+      "nodes": [
+        {
+          "id": "s1",
+          "kind": "documentSymbol",
+          "range": {
+            "start": {
+              "line": 1,
+              "column": 1,
+              "offset": 0
+            },
+            "end": {
+              "line": 118,
+              "column": 3,
+              "offset": 3971
+            }
+          }
+        },
+        {
+          "id": "s2",
+          "kind": "statement",
+          "range": {
+            "start": {
+              "line": 1,
+              "column": 1,
+              "offset": 0
+            },
+            "end": {
+              "line": 1,
+              "column": 36,
+              "offset": 35
+            }
+          }
+        },
+        {
+          "id": "s3",
+          "kind": "statement",
+          "range": {
+            "start": {
+              "line": 2,
+              "column": 1,
+              "offset": 36
+            },
+            "end": {
+              "line": 2,
+              "column": 52,
+              "offset": 87
+            }
+          }
+        },
+        {
+          "id": "s4",
+          "kind": "statement",
+          "range": {
+            "start": {
+              "line": 3,
+              "column": 1,
+              "offset": 88
+            },
+            "end": {
+              "line": 3,
+              "column": 60,
+              "offset": 147
+            }
+          }
+        },
+        {
+          "id": "s5",
+          "kind": "statement",
+          "range": {
+            "start": {
+              "line": 4,
+              "column": 1,
+              "offset": 148
+            },
+            "end": {
+              "line": 4,
+              "column": 20,
+              "offset": 167
+            }
+          }
+        },
+        {
+          "id": "s6",
+          "kind": "statement",
+          "range": {
+            "start": {
+              "line": 6,
+              "column": 1,
+              "offset": 169
+            },
+            "end": {
+              "line": 6,
+              "column": 44,
+              "offset": 212
+            }
+          }
+        },
+        {
+          "id": "s7",
+          "kind": "statement",
+          "range": {
+            "start": {
+              "line": 7,
+              "column": 1,
+              "offset": 213
+            },
+            "end": {
+              "line": 7,
+              "column": 49,
+              "offset": 261
+            }
+          }
+        },
+        {
+          "id": "s8",
+          "kind": "statement",
+          "range": {
+            "start": {
+              "line": 8,
+              "column": 1,
+              "offset": 262
+            },
+            "end": {
+              "line": 8,
+              "column": 41,
+              "offset": 302
+            }
+          }
+        },
+        {
+          "id": "s9",
+          "kind": "statement",
+          "range": {
+            "start": {
+              "line": 10,
+              "column": 1,
+              "offset": 304
+            },
+            "end": {
+              "line": 60,
+              "column": 2,
+              "offset": 2407
+            }
+          }
+        },
+        {
+          "id": "s10",
+          "kind": "statement",
+          "range": {
+            "start": {
+              "line": 10,
+              "column": 16,
+              "offset": 319
+            },
+            "end": {
+              "line": 60,
+              "column": 2,
+              "offset": 2407
+            }
+          }
+        },
+        {
+          "id": "s11",
+          "kind": "block",
+          "range": {
+            "start": {
+              "line": 10,
+              "column": 31,
+              "offset": 334
+            },
+            "end": {
+              "line": 60,
+              "column": 2,
+              "offset": 2407
+            }
+          }
+        },
+        {
+          "id": "s12",
+          "kind": "statement",
+          "range": {
+            "start": {
+              "line": 11,
+              "column": 3,
+              "offset": 338
+            },
+            "end": {
+              "line": 16,
+              "column": 5,
+              "offset": 460
+            }
+          }
+        },
+        {
+          "id": "s13",
+          "kind": "statement",
+          "range": {
+            "start": {
+              "line": 18,
+              "column": 3,
+              "offset": 464
+            },
+            "end": {
+              "line": 18,
+              "column": 104,
+              "offset": 565
+            }
+          }
+        },
+        {
+          "id": "s14",
+          "kind": "statement",
+          "range": {
+            "start": {
+              "line": 19,
+              "column": 3,
+              "offset": 568
+            },
+            "end": {
+              "line": 19,
+              "column": 41,
+              "offset": 606
+            }
+          }
+        },
+        {
+          "id": "s15",
+          "kind": "statement",
+          "range": {
+            "start": {
+              "line": 21,
+              "column": 3,
+              "offset": 610
+            },
+            "end": {
+              "line": 59,
+              "column": 4,
+              "offset": 2405
+            }
+          }
+        },
+        {
+          "id": "s16",
+          "kind": "statement",
+          "range": {
+            "start": {
+              "line": 60,
+              "column": 2,
+              "offset": 2407
+            },
+            "end": {
+              "line": 60,
+              "column": 3,
+              "offset": 2408
+            }
+          }
+        },
+        {
+          "id": "s17",
+          "kind": "statement",
+          "range": {
+            "start": {
+              "line": 62,
+              "column": 1,
+              "offset": 2410
+            },
+            "end": {
+              "line": 68,
+              "column": 4,
+              "offset": 2772
+            }
+          }
+        },
+        {
+          "id": "s18",
+          "kind": "statement",
+          "range": {
+            "start": {
+              "line": 70,
+              "column": 1,
+              "offset": 2774
+            },
+            "end": {
+              "line": 85,
+              "column": 2,
+              "offset": 3215
+            }
+          }
+        },
+        {
+          "id": "s19",
+          "kind": "block",
+          "range": {
+            "start": {
+              "line": 70,
+              "column": 44,
+              "offset": 2817
+            },
+            "end": {
+              "line": 85,
+              "column": 2,
+              "offset": 3215
+            }
+          }
+        },
+        {
+          "id": "s20",
+          "kind": "statement",
+          "range": {
+            "start": {
+              "line": 71,
+              "column": 3,
+              "offset": 2821
+            },
+            "end": {
+              "line": 84,
+              "column": 4,
+              "offset": 3213
+            }
+          }
+        },
+        {
+          "id": "s21",
+          "kind": "statement",
+          "range": {
+            "start": {
+              "line": 73,
+              "column": 7,
+              "offset": 2865
+            },
+            "end": {
+              "line": 73,
+              "column": 47,
+              "offset": 2905
+            }
+          }
+        },
+        {
+          "id": "s22",
+          "kind": "statement",
+          "range": {
+            "start": {
+              "line": 75,
+              "column": 7,
+              "offset": 2941
+            },
+            "end": {
+              "line": 75,
+              "column": 76,
+              "offset": 3010
+            }
+          }
+        },
+        {
+          "id": "s23",
+          "kind": "statement",
+          "range": {
+            "start": {
+              "line": 77,
+              "column": 7,
+              "offset": 3035
+            },
+            "end": {
+              "line": 77,
+              "column": 17,
+              "offset": 3045
+            }
+          }
+        },
+        {
+          "id": "s24",
+          "kind": "statement",
+          "range": {
+            "start": {
+              "line": 79,
+              "column": 7,
+              "offset": 3077
+            },
+            "end": {
+              "line": 79,
+              "column": 35,
+              "offset": 3105
+            }
+          }
+        },
+        {
+          "id": "s25",
+          "kind": "statement",
+          "range": {
+            "start": {
+              "line": 81,
+              "column": 7,
+              "offset": 3133
+            },
+            "end": {
+              "line": 81,
+              "column": 50,
+              "offset": 3176
+            }
+          }
+        },
+        {
+          "id": "s26",
+          "kind": "statement",
+          "range": {
+            "start": {
+              "line": 83,
+              "column": 7,
+              "offset": 3196
+            },
+            "end": {
+              "line": 83,
+              "column": 20,
+              "offset": 3209
+            }
+          }
+        },
+        {
+          "id": "s27",
+          "kind": "statement",
+          "range": {
+            "start": {
+              "line": 85,
+              "column": 2,
+              "offset": 3215
+            },
+            "end": {
+              "line": 85,
+              "column": 3,
+              "offset": 3216
+            }
+          }
+        },
+        {
+          "id": "s28",
+          "kind": "statement",
+          "range": {
+            "start": {
+              "line": 87,
+              "column": 1,
+              "offset": 3218
+            },
+            "end": {
+              "line": 106,
+              "column": 2,
+              "offset": 3744
+            }
+          }
+        },
+        {
+          "id": "s29",
+          "kind": "block",
+          "range": {
+            "start": {
+              "line": 87,
+              "column": 75,
+              "offset": 3292
+            },
+            "end": {
+              "line": 106,
+              "column": 2,
+              "offset": 3744
+            }
+          }
+        },
+        {
+          "id": "s30",
+          "kind": "statement",
+          "range": {
+            "start": {
+              "line": 88,
+              "column": 3,
+              "offset": 3296
+            },
+            "end": {
+              "line": 88,
+              "column": 46,
+              "offset": 3339
+            }
+          }
+        },
+        {
+          "id": "s31",
+          "kind": "statement",
+          "range": {
+            "start": {
+              "line": 89,
+              "column": 3,
+              "offset": 3342
+            },
+            "end": {
+              "line": 89,
+              "column": 48,
+              "offset": 3387
+            }
+          }
+        },
+        {
+          "id": "s32",
+          "kind": "statement",
+          "range": {
+            "start": {
+              "line": 91,
+              "column": 3,
+              "offset": 3391
+            },
+            "end": {
+              "line": 92,
+              "column": 15,
+              "offset": 3444
+            }
+          }
+        },
+        {
+          "id": "s33",
+          "kind": "statement",
+          "range": {
+            "start": {
+              "line": 92,
+              "column": 5,
+              "offset": 3434
+            },
+            "end": {
+              "line": 92,
+              "column": 15,
+              "offset": 3444
+            }
+          }
+        },
+        {
+          "id": "s34",
+          "kind": "statement",
+          "range": {
+            "start": {
+              "line": 94,
+              "column": 3,
+              "offset": 3448
+            },
+            "end": {
+              "line": 105,
+              "column": 4,
+              "offset": 3742
+            }
+          }
+        },
+        {
+          "id": "s35",
+          "kind": "statement",
+          "range": {
+            "start": {
+              "line": 96,
+              "column": 7,
+              "offset": 3489
+            },
+            "end": {
+              "line": 96,
+              "column": 46,
+              "offset": 3528
+            }
+          }
+        },
+        {
+          "id": "s36",
+          "kind": "statement",
+          "range": {
+            "start": {
+              "line": 98,
+              "column": 7,
+              "offset": 3549
+            },
+            "end": {
+              "line": 98,
+              "column": 46,
+              "offset": 3588
+            }
+          }
+        },
+        {
+          "id": "s37",
+          "kind": "statement",
+          "range": {
+            "start": {
+              "line": 100,
+              "column": 7,
+              "offset": 3609
+            },
+            "end": {
+              "line": 100,
+              "column": 46,
+              "offset": 3648
+            }
+          }
+        },
+        {
+          "id": "s38",
+          "kind": "statement",
+          "range": {
+            "start": {
+              "line": 102,
+              "column": 7,
+              "offset": 3669
+            },
+            "end": {
+              "line": 102,
+              "column": 46,
+              "offset": 3708
+            }
+          }
+        },
+        {
+          "id": "s39",
+          "kind": "statement",
+          "range": {
+            "start": {
+              "line": 104,
+              "column": 7,
+              "offset": 3728
+            },
+            "end": {
+              "line": 104,
+              "column": 17,
+              "offset": 3738
+            }
+          }
+        },
+        {
+          "id": "s40",
+          "kind": "statement",
+          "range": {
+            "start": {
+              "line": 106,
+              "column": 2,
+              "offset": 3744
+            },
+            "end": {
+              "line": 106,
+              "column": 3,
+              "offset": 3745
+            }
+          }
+        },
+        {
+          "id": "s41",
+          "kind": "statement",
+          "range": {
+            "start": {
+              "line": 108,
+              "column": 1,
+              "offset": 3747
+            },
+            "end": {
+              "line": 118,
+              "column": 2,
+              "offset": 3970
+            }
+          }
+        },
+        {
+          "id": "s42",
+          "kind": "block",
+          "range": {
+            "start": {
+              "line": 108,
+              "column": 33,
+              "offset": 3779
+            },
+            "end": {
+              "line": 118,
+              "column": 2,
+              "offset": 3970
+            }
+          }
+        },
+        {
+          "id": "s43",
+          "kind": "statement",
+          "range": {
+            "start": {
+              "line": 109,
+              "column": 3,
+              "offset": 3783
+            },
+            "end": {
+              "line": 110,
+              "column": 12,
+              "offset": 3816
+            }
+          }
+        },
+        {
+          "id": "s44",
+          "kind": "statement",
+          "range": {
+            "start": {
+              "line": 110,
+              "column": 5,
+              "offset": 3809
+            },
+            "end": {
+              "line": 110,
+              "column": 12,
+              "offset": 3816
+            }
+          }
+        },
+        {
+          "id": "s45",
+          "kind": "statement",
+          "range": {
+            "start": {
+              "line": 112,
+              "column": 3,
+              "offset": 3822
+            },
+            "end": {
+              "line": 112,
+              "column": 49,
+              "offset": 3868
+            }
+          }
+        },
+        {
+          "id": "s46",
+          "kind": "statement",
+          "range": {
+            "start": {
+              "line": 114,
+              "column": 3,
+              "offset": 3872
+            },
+            "end": {
+              "line": 115,
+              "column": 30,
+              "offset": 3923
+            }
+          }
+        },
+        {
+          "id": "s47",
+          "kind": "statement",
+          "range": {
+            "start": {
+              "line": 115,
+              "column": 5,
+              "offset": 3898
+            },
+            "end": {
+              "line": 115,
+              "column": 30,
+              "offset": 3923
+            }
+          }
+        },
+        {
+          "id": "s48",
+          "kind": "statement",
+          "range": {
+            "start": {
+              "line": 117,
+              "column": 3,
+              "offset": 3927
+            },
+            "end": {
+              "line": 117,
+              "column": 44,
+              "offset": 3968
+            }
+          }
+        },
+        {
+          "id": "s49",
+          "kind": "statement",
+          "range": {
+            "start": {
+              "line": 118,
+              "column": 2,
+              "offset": 3970
+            },
+            "end": {
+              "line": 118,
+              "column": 3,
+              "offset": 3971
+            }
+          }
+        }
+      ],
+      "parentEdges": [
+        {
+          "parent": "s1",
+          "child": "s2"
+        },
+        {
+          "parent": "s1",
+          "child": "s3"
+        },
+        {
+          "parent": "s1",
+          "child": "s4"
+        },
+        {
+          "parent": "s1",
+          "child": "s5"
+        },
+        {
+          "parent": "s1",
+          "child": "s6"
+        },
+        {
+          "parent": "s1",
+          "child": "s7"
+        },
+        {
+          "parent": "s1",
+          "child": "s8"
+        },
+        {
+          "parent": "s1",
+          "child": "s9"
+        },
+        {
+          "parent": "s9",
+          "child": "s10"
+        },
+        {
+          "parent": "s10",
+          "child": "s11"
+        },
+        {
+          "parent": "s11",
+          "child": "s12"
+        },
+        {
+          "parent": "s11",
+          "child": "s13"
+        },
+        {
+          "parent": "s11",
+          "child": "s14"
+        },
+        {
+          "parent": "s11",
+          "child": "s15"
+        },
+        {
+          "parent": "s1",
+          "child": "s16"
+        },
+        {
+          "parent": "s1",
+          "child": "s17"
+        },
+        {
+          "parent": "s1",
+          "child": "s18"
+        },
+        {
+          "parent": "s18",
+          "child": "s19"
+        },
+        {
+          "parent": "s19",
+          "child": "s20"
+        },
+        {
+          "parent": "s20",
+          "child": "s21"
+        },
+        {
+          "parent": "s20",
+          "child": "s22"
+        },
+        {
+          "parent": "s20",
+          "child": "s23"
+        },
+        {
+          "parent": "s20",
+          "child": "s24"
+        },
+        {
+          "parent": "s20",
+          "child": "s25"
+        },
+        {
+          "parent": "s20",
+          "child": "s26"
+        },
+        {
+          "parent": "s1",
+          "child": "s27"
+        },
+        {
+          "parent": "s1",
+          "child": "s28"
+        },
+        {
+          "parent": "s28",
+          "child": "s29"
+        },
+        {
+          "parent": "s29",
+          "child": "s30"
+        },
+        {
+          "parent": "s29",
+          "child": "s31"
+        },
+        {
+          "parent": "s29",
+          "child": "s32"
+        },
+        {
+          "parent": "s32",
+          "child": "s33"
+        },
+        {
+          "parent": "s29",
+          "child": "s34"
+        },
+        {
+          "parent": "s34",
+          "child": "s35"
+        },
+        {
+          "parent": "s34",
+          "child": "s36"
+        },
+        {
+          "parent": "s34",
+          "child": "s37"
+        },
+        {
+          "parent": "s34",
+          "child": "s38"
+        },
+        {
+          "parent": "s34",
+          "child": "s39"
+        },
+        {
+          "parent": "s1",
+          "child": "s40"
+        },
+        {
+          "parent": "s1",
+          "child": "s41"
+        },
+        {
+          "parent": "s41",
+          "child": "s42"
+        },
+        {
+          "parent": "s42",
+          "child": "s43"
+        },
+        {
+          "parent": "s43",
+          "child": "s44"
+        },
+        {
+          "parent": "s42",
+          "child": "s45"
+        },
+        {
+          "parent": "s42",
+          "child": "s46"
+        },
+        {
+          "parent": "s46",
+          "child": "s47"
+        },
+        {
+          "parent": "s42",
+          "child": "s48"
+        },
+        {
+          "parent": "s1",
+          "child": "s49"
+        }
+      ]
+    },
+    "style": {
+      "nodes": [],
+      "parentEdges": []
+    }
+  },
+  "anchors": [
+    {
+      "id": "a1",
+      "range": {
+        "start": {
+          "line": 1,
+          "column": 28,
+          "offset": 27
+        },
+        "end": {
+          "line": 1,
+          "column": 35,
+          "offset": 34
+        }
+      },
+      "ownerId": "s2"
+    },
+    {
+      "id": "a2",
+      "range": {
+        "start": {
+          "line": 2,
+          "column": 25,
+          "offset": 60
+        },
+        "end": {
+          "line": 2,
+          "column": 51,
+          "offset": 86
+        }
+      },
+      "ownerId": "s3"
+    },
+    {
+      "id": "a3",
+      "range": {
+        "start": {
+          "line": 3,
+          "column": 29,
+          "offset": 116
+        },
+        "end": {
+          "line": 3,
+          "column": 59,
+          "offset": 146
+        }
+      },
+      "ownerId": "s4"
+    },
+    {
+      "id": "a4",
+      "range": {
+        "start": {
+          "line": 4,
+          "column": 8,
+          "offset": 155
+        },
+        "end": {
+          "line": 4,
+          "column": 19,
+          "offset": 166
+        }
+      },
+      "ownerId": "s5"
+    },
+    {
+      "id": "a5",
+      "range": {
+        "start": {
+          "line": 6,
+          "column": 15,
+          "offset": 183
+        },
+        "end": {
+          "line": 6,
+          "column": 43,
+          "offset": 211
+        }
+      },
+      "ownerId": "s6"
+    },
+    {
+      "id": "a6",
+      "range": {
+        "start": {
+          "line": 7,
+          "column": 15,
+          "offset": 227
+        },
+        "end": {
+          "line": 7,
+          "column": 48,
+          "offset": 260
+        }
+      },
+      "ownerId": "s7"
+    },
+    {
+      "id": "a7",
+      "range": {
+        "start": {
+          "line": 8,
+          "column": 15,
+          "offset": 276
+        },
+        "end": {
+          "line": 8,
+          "column": 40,
+          "offset": 301
+        }
+      },
+      "ownerId": "s8"
+    },
+    {
+      "id": "a8",
+      "range": {
+        "start": {
+          "line": 18,
+          "column": 70,
+          "offset": 531
+        },
+        "end": {
+          "line": 18,
+          "column": 80,
+          "offset": 541
+        }
+      },
+      "ownerId": "s13"
+    },
+    {
+      "id": "a9",
+      "range": {
+        "start": {
+          "line": 1,
+          "column": 10,
+          "offset": 9
+        },
+        "end": {
+          "line": 1,
+          "column": 20,
+          "offset": 19
+        }
+      },
+      "ownerId": "s2"
+    },
+    {
+      "id": "a10",
+      "range": {
+        "start": {
+          "line": 18,
+          "column": 81,
+          "offset": 542
+        },
+        "end": {
+          "line": 18,
+          "column": 88,
+          "offset": 549
+        }
+      },
+      "ownerId": "s13"
+    },
+    {
+      "id": "a11",
+      "range": {
+        "start": {
+          "line": 70,
+          "column": 10,
+          "offset": 2783
+        },
+        "end": {
+          "line": 70,
+          "column": 17,
+          "offset": 2790
+        }
+      },
+      "ownerId": "s18"
+    },
+    {
+      "id": "a12",
+      "range": {
+        "start": {
+          "line": 18,
+          "column": 90,
+          "offset": 551
+        },
+        "end": {
+          "line": 18,
+          "column": 102,
+          "offset": 563
+        }
+      },
+      "ownerId": "s13"
+    },
+    {
+      "id": "a13",
+      "range": {
+        "start": {
+          "line": 11,
+          "column": 9,
+          "offset": 344
+        },
+        "end": {
+          "line": 11,
+          "column": 21,
+          "offset": 356
+        }
+      },
+      "ownerId": "s12"
+    },
+    {
+      "id": "a14",
+      "range": {
+        "start": {
+          "line": 19,
+          "column": 19,
+          "offset": 584
+        },
+        "end": {
+          "line": 19,
+          "column": 30,
+          "offset": 595
+        }
+      },
+      "ownerId": "s14"
+    },
+    {
+      "id": "a15",
+      "range": {
+        "start": {
+          "line": 62,
+          "column": 7,
+          "offset": 2416
+        },
+        "end": {
+          "line": 62,
+          "column": 18,
+          "offset": 2427
+        }
+      },
+      "ownerId": "s17"
+    },
+    {
+      "id": "a16",
+      "range": {
+        "start": {
+          "line": 19,
+          "column": 31,
+          "offset": 596
+        },
+        "end": {
+          "line": 19,
+          "column": 39,
+          "offset": 604
+        }
+      },
+      "ownerId": "s14"
+    },
+    {
+      "id": "a17",
+      "range": {
+        "start": {
+          "line": 18,
+          "column": 58,
+          "offset": 519
+        },
+        "end": {
+          "line": 18,
+          "column": 66,
+          "offset": 527
+        }
+      },
+      "ownerId": "s13"
+    },
+    {
+      "id": "a18",
+      "range": {
+        "start": {
+          "line": 26,
+          "column": 44,
+          "offset": 752
+        },
+        "end": {
+          "line": 26,
+          "column": 57,
+          "offset": 765
+        }
+      },
+      "ownerId": "u5"
+    },
+    {
+      "id": "a19",
+      "range": {
+        "start": {
+          "line": 108,
+          "column": 10,
+          "offset": 3756
+        },
+        "end": {
+          "line": 108,
+          "column": 23,
+          "offset": 3769
+        }
+      },
+      "ownerId": "s41"
+    },
+    {
+      "id": "a20",
+      "range": {
+        "start": {
+          "line": 26,
+          "column": 58,
+          "offset": 766
+        },
+        "end": {
+          "line": 26,
+          "column": 73,
+          "offset": 781
+        }
+      },
+      "ownerId": "u5"
+    },
+    {
+      "id": "a21",
+      "range": {
+        "start": {
+          "line": 18,
+          "column": 28,
+          "offset": 489
+        },
+        "end": {
+          "line": 18,
+          "column": 43,
+          "offset": 504
+        }
+      },
+      "ownerId": "s13"
+    },
+    {
+      "id": "a22",
+      "range": {
+        "start": {
+          "line": 26,
+          "column": 77,
+          "offset": 785
+        },
+        "end": {
+          "line": 26,
+          "column": 86,
+          "offset": 794
+        }
+      },
+      "ownerId": "u6"
+    },
+    {
+      "id": "a23",
+      "range": {
+        "start": {
+          "line": 18,
+          "column": 45,
+          "offset": 506
+        },
+        "end": {
+          "line": 18,
+          "column": 54,
+          "offset": 515
+        }
+      },
+      "ownerId": "s13"
+    },
+    {
+      "id": "a24",
+      "range": {
+        "start": {
+          "line": 27,
+          "column": 43,
+          "offset": 844
+        },
+        "end": {
+          "line": 27,
+          "column": 56,
+          "offset": 857
+        }
+      },
+      "ownerId": "u8"
+    },
+    {
+      "id": "a25",
+      "range": {
+        "start": {
+          "line": 27,
+          "column": 57,
+          "offset": 858
+        },
+        "end": {
+          "line": 27,
+          "column": 71,
+          "offset": 872
+        }
+      },
+      "ownerId": "u8"
+    },
+    {
+      "id": "a26",
+      "range": {
+        "start": {
+          "line": 18,
+          "column": 12,
+          "offset": 473
+        },
+        "end": {
+          "line": 18,
+          "column": 26,
+          "offset": 487
+        }
+      },
+      "ownerId": "s13"
+    },
+    {
+      "id": "a27",
+      "range": {
+        "start": {
+          "line": 31,
+          "column": 45,
+          "offset": 959
+        },
+        "end": {
+          "line": 31,
+          "column": 52,
+          "offset": 966
+        }
+      },
+      "ownerId": "u9"
+    },
+    {
+      "id": "a28",
+      "range": {
+        "start": {
+          "line": 19,
+          "column": 9,
+          "offset": 574
+        },
+        "end": {
+          "line": 19,
+          "column": 16,
+          "offset": 581
+        }
+      },
+      "ownerId": "s14"
+    },
+    {
+      "id": "a29",
+      "range": {
+        "start": {
+          "line": 32,
+          "column": 24,
+          "offset": 1009
+        },
+        "end": {
+          "line": 32,
+          "column": 31,
+          "offset": 1016
+        }
+      },
+      "ownerId": "u11"
+    },
+    {
+      "id": "a30",
+      "range": {
+        "start": {
+          "line": 33,
+          "column": 8,
+          "offset": 1050
+        },
+        "end": {
+          "line": 33,
+          "column": 23,
+          "offset": 1065
+        }
+      },
+      "ownerId": "u13"
+    },
+    {
+      "id": "a31",
+      "range": {
+        "start": {
+          "line": 3,
+          "column": 8,
+          "offset": 95
+        },
+        "end": {
+          "line": 3,
+          "column": 23,
+          "offset": 110
+        }
+      },
+      "ownerId": "s4"
+    },
+    {
+      "id": "a32",
+      "range": {
+        "start": {
+          "line": 33,
+          "column": 55,
+          "offset": 1097
+        },
+        "end": {
+          "line": 33,
+          "column": 62,
+          "offset": 1104
+        }
+      },
+      "ownerId": "u13"
+    },
+    {
+      "id": "a33",
+      "range": {
+        "start": {
+          "line": 36,
+          "column": 8,
+          "offset": 1169
+        },
+        "end": {
+          "line": 36,
+          "column": 19,
+          "offset": 1180
+        }
+      },
+      "ownerId": "u14"
+    },
+    {
+      "id": "a34",
+      "range": {
+        "start": {
+          "line": 2,
+          "column": 8,
+          "offset": 43
+        },
+        "end": {
+          "line": 2,
+          "column": 19,
+          "offset": 54
+        }
+      },
+      "ownerId": "s3"
+    },
+    {
+      "id": "a35",
+      "range": {
+        "start": {
+          "line": 36,
+          "column": 40,
+          "offset": 1201
+        },
+        "end": {
+          "line": 36,
+          "column": 47,
+          "offset": 1208
+        }
+      },
+      "ownerId": "u14"
+    },
+    {
+      "id": "a36",
+      "range": {
+        "start": {
+          "line": 37,
+          "column": 8,
+          "offset": 1241
+        },
+        "end": {
+          "line": 37,
+          "column": 19,
+          "offset": 1252
+        }
+      },
+      "ownerId": "u15"
+    },
+    {
+      "id": "a37",
+      "range": {
+        "start": {
+          "line": 37,
+          "column": 40,
+          "offset": 1273
+        },
+        "end": {
+          "line": 37,
+          "column": 47,
+          "offset": 1280
+        }
+      },
+      "ownerId": "u15"
+    },
+    {
+      "id": "a38",
+      "range": {
+        "start": {
+          "line": 38,
+          "column": 8,
+          "offset": 1313
+        },
+        "end": {
+          "line": 38,
+          "column": 19,
+          "offset": 1324
+        }
+      },
+      "ownerId": "u16"
+    },
+    {
+      "id": "a39",
+      "range": {
+        "start": {
+          "line": 38,
+          "column": 40,
+          "offset": 1345
+        },
+        "end": {
+          "line": 38,
+          "column": 47,
+          "offset": 1352
+        }
+      },
+      "ownerId": "u16"
+    },
+    {
+      "id": "a40",
+      "range": {
+        "start": {
+          "line": 39,
+          "column": 8,
+          "offset": 1385
+        },
+        "end": {
+          "line": 39,
+          "column": 23,
+          "offset": 1400
+        }
+      },
+      "ownerId": "u17"
+    },
+    {
+      "id": "a41",
+      "range": {
+        "start": {
+          "line": 39,
+          "column": 55,
+          "offset": 1432
+        },
+        "end": {
+          "line": 39,
+          "column": 62,
+          "offset": 1439
+        }
+      },
+      "ownerId": "u17"
+    },
+    {
+      "id": "a42",
+      "range": {
+        "start": {
+          "line": 42,
+          "column": 8,
+          "offset": 1504
+        },
+        "end": {
+          "line": 42,
+          "column": 19,
+          "offset": 1515
+        }
+      },
+      "ownerId": "u18"
+    },
+    {
+      "id": "a43",
+      "range": {
+        "start": {
+          "line": 42,
+          "column": 40,
+          "offset": 1536
+        },
+        "end": {
+          "line": 42,
+          "column": 47,
+          "offset": 1543
+        }
+      },
+      "ownerId": "u18"
+    },
+    {
+      "id": "a44",
+      "range": {
+        "start": {
+          "line": 43,
+          "column": 8,
+          "offset": 1576
+        },
+        "end": {
+          "line": 43,
+          "column": 19,
+          "offset": 1587
+        }
+      },
+      "ownerId": "u19"
+    },
+    {
+      "id": "a45",
+      "range": {
+        "start": {
+          "line": 43,
+          "column": 40,
+          "offset": 1608
+        },
+        "end": {
+          "line": 43,
+          "column": 47,
+          "offset": 1615
+        }
+      },
+      "ownerId": "u19"
+    },
+    {
+      "id": "a46",
+      "range": {
+        "start": {
+          "line": 44,
+          "column": 8,
+          "offset": 1648
+        },
+        "end": {
+          "line": 44,
+          "column": 19,
+          "offset": 1659
+        }
+      },
+      "ownerId": "u20"
+    },
+    {
+      "id": "a47",
+      "range": {
+        "start": {
+          "line": 44,
+          "column": 40,
+          "offset": 1680
+        },
+        "end": {
+          "line": 44,
+          "column": 47,
+          "offset": 1687
+        }
+      },
+      "ownerId": "u20"
+    },
+    {
+      "id": "a48",
+      "range": {
+        "start": {
+          "line": 45,
+          "column": 8,
+          "offset": 1720
+        },
+        "end": {
+          "line": 45,
+          "column": 23,
+          "offset": 1735
+        }
+      },
+      "ownerId": "u21"
+    },
+    {
+      "id": "a49",
+      "range": {
+        "start": {
+          "line": 45,
+          "column": 55,
+          "offset": 1767
+        },
+        "end": {
+          "line": 45,
+          "column": 62,
+          "offset": 1774
+        }
+      },
+      "ownerId": "u21"
+    },
+    {
+      "id": "a50",
+      "range": {
+        "start": {
+          "line": 48,
+          "column": 8,
+          "offset": 1839
+        },
+        "end": {
+          "line": 48,
+          "column": 19,
+          "offset": 1850
+        }
+      },
+      "ownerId": "u22"
+    },
+    {
+      "id": "a51",
+      "range": {
+        "start": {
+          "line": 48,
+          "column": 40,
+          "offset": 1871
+        },
+        "end": {
+          "line": 48,
+          "column": 47,
+          "offset": 1878
+        }
+      },
+      "ownerId": "u22"
+    },
+    {
+      "id": "a52",
+      "range": {
+        "start": {
+          "line": 49,
+          "column": 8,
+          "offset": 1911
+        },
+        "end": {
+          "line": 49,
+          "column": 19,
+          "offset": 1922
+        }
+      },
+      "ownerId": "u23"
+    },
+    {
+      "id": "a53",
+      "range": {
+        "start": {
+          "line": 49,
+          "column": 40,
+          "offset": 1943
+        },
+        "end": {
+          "line": 49,
+          "column": 47,
+          "offset": 1950
+        }
+      },
+      "ownerId": "u23"
+    },
+    {
+      "id": "a54",
+      "range": {
+        "start": {
+          "line": 50,
+          "column": 8,
+          "offset": 1983
+        },
+        "end": {
+          "line": 50,
+          "column": 19,
+          "offset": 1994
+        }
+      },
+      "ownerId": "u24"
+    },
+    {
+      "id": "a55",
+      "range": {
+        "start": {
+          "line": 50,
+          "column": 40,
+          "offset": 2015
+        },
+        "end": {
+          "line": 50,
+          "column": 47,
+          "offset": 2022
+        }
+      },
+      "ownerId": "u24"
+    },
+    {
+      "id": "a56",
+      "range": {
+        "start": {
+          "line": 51,
+          "column": 8,
+          "offset": 2055
+        },
+        "end": {
+          "line": 51,
+          "column": 23,
+          "offset": 2070
+        }
+      },
+      "ownerId": "u25"
+    },
+    {
+      "id": "a57",
+      "range": {
+        "start": {
+          "line": 51,
+          "column": 55,
+          "offset": 2102
+        },
+        "end": {
+          "line": 51,
+          "column": 62,
+          "offset": 2109
+        }
+      },
+      "ownerId": "u25"
+    },
+    {
+      "id": "a58",
+      "range": {
+        "start": {
+          "line": 54,
+          "column": 8,
+          "offset": 2174
+        },
+        "end": {
+          "line": 54,
+          "column": 19,
+          "offset": 2185
+        }
+      },
+      "ownerId": "u26"
+    },
+    {
+      "id": "a59",
+      "range": {
+        "start": {
+          "line": 54,
+          "column": 40,
+          "offset": 2206
+        },
+        "end": {
+          "line": 54,
+          "column": 47,
+          "offset": 2213
+        }
+      },
+      "ownerId": "u26"
+    },
+    {
+      "id": "a60",
+      "range": {
+        "start": {
+          "line": 55,
+          "column": 8,
+          "offset": 2246
+        },
+        "end": {
+          "line": 55,
+          "column": 19,
+          "offset": 2257
+        }
+      },
+      "ownerId": "u27"
+    },
+    {
+      "id": "a61",
+      "range": {
+        "start": {
+          "line": 55,
+          "column": 40,
+          "offset": 2278
+        },
+        "end": {
+          "line": 55,
+          "column": 47,
+          "offset": 2285
+        }
+      },
+      "ownerId": "u27"
+    },
+    {
+      "id": "a62",
+      "range": {
+        "start": {
+          "line": 56,
+          "column": 45,
+          "offset": 2355
+        },
+        "end": {
+          "line": 56,
+          "column": 52,
+          "offset": 2362
+        }
+      },
+      "ownerId": "u28"
+    },
+    {
+      "id": "a63",
+      "range": {
+        "start": {
+          "line": 63,
+          "column": 24,
+          "offset": 2470
+        },
+        "end": {
+          "line": 63,
+          "column": 32,
+          "offset": 2478
+        }
+      },
+      "ownerId": "s17"
+    },
+    {
+      "id": "a64",
+      "range": {
+        "start": {
+          "line": 62,
+          "column": 22,
+          "offset": 2431
+        },
+        "end": {
+          "line": 62,
+          "column": 30,
+          "offset": 2439
+        }
+      },
+      "ownerId": "s17"
+    },
+    {
+      "id": "a65",
+      "range": {
+        "start": {
+          "line": 63,
+          "column": 41,
+          "offset": 2487
+        },
+        "end": {
+          "line": 63,
+          "column": 42,
+          "offset": 2488
+        }
+      },
+      "ownerId": "s17"
+    },
+    {
+      "id": "a66",
+      "range": {
+        "start": {
+          "line": 6,
+          "column": 8,
+          "offset": 176
+        },
+        "end": {
+          "line": 6,
+          "column": 9,
+          "offset": 177
+        }
+      },
+      "ownerId": "s6"
+    },
+    {
+      "id": "a67",
+      "range": {
+        "start": {
+          "line": 63,
+          "column": 65,
+          "offset": 2511
+        },
+        "end": {
+          "line": 63,
+          "column": 70,
+          "offset": 2516
+        }
+      },
+      "ownerId": "s17"
+    },
+    {
+      "id": "a68",
+      "range": {
+        "start": {
+          "line": 63,
+          "column": 14,
+          "offset": 2460
+        },
+        "end": {
+          "line": 63,
+          "column": 19,
+          "offset": 2465
+        }
+      },
+      "ownerId": "s17"
+    },
+    {
+      "id": "a69",
+      "range": {
+        "start": {
+          "line": 64,
+          "column": 35,
+          "offset": 2556
+        },
+        "end": {
+          "line": 64,
+          "column": 43,
+          "offset": 2564
+        }
+      },
+      "ownerId": "s17"
+    },
+    {
+      "id": "a70",
+      "range": {
+        "start": {
+          "line": 64,
+          "column": 52,
+          "offset": 2573
+        },
+        "end": {
+          "line": 64,
+          "column": 53,
+          "offset": 2574
+        }
+      },
+      "ownerId": "s17"
+    },
+    {
+      "id": "a71",
+      "range": {
+        "start": {
+          "line": 64,
+          "column": 83,
+          "offset": 2604
+        },
+        "end": {
+          "line": 64,
+          "column": 92,
+          "offset": 2613
+        }
+      },
+      "ownerId": "s17"
+    },
+    {
+      "id": "a72",
+      "range": {
+        "start": {
+          "line": 64,
+          "column": 21,
+          "offset": 2542
+        },
+        "end": {
+          "line": 64,
+          "column": 30,
+          "offset": 2551
+        }
+      },
+      "ownerId": "s17"
+    },
+    {
+      "id": "a73",
+      "range": {
+        "start": {
+          "line": 65,
+          "column": 16,
+          "offset": 2634
+        },
+        "end": {
+          "line": 65,
+          "column": 24,
+          "offset": 2642
+        }
+      },
+      "ownerId": "s17"
+    },
+    {
+      "id": "a74",
+      "range": {
+        "start": {
+          "line": 65,
+          "column": 33,
+          "offset": 2651
+        },
+        "end": {
+          "line": 65,
+          "column": 34,
+          "offset": 2652
+        }
+      },
+      "ownerId": "s17"
+    },
+    {
+      "id": "a75",
+      "range": {
+        "start": {
+          "line": 66,
+          "column": 22,
+          "offset": 2684
+        },
+        "end": {
+          "line": 66,
+          "column": 30,
+          "offset": 2692
+        }
+      },
+      "ownerId": "s17"
+    },
+    {
+      "id": "a76",
+      "range": {
+        "start": {
+          "line": 66,
+          "column": 39,
+          "offset": 2701
+        },
+        "end": {
+          "line": 66,
+          "column": 40,
+          "offset": 2702
+        }
+      },
+      "ownerId": "s17"
+    },
+    {
+      "id": "a77",
+      "range": {
+        "start": {
+          "line": 67,
+          "column": 19,
+          "offset": 2738
+        },
+        "end": {
+          "line": 67,
+          "column": 27,
+          "offset": 2746
+        }
+      },
+      "ownerId": "s17"
+    },
+    {
+      "id": "a78",
+      "range": {
+        "start": {
+          "line": 67,
+          "column": 36,
+          "offset": 2755
+        },
+        "end": {
+          "line": 67,
+          "column": 37,
+          "offset": 2756
+        }
+      },
+      "ownerId": "s17"
+    },
+    {
+      "id": "a79",
+      "range": {
+        "start": {
+          "line": 71,
+          "column": 11,
+          "offset": 2829
+        },
+        "end": {
+          "line": 71,
+          "column": 15,
+          "offset": 2833
+        }
+      },
+      "ownerId": "s20"
+    },
+    {
+      "id": "a80",
+      "range": {
+        "start": {
+          "line": 70,
+          "column": 27,
+          "offset": 2800
+        },
+        "end": {
+          "line": 70,
+          "column": 31,
+          "offset": 2804
+        }
+      },
+      "ownerId": "s18"
+    },
+    {
+      "id": "a81",
+      "range": {
+        "start": {
+          "line": 72,
+          "column": 10,
+          "offset": 2846
+        },
+        "end": {
+          "line": 72,
+          "column": 11,
+          "offset": 2847
+        }
+      },
+      "ownerId": "s20"
+    },
+    {
+      "id": "a82",
+      "range": {
+        "start": {
+          "line": 73,
+          "column": 14,
+          "offset": 2872
+        },
+        "end": {
+          "line": 73,
+          "column": 15,
+          "offset": 2873
+        }
+      },
+      "ownerId": "s21"
+    },
+    {
+      "id": "a83",
+      "range": {
+        "start": {
+          "line": 8,
+          "column": 8,
+          "offset": 269
+        },
+        "end": {
+          "line": 8,
+          "column": 9,
+          "offset": 270
+        }
+      },
+      "ownerId": "s8"
+    },
+    {
+      "id": "a84",
+      "range": {
+        "start": {
+          "line": 73,
+          "column": 25,
+          "offset": 2883
+        },
+        "end": {
+          "line": 73,
+          "column": 30,
+          "offset": 2888
+        }
+      },
+      "ownerId": "s21"
+    },
+    {
+      "id": "a85",
+      "range": {
+        "start": {
+          "line": 70,
+          "column": 18,
+          "offset": 2791
+        },
+        "end": {
+          "line": 70,
+          "column": 23,
+          "offset": 2796
+        }
+      },
+      "ownerId": "s18"
+    },
+    {
+      "id": "a86",
+      "range": {
+        "start": {
+          "line": 73,
+          "column": 32,
+          "offset": 2890
+        },
+        "end": {
+          "line": 73,
+          "column": 39,
+          "offset": 2897
+        }
+      },
+      "ownerId": "s21"
+    },
+    {
+      "id": "a87",
+      "range": {
+        "start": {
+          "line": 70,
+          "column": 33,
+          "offset": 2806
+        },
+        "end": {
+          "line": 70,
+          "column": 40,
+          "offset": 2813
+        }
+      },
+      "ownerId": "s18"
+    },
+    {
+      "id": "a88",
+      "range": {
+        "start": {
+          "line": 74,
+          "column": 10,
+          "offset": 2915
+        },
+        "end": {
+          "line": 74,
+          "column": 11,
+          "offset": 2916
+        }
+      },
+      "ownerId": "s20"
+    },
+    {
+      "id": "a89",
+      "range": {
+        "start": {
+          "line": 75,
+          "column": 14,
+          "offset": 2948
+        },
+        "end": {
+          "line": 75,
+          "column": 15,
+          "offset": 2949
+        }
+      },
+      "ownerId": "s22"
+    },
+    {
+      "id": "a90",
+      "range": {
+        "start": {
+          "line": 75,
+          "column": 32,
+          "offset": 2966
+        },
+        "end": {
+          "line": 75,
+          "column": 37,
+          "offset": 2971
+        }
+      },
+      "ownerId": "s22"
+    },
+    {
+      "id": "a91",
+      "range": {
+        "start": {
+          "line": 75,
+          "column": 39,
+          "offset": 2973
+        },
+        "end": {
+          "line": 75,
+          "column": 46,
+          "offset": 2980
+        }
+      },
+      "ownerId": "s22"
+    },
+    {
+      "id": "a92",
+      "range": {
+        "start": {
+          "line": 75,
+          "column": 58,
+          "offset": 2992
+        },
+        "end": {
+          "line": 75,
+          "column": 74,
+          "offset": 3008
+        }
+      },
+      "ownerId": "s22"
+    },
+    {
+      "id": "a93",
+      "range": {
+        "start": {
+          "line": 87,
+          "column": 10,
+          "offset": 3227
+        },
+        "end": {
+          "line": 87,
+          "column": 26,
+          "offset": 3243
+        }
+      },
+      "ownerId": "s28"
+    },
+    {
+      "id": "a94",
+      "range": {
+        "start": {
+          "line": 76,
+          "column": 10,
+          "offset": 3020
+        },
+        "end": {
+          "line": 76,
+          "column": 11,
+          "offset": 3021
+        }
+      },
+      "ownerId": "s20"
+    },
+    {
+      "id": "a95",
+      "range": {
+        "start": {
+          "line": 78,
+          "column": 10,
+          "offset": 3055
+        },
+        "end": {
+          "line": 78,
+          "column": 11,
+          "offset": 3056
+        }
+      },
+      "ownerId": "s20"
+    },
+    {
+      "id": "a96",
+      "range": {
+        "start": {
+          "line": 79,
+          "column": 14,
+          "offset": 3084
+        },
+        "end": {
+          "line": 79,
+          "column": 15,
+          "offset": 3085
+        }
+      },
+      "ownerId": "s24"
+    },
+    {
+      "id": "a97",
+      "range": {
+        "start": {
+          "line": 79,
+          "column": 28,
+          "offset": 3098
+        },
+        "end": {
+          "line": 79,
+          "column": 33,
+          "offset": 3103
+        }
+      },
+      "ownerId": "s24"
+    },
+    {
+      "id": "a98",
+      "range": {
+        "start": {
+          "line": 80,
+          "column": 10,
+          "offset": 3115
+        },
+        "end": {
+          "line": 80,
+          "column": 11,
+          "offset": 3116
+        }
+      },
+      "ownerId": "s20"
+    },
+    {
+      "id": "a99",
+      "range": {
+        "start": {
+          "line": 81,
+          "column": 14,
+          "offset": 3140
+        },
+        "end": {
+          "line": 81,
+          "column": 15,
+          "offset": 3141
+        }
+      },
+      "ownerId": "s25"
+    },
+    {
+      "id": "a100",
+      "range": {
+        "start": {
+          "line": 81,
+          "column": 25,
+          "offset": 3151
+        },
+        "end": {
+          "line": 81,
+          "column": 30,
+          "offset": 3156
+        }
+      },
+      "ownerId": "s25"
+    },
+    {
+      "id": "a101",
+      "range": {
+        "start": {
+          "line": 81,
+          "column": 32,
+          "offset": 3158
+        },
+        "end": {
+          "line": 81,
+          "column": 48,
+          "offset": 3174
+        }
+      },
+      "ownerId": "s25"
+    },
+    {
+      "id": "a102",
+      "range": {
+        "start": {
+          "line": 83,
+          "column": 14,
+          "offset": 3203
+        },
+        "end": {
+          "line": 83,
+          "column": 19,
+          "offset": 3208
+        }
+      },
+      "ownerId": "s26"
+    },
+    {
+      "id": "a103",
+      "range": {
+        "start": {
+          "line": 88,
+          "column": 30,
+          "offset": 3323
+        },
+        "end": {
+          "line": 88,
+          "column": 44,
+          "offset": 3337
+        }
+      },
+      "ownerId": "s30"
+    },
+    {
+      "id": "a104",
+      "range": {
+        "start": {
+          "line": 87,
+          "column": 29,
+          "offset": 3246
+        },
+        "end": {
+          "line": 87,
+          "column": 43,
+          "offset": 3260
+        }
+      },
+      "ownerId": "s28"
+    },
+    {
+      "id": "a105",
+      "range": {
+        "start": {
+          "line": 89,
+          "column": 31,
+          "offset": 3370
+        },
+        "end": {
+          "line": 89,
+          "column": 46,
+          "offset": 3385
+        }
+      },
+      "ownerId": "s31"
+    },
+    {
+      "id": "a106",
+      "range": {
+        "start": {
+          "line": 87,
+          "column": 45,
+          "offset": 3262
+        },
+        "end": {
+          "line": 87,
+          "column": 60,
+          "offset": 3277
+        }
+      },
+      "ownerId": "s28"
+    },
+    {
+      "id": "a107",
+      "range": {
+        "start": {
+          "line": 91,
+          "column": 13,
+          "offset": 3401
+        },
+        "end": {
+          "line": 91,
+          "column": 21,
+          "offset": 3409
+        }
+      },
+      "ownerId": "s32"
+    },
+    {
+      "id": "a108",
+      "range": {
+        "start": {
+          "line": 89,
+          "column": 9,
+          "offset": 3348
+        },
+        "end": {
+          "line": 89,
+          "column": 17,
+          "offset": 3356
+        }
+      },
+      "ownerId": "s31"
+    },
+    {
+      "id": "a109",
+      "range": {
+        "start": {
+          "line": 91,
+          "column": 32,
+          "offset": 3420
+        },
+        "end": {
+          "line": 91,
+          "column": 39,
+          "offset": 3427
+        }
+      },
+      "ownerId": "s32"
+    },
+    {
+      "id": "a110",
+      "range": {
+        "start": {
+          "line": 88,
+          "column": 9,
+          "offset": 3302
+        },
+        "end": {
+          "line": 88,
+          "column": 16,
+          "offset": 3309
+        }
+      },
+      "ownerId": "s30"
+    },
+    {
+      "id": "a111",
+      "range": {
+        "start": {
+          "line": 94,
+          "column": 11,
+          "offset": 3456
+        },
+        "end": {
+          "line": 94,
+          "column": 20,
+          "offset": 3465
+        }
+      },
+      "ownerId": "s34"
+    },
+    {
+      "id": "a112",
+      "range": {
+        "start": {
+          "line": 87,
+          "column": 62,
+          "offset": 3279
+        },
+        "end": {
+          "line": 87,
+          "column": 71,
+          "offset": 3288
+        }
+      },
+      "ownerId": "s28"
+    },
+    {
+      "id": "a113",
+      "range": {
+        "start": {
+          "line": 96,
+          "column": 15,
+          "offset": 3497
+        },
+        "end": {
+          "line": 96,
+          "column": 23,
+          "offset": 3505
+        }
+      },
+      "ownerId": "s35"
+    },
+    {
+      "id": "a114",
+      "range": {
+        "start": {
+          "line": 96,
+          "column": 26,
+          "offset": 3508
+        },
+        "end": {
+          "line": 96,
+          "column": 33,
+          "offset": 3515
+        }
+      },
+      "ownerId": "s35"
+    },
+    {
+      "id": "a115",
+      "range": {
+        "start": {
+          "line": 98,
+          "column": 15,
+          "offset": 3557
+        },
+        "end": {
+          "line": 98,
+          "column": 23,
+          "offset": 3565
+        }
+      },
+      "ownerId": "s36"
+    },
+    {
+      "id": "a116",
+      "range": {
+        "start": {
+          "line": 98,
+          "column": 26,
+          "offset": 3568
+        },
+        "end": {
+          "line": 98,
+          "column": 33,
+          "offset": 3575
+        }
+      },
+      "ownerId": "s36"
+    },
+    {
+      "id": "a117",
+      "range": {
+        "start": {
+          "line": 100,
+          "column": 15,
+          "offset": 3617
+        },
+        "end": {
+          "line": 100,
+          "column": 23,
+          "offset": 3625
+        }
+      },
+      "ownerId": "s37"
+    },
+    {
+      "id": "a118",
+      "range": {
+        "start": {
+          "line": 100,
+          "column": 26,
+          "offset": 3628
+        },
+        "end": {
+          "line": 100,
+          "column": 33,
+          "offset": 3635
+        }
+      },
+      "ownerId": "s37"
+    },
+    {
+      "id": "a119",
+      "range": {
+        "start": {
+          "line": 102,
+          "column": 15,
+          "offset": 3677
+        },
+        "end": {
+          "line": 102,
+          "column": 23,
+          "offset": 3685
+        }
+      },
+      "ownerId": "s38"
+    },
+    {
+      "id": "a120",
+      "range": {
+        "start": {
+          "line": 102,
+          "column": 26,
+          "offset": 3688
+        },
+        "end": {
+          "line": 102,
+          "column": 33,
+          "offset": 3695
+        }
+      },
+      "ownerId": "s38"
+    },
+    {
+      "id": "a121",
+      "range": {
+        "start": {
+          "line": 109,
+          "column": 7,
+          "offset": 3787
+        },
+        "end": {
+          "line": 109,
+          "column": 14,
+          "offset": 3794
+        }
+      },
+      "ownerId": "s43"
+    },
+    {
+      "id": "a122",
+      "range": {
+        "start": {
+          "line": 108,
+          "column": 24,
+          "offset": 3770
+        },
+        "end": {
+          "line": 108,
+          "column": 31,
+          "offset": 3777
+        }
+      },
+      "ownerId": "s41"
+    },
+    {
+      "id": "a123",
+      "range": {
+        "start": {
+          "line": 112,
+          "column": 30,
+          "offset": 3849
+        },
+        "end": {
+          "line": 112,
+          "column": 37,
+          "offset": 3856
+        }
+      },
+      "ownerId": "s45"
+    },
+    {
+      "id": "a124",
+      "range": {
+        "start": {
+          "line": 114,
+          "column": 7,
+          "offset": 3876
+        },
+        "end": {
+          "line": 114,
+          "column": 14,
+          "offset": 3883
+        }
+      },
+      "ownerId": "s46"
+    },
+    {
+      "id": "a125",
+      "range": {
+        "start": {
+          "line": 112,
+          "column": 19,
+          "offset": 3838
+        },
+        "end": {
+          "line": 112,
+          "column": 26,
+          "offset": 3845
+        }
+      },
+      "ownerId": "s45"
+    },
+    {
+      "id": "a126",
+      "range": {
+        "start": {
+          "line": 115,
+          "column": 12,
+          "offset": 3905
+        },
+        "end": {
+          "line": 115,
+          "column": 13,
+          "offset": 3906
+        }
+      },
+      "ownerId": "s47"
+    },
+    {
+      "id": "a127",
+      "range": {
+        "start": {
+          "line": 7,
+          "column": 8,
+          "offset": 220
+        },
+        "end": {
+          "line": 7,
+          "column": 9,
+          "offset": 221
+        }
+      },
+      "ownerId": "s7"
+    },
+    {
+      "id": "a128",
+      "range": {
+        "start": {
+          "line": 115,
+          "column": 21,
+          "offset": 3914
+        },
+        "end": {
+          "line": 115,
+          "column": 28,
+          "offset": 3921
+        }
+      },
+      "ownerId": "s47"
+    },
+    {
+      "id": "a129",
+      "range": {
+        "start": {
+          "line": 112,
+          "column": 10,
+          "offset": 3829
+        },
+        "end": {
+          "line": 112,
+          "column": 17,
+          "offset": 3836
+        }
+      },
+      "ownerId": "s45"
+    },
+    {
+      "id": "a130",
+      "range": {
+        "start": {
+          "line": 117,
+          "column": 10,
+          "offset": 3934
+        },
+        "end": {
+          "line": 117,
+          "column": 11,
+          "offset": 3935
+        }
+      },
+      "ownerId": "s48"
+    },
+    {
+      "id": "a131",
+      "range": {
+        "start": {
+          "line": 117,
+          "column": 19,
+          "offset": 3943
+        },
+        "end": {
+          "line": 117,
+          "column": 26,
+          "offset": 3950
+        }
+      },
+      "ownerId": "s48"
+    },
+    {
+      "id": "a132",
+      "range": {
+        "start": {
+          "line": 117,
+          "column": 36,
+          "offset": 3960
+        },
+        "end": {
+          "line": 117,
+          "column": 43,
+          "offset": 3967
+        }
+      },
+      "ownerId": "s48"
+    }
+  ],
+  "resources": [
+    {
+      "id": "r1",
+      "path": "react",
+      "type": "package"
+    },
+    {
+      "id": "r2",
+      "path": "./components/DigitButton",
+      "type": "project-file"
+    },
+    {
+      "id": "r3",
+      "path": "./components/OperationButton",
+      "type": "project-file"
+    },
+    {
+      "id": "r4",
+      "path": "./App.css",
+      "type": "project-file"
+    },
+    {
+      "id": "r5",
+      "path": "./constants/ActionsType.js",
+      "type": "project-file"
+    },
+    {
+      "id": "r6",
+      "path": "./constants/IntegerFormatter.js",
+      "type": "project-file"
+    },
+    {
+      "id": "r7",
+      "path": "./constants/Reducers.js",
+      "type": "project-file"
+    }
+  ],
+  "relations": [
+    {
+      "type": "resource",
+      "from": "a1",
+      "to": "r1"
+    },
+    {
+      "type": "resource",
+      "from": "a2",
+      "to": "r2"
+    },
+    {
+      "type": "resource",
+      "from": "a3",
+      "to": "r3"
+    },
+    {
+      "type": "resource",
+      "from": "a4",
+      "to": "r4"
+    },
+    {
+      "type": "resource",
+      "from": "a5",
+      "to": "r5"
+    },
+    {
+      "type": "resource",
+      "from": "a6",
+      "to": "r6"
+    },
+    {
+      "type": "resource",
+      "from": "a7",
+      "to": "r7"
+    },
+    {
+      "type": "reference",
+      "from": "a8",
+      "to": "a9"
+    },
+    {
+      "type": "reference",
+      "from": "a10",
+      "to": "a11"
+    },
+    {
+      "type": "reference",
+      "from": "a12",
+      "to": "a13"
+    },
+    {
+      "type": "reference",
+      "from": "a14",
+      "to": "a15"
+    },
+    {
+      "type": "reference",
+      "from": "a16",
+      "to": "a17"
+    },
+    {
+      "type": "binding",
+      "from": "a18",
+      "to": "a19"
+    },
+    {
+      "type": "binding",
+      "from": "a20",
+      "to": "a21"
+    },
+    {
+      "type": "binding",
+      "from": "a22",
+      "to": "a23"
+    },
+    {
+      "type": "binding",
+      "from": "a24",
+      "to": "a19"
+    },
+    {
+      "type": "binding",
+      "from": "a25",
+      "to": "a26"
+    },
+    {
+      "type": "binding",
+      "from": "a27",
+      "to": "a28"
+    },
+    {
+      "type": "binding",
+      "from": "a29",
+      "to": "a28"
+    },
+    {
+      "type": "binding",
+      "from": "a30",
+      "to": "a31"
+    },
+    {
+      "type": "binding",
+      "from": "a32",
+      "to": "a28"
+    },
+    {
+      "type": "binding",
+      "from": "a33",
+      "to": "a34"
+    },
+    {
+      "type": "binding",
+      "from": "a35",
+      "to": "a28"
+    },
+    {
+      "type": "binding",
+      "from": "a36",
+      "to": "a34"
+    },
+    {
+      "type": "binding",
+      "from": "a37",
+      "to": "a28"
+    },
+    {
+      "type": "binding",
+      "from": "a38",
+      "to": "a34"
+    },
+    {
+      "type": "binding",
+      "from": "a39",
+      "to": "a28"
+    },
+    {
+      "type": "binding",
+      "from": "a40",
+      "to": "a31"
+    },
+    {
+      "type": "binding",
+      "from": "a41",
+      "to": "a28"
+    },
+    {
+      "type": "binding",
+      "from": "a42",
+      "to": "a34"
+    },
+    {
+      "type": "binding",
+      "from": "a43",
+      "to": "a28"
+    },
+    {
+      "type": "binding",
+      "from": "a44",
+      "to": "a34"
+    },
+    {
+      "type": "binding",
+      "from": "a45",
+      "to": "a28"
+    },
+    {
+      "type": "binding",
+      "from": "a46",
+      "to": "a34"
+    },
+    {
+      "type": "binding",
+      "from": "a47",
+      "to": "a28"
+    },
+    {
+      "type": "binding",
+      "from": "a48",
+      "to": "a31"
+    },
+    {
+      "type": "binding",
+      "from": "a49",
+      "to": "a28"
+    },
+    {
+      "type": "binding",
+      "from": "a50",
+      "to": "a34"
+    },
+    {
+      "type": "binding",
+      "from": "a51",
+      "to": "a28"
+    },
+    {
+      "type": "binding",
+      "from": "a52",
+      "to": "a34"
+    },
+    {
+      "type": "binding",
+      "from": "a53",
+      "to": "a28"
+    },
+    {
+      "type": "binding",
+      "from": "a54",
+      "to": "a34"
+    },
+    {
+      "type": "binding",
+      "from": "a55",
+      "to": "a28"
+    },
+    {
+      "type": "binding",
+      "from": "a56",
+      "to": "a31"
+    },
+    {
+      "type": "binding",
+      "from": "a57",
+      "to": "a28"
+    },
+    {
+      "type": "binding",
+      "from": "a58",
+      "to": "a34"
+    },
+    {
+      "type": "binding",
+      "from": "a59",
+      "to": "a28"
+    },
+    {
+      "type": "binding",
+      "from": "a60",
+      "to": "a34"
+    },
+    {
+      "type": "binding",
+      "from": "a61",
+      "to": "a28"
+    },
+    {
+      "type": "binding",
+      "from": "a62",
+      "to": "a28"
+    },
+    {
+      "type": "reference",
+      "from": "a63",
+      "to": "a64"
+    },
+    {
+      "type": "reference",
+      "from": "a65",
+      "to": "a66"
+    },
+    {
+      "type": "reference",
+      "from": "a67",
+      "to": "a68"
+    },
+    {
+      "type": "reference",
+      "from": "a69",
+      "to": "a64"
+    },
+    {
+      "type": "reference",
+      "from": "a70",
+      "to": "a66"
+    },
+    {
+      "type": "reference",
+      "from": "a71",
+      "to": "a72"
+    },
+    {
+      "type": "reference",
+      "from": "a73",
+      "to": "a64"
+    },
+    {
+      "type": "reference",
+      "from": "a74",
+      "to": "a66"
+    },
+    {
+      "type": "reference",
+      "from": "a75",
+      "to": "a64"
+    },
+    {
+      "type": "reference",
+      "from": "a76",
+      "to": "a66"
+    },
+    {
+      "type": "reference",
+      "from": "a77",
+      "to": "a64"
+    },
+    {
+      "type": "reference",
+      "from": "a78",
+      "to": "a66"
+    },
+    {
+      "type": "reference",
+      "from": "a79",
+      "to": "a80"
+    },
+    {
+      "type": "reference",
+      "from": "a81",
+      "to": "a66"
+    },
+    {
+      "type": "reference",
+      "from": "a82",
+      "to": "a83"
+    },
+    {
+      "type": "reference",
+      "from": "a84",
+      "to": "a85"
+    },
+    {
+      "type": "reference",
+      "from": "a86",
+      "to": "a87"
+    },
+    {
+      "type": "reference",
+      "from": "a88",
+      "to": "a66"
+    },
+    {
+      "type": "reference",
+      "from": "a89",
+      "to": "a83"
+    },
+    {
+      "type": "reference",
+      "from": "a90",
+      "to": "a85"
+    },
+    {
+      "type": "reference",
+      "from": "a91",
+      "to": "a87"
+    },
+    {
+      "type": "reference",
+      "from": "a92",
+      "to": "a93"
+    },
+    {
+      "type": "reference",
+      "from": "a94",
+      "to": "a66"
+    },
+    {
+      "type": "reference",
+      "from": "a95",
+      "to": "a66"
+    },
+    {
+      "type": "reference",
+      "from": "a96",
+      "to": "a83"
+    },
+    {
+      "type": "reference",
+      "from": "a97",
+      "to": "a85"
+    },
+    {
+      "type": "reference",
+      "from": "a98",
+      "to": "a66"
+    },
+    {
+      "type": "reference",
+      "from": "a99",
+      "to": "a83"
+    },
+    {
+      "type": "reference",
+      "from": "a100",
+      "to": "a85"
+    },
+    {
+      "type": "reference",
+      "from": "a101",
+      "to": "a93"
+    },
+    {
+      "type": "reference",
+      "from": "a102",
+      "to": "a85"
+    },
+    {
+      "type": "reference",
+      "from": "a103",
+      "to": "a104"
+    },
+    {
+      "type": "reference",
+      "from": "a105",
+      "to": "a106"
+    },
+    {
+      "type": "reference",
+      "from": "a107",
+      "to": "a108"
+    },
+    {
+      "type": "reference",
+      "from": "a109",
+      "to": "a110"
+    },
+    {
+      "type": "reference",
+      "from": "a111",
+      "to": "a112"
+    },
+    {
+      "type": "reference",
+      "from": "a113",
+      "to": "a108"
+    },
+    {
+      "type": "reference",
+      "from": "a114",
+      "to": "a110"
+    },
+    {
+      "type": "reference",
+      "from": "a115",
+      "to": "a108"
+    },
+    {
+      "type": "reference",
+      "from": "a116",
+      "to": "a110"
+    },
+    {
+      "type": "reference",
+      "from": "a117",
+      "to": "a108"
+    },
+    {
+      "type": "reference",
+      "from": "a118",
+      "to": "a110"
+    },
+    {
+      "type": "reference",
+      "from": "a119",
+      "to": "a108"
+    },
+    {
+      "type": "reference",
+      "from": "a120",
+      "to": "a110"
+    },
+    {
+      "type": "reference",
+      "from": "a121",
+      "to": "a122"
+    },
+    {
+      "type": "reference",
+      "from": "a123",
+      "to": "a122"
+    },
+    {
+      "type": "reference",
+      "from": "a124",
+      "to": "a125"
+    },
+    {
+      "type": "reference",
+      "from": "a126",
+      "to": "a127"
+    },
+    {
+      "type": "reference",
+      "from": "a128",
+      "to": "a129"
+    },
+    {
+      "type": "reference",
+      "from": "a130",
+      "to": "a127"
+    },
+    {
+      "type": "reference",
+      "from": "a131",
+      "to": "a129"
+    },
+    {
+      "type": "reference",
+      "from": "a132",
+      "to": "a125"
+    }
+  ],
+  "annotationStatus": "automatic-draft"
+}

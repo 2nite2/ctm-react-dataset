@@ -1,0 +1,49 @@
+{
+  "project": "React-ToDoList",
+  "sourceRepository": "https://github.com/ravindudinushan/React-ToDoList",
+  "sourceCommit": "de6baf1de85808ed4ff51581f88088fb6da41ec8",
+  "sourceLicense": "MIT",
+  "licenseName": "MIT License",
+  "redistribution": "source-included-under-upstream-license",
+  "id": "001",
+  "generatedFile": "decomponentized/samples/001/React-ToDoList__App__inline__TodoInput.jsx",
+  "description": "Replace the first TodoInput call only. Other call sites are unchanged.",
+  "replaces": {
+    "parentComponentCall": "TodoInput",
+    "parentImport": "./components/TodoInput",
+    "parentSample": "raw-react/samples/001/App.jsx",
+    "inlinedChildSample": "raw-react/samples/002/TodoInput.jsx",
+    "parentProjectRelativePath": "reactjs-todolist/src/App.jsx",
+    "inlinedChildProjectRelativePath": "reactjs-todolist/src/components/TodoInput.jsx"
+  },
+  "originalParentCall": "<TodoInput todoValue={todoValue} setTodoValue={setTodoValue} handleAddTodos={handleAddTodos} />",
+  "originalParentRange": {
+    "start": {
+      "line": 51,
+      "column": 7,
+      "offset": 1128
+    },
+    "end": {
+      "line": 51,
+      "column": 102,
+      "offset": 1223
+    }
+  },
+  "hasVFor": false,
+  "inlinedRegionInGeneratedFile": {
+    "start": {
+      "line": 50,
+      "column": 7,
+      "offset": 1081
+    },
+    "end": {
+      "line": 58,
+      "column": 18,
+      "offset": 1394
+    }
+  },
+  "referenceJSX": "<header>\n            <input value={todoValue} onChange={(e) => {\n                setTodoValue(e.target.value)\n            }} placeholder=\"Enter todo...\" />\n            <button onClick={() => {\n                handleAddTodos(todoValue)\n                setTodoValue('')\n            }}>Add</button>\n        </header>",
+  "generationNotes": [
+    "Textual JSX inlining with prop substitution. The original parent path is the compilation context."
+  ]
+}

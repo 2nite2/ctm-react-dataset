@@ -1,0 +1,93 @@
+[
+  {
+    "id": "001",
+    "project": "React-ToDoList",
+    "reactFile": "App.jsx",
+    "sourceRepository": "https://github.com/ravindudinushan/React-ToDoList",
+    "sourceCommit": "de6baf1de85808ed4ff51581f88088fb6da41ec8",
+    "sourceLicense": "MIT",
+    "projectRelativePath": "reactjs-todolist/src/App.jsx",
+    "datasetPath": "raw-react/samples/001/App.jsx",
+    "licenseName": "MIT License",
+    "redistribution": "source-included-under-upstream-license",
+    "sha256": "2d50fac3757914675c8d753f3829540d14eda5c1c654c8f34109affd8c67b656"
+  },
+  {
+    "id": "002",
+    "project": "React-ToDoList",
+    "reactFile": "TodoInput.jsx",
+    "sourceRepository": "https://github.com/ravindudinushan/React-ToDoList",
+    "sourceCommit": "de6baf1de85808ed4ff51581f88088fb6da41ec8",
+    "sourceLicense": "MIT",
+    "projectRelativePath": "reactjs-todolist/src/components/TodoInput.jsx",
+    "datasetPath": "raw-react/samples/002/TodoInput.jsx",
+    "licenseName": "MIT License",
+    "redistribution": "source-included-under-upstream-license",
+    "sha256": "d81c1efbcf76e82aa46b6d525a826ec5be7e0f62207c4fa781dc5d56da017933"
+  },
+  {
+    "id": "003",
+    "project": "React-ToDoList",
+    "reactFile": "TodoList.jsx",
+    "sourceRepository": "https://github.com/ravindudinushan/React-ToDoList",
+    "sourceCommit": "de6baf1de85808ed4ff51581f88088fb6da41ec8",
+    "sourceLicense": "MIT",
+    "projectRelativePath": "reactjs-todolist/src/components/TodoList.jsx",
+    "datasetPath": "raw-react/samples/003/TodoList.jsx",
+    "licenseName": "MIT License",
+    "redistribution": "source-included-under-upstream-license",
+    "sha256": "7e546f5d194258eef51fd312d1d9c69956ff1b07b71cbfd2d106673c47c341e4"
+  },
+  {
+    "id": "004",
+    "project": "React-ToDoList",
+    "reactFile": "TodoCard.jsx",
+    "sourceRepository": "https://github.com/ravindudinushan/React-ToDoList",
+    "sourceCommit": "de6baf1de85808ed4ff51581f88088fb6da41ec8",
+    "sourceLicense": "MIT",
+    "projectRelativePath": "reactjs-todolist/src/components/TodoCard.jsx",
+    "datasetPath": "raw-react/samples/004/TodoCard.jsx",
+    "licenseName": "MIT License",
+    "redistribution": "source-included-under-upstream-license",
+    "sha256": "5944feae1da710d092084ec442234955ed12e01f8310c141096962223c0f1e06"
+  },
+  {
+    "id": "005",
+    "project": "calculator-in-react",
+    "reactFile": "App.jsx",
+    "sourceRepository": "https://github.com/Falcowoski/calculator-in-react",
+    "sourceCommit": "d4a777cf6848af0001c4d170df125a0d8baffbff",
+    "sourceLicense": "MIT",
+    "projectRelativePath": "src/App.jsx",
+    "datasetPath": "raw-react/samples/005/App.jsx",
+    "licenseName": "MIT License",
+    "redistribution": "source-included-under-upstream-license",
+    "sha256": "b2306631a5a441cb35f6aa2d2633414810ca2ae8364f42e1b1f9e7e5b25b5ac0"
+  },
+  {
+    "id": "006",
+    "project": "calculator-in-react",
+    "reactFile": "DigitButton.jsx",
+    "sourceRepository": "https://github.com/Falcowoski/calculator-in-react",
+    "sourceCommit": "d4a777cf6848af0001c4d170df125a0d8baffbff",
+    "sourceLicense": "MIT",
+    "projectRelativePath": "src/components/DigitButton.jsx",
+    "datasetPath": "raw-react/samples/006/DigitButton.jsx",
+    "licenseName": "MIT License",
+    "redistribution": "source-included-under-upstream-license",
+    "sha256": "6cac5316533a9ca25b4cfa1039c7bf92b26023d0c7fad6c377fb694f0fc1305d"
+  },
+  {
+    "id": "007",
+    "project": "calculator-in-react",
+    "reactFile": "OperationButton.jsx",
+    "sourceRepository": "https://github.com/Falcowoski/calculator-in-react",
+    "sourceCommit": "d4a777cf6848af0001c4d170df125a0d8baffbff",
+    "sourceLicense": "MIT",
+    "projectRelativePath": "src/components/OperationButton.jsx",
+    "datasetPath": "raw-react/samples/007/OperationButton.jsx",
+    "licenseName": "MIT License",
+    "redistribution": "source-included-under-upstream-license",
+    "sha256": "ab8eff1ec639fa4d113fa45e91f202c73dc5bc75fcf7173784ac4561fb61b9ed"
+  }
+]

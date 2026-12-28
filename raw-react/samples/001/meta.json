@@ -1,0 +1,13 @@
+{
+  "id": "001",
+  "project": "React-ToDoList",
+  "reactFile": "App.jsx",
+  "sourceRepository": "https://github.com/ravindudinushan/React-ToDoList",
+  "sourceCommit": "de6baf1de85808ed4ff51581f88088fb6da41ec8",
+  "sourceLicense": "MIT",
+  "projectRelativePath": "reactjs-todolist/src/App.jsx",
+  "datasetPath": "raw-react/samples/001/App.jsx",
+  "licenseName": "MIT License",
+  "redistribution": "source-included-under-upstream-license",
+  "sha256": "2d50fac3757914675c8d753f3829540d14eda5c1c654c8f34109affd8c67b656"
+}

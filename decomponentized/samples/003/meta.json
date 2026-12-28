@@ -1,0 +1,49 @@
+{
+  "project": "calculator-in-react",
+  "sourceRepository": "https://github.com/Falcowoski/calculator-in-react",
+  "sourceCommit": "d4a777cf6848af0001c4d170df125a0d8baffbff",
+  "sourceLicense": "MIT",
+  "licenseName": "MIT License",
+  "redistribution": "source-included-under-upstream-license",
+  "id": "003",
+  "generatedFile": "decomponentized/samples/003/calculator-in-react__App__inline__DigitButton.jsx",
+  "description": "Replace the first DigitButton call only. Other call sites are unchanged.",
+  "replaces": {
+    "parentComponentCall": "DigitButton",
+    "parentImport": "./components/DigitButton",
+    "parentSample": "raw-react/samples/005/App.jsx",
+    "inlinedChildSample": "raw-react/samples/006/DigitButton.jsx",
+    "parentProjectRelativePath": "src/App.jsx",
+    "inlinedChildProjectRelativePath": "src/components/DigitButton.jsx"
+  },
+  "originalParentCall": "<DigitButton digit=\"1\" addDigit={actions.addDigit}></DigitButton>",
+  "originalParentRange": {
+    "start": {
+      "line": 36,
+      "column": 7,
+      "offset": 1168
+    },
+    "end": {
+      "line": 36,
+      "column": 72,
+      "offset": 1233
+    }
+  },
+  "hasVFor": false,
+  "inlinedRegionInGeneratedFile": {
+    "start": {
+      "line": 36,
+      "column": 7,
+      "offset": 1168
+    },
+    "end": {
+      "line": 36,
+      "column": 63,
+      "offset": 1224
+    }
+  },
+  "referenceJSX": "<button onClick={() => actions.addDigit(\"1\")}>1</button>",
+  "generationNotes": [
+    "Textual JSX inlining with prop substitution. The original parent path is the compilation context."
+  ]
+}

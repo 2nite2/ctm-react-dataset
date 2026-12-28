@@ -1,0 +1,198 @@
+[
+  {
+    "project": "React-ToDoList",
+    "sourceRepository": "https://github.com/ravindudinushan/React-ToDoList",
+    "sourceCommit": "de6baf1de85808ed4ff51581f88088fb6da41ec8",
+    "sourceLicense": "MIT",
+    "licenseName": "MIT License",
+    "redistribution": "source-included-under-upstream-license",
+    "id": "001",
+    "generatedFile": "decomponentized/samples/001/React-ToDoList__App__inline__TodoInput.jsx",
+    "description": "Replace the first TodoInput call only. Other call sites are unchanged.",
+    "replaces": {
+      "parentComponentCall": "TodoInput",
+      "parentImport": "./components/TodoInput",
+      "parentSample": "raw-react/samples/001/App.jsx",
+      "inlinedChildSample": "raw-react/samples/002/TodoInput.jsx",
+      "parentProjectRelativePath": "reactjs-todolist/src/App.jsx",
+      "inlinedChildProjectRelativePath": "reactjs-todolist/src/components/TodoInput.jsx"
+    },
+    "originalParentCall": "<TodoInput todoValue={todoValue} setTodoValue={setTodoValue} handleAddTodos={handleAddTodos} />",
+    "originalParentRange": {
+      "start": {
+        "line": 51,
+        "column": 7,
+        "offset": 1128
+      },
+      "end": {
+        "line": 51,
+        "column": 102,
+        "offset": 1223
+      }
+    },
+    "hasVFor": false,
+    "inlinedRegionInGeneratedFile": {
+      "start": {
+        "line": 50,
+        "column": 7,
+        "offset": 1081
+      },
+      "end": {
+        "line": 58,
+        "column": 18,
+        "offset": 1394
+      }
+    },
+    "referenceJSX": "<header>\n            <input value={todoValue} onChange={(e) => {\n                setTodoValue(e.target.value)\n            }} placeholder=\"Enter todo...\" />\n            <button onClick={() => {\n                handleAddTodos(todoValue)\n                setTodoValue('')\n            }}>Add</button>\n        </header>",
+    "generationNotes": [
+      "Textual JSX inlining with prop substitution. The original parent path is the compilation context."
+    ]
+  },
+  {
+    "project": "React-ToDoList",
+    "sourceRepository": "https://github.com/ravindudinushan/React-ToDoList",
+    "sourceCommit": "de6baf1de85808ed4ff51581f88088fb6da41ec8",
+    "sourceLicense": "MIT",
+    "licenseName": "MIT License",
+    "redistribution": "source-included-under-upstream-license",
+    "id": "002",
+    "generatedFile": "decomponentized/samples/002/React-ToDoList__App__inline__TodoList.jsx",
+    "description": "Replace the first TodoList call only. Other call sites are unchanged.",
+    "replaces": {
+      "parentComponentCall": "TodoList",
+      "parentImport": "./components/TodoList",
+      "parentSample": "raw-react/samples/001/App.jsx",
+      "inlinedChildSample": "raw-react/samples/003/TodoList.jsx",
+      "parentProjectRelativePath": "reactjs-todolist/src/App.jsx",
+      "inlinedChildProjectRelativePath": "reactjs-todolist/src/components/TodoList.jsx"
+    },
+    "originalParentCall": "<TodoList handleEditTodo={handleEditTodo} handleDeleteTodo={handleDeleteTodo} todos={todos} />",
+    "originalParentRange": {
+      "start": {
+        "line": 52,
+        "column": 7,
+        "offset": 1230
+      },
+      "end": {
+        "line": 52,
+        "column": 101,
+        "offset": 1324
+      }
+    },
+    "hasVFor": false,
+    "inlinedRegionInGeneratedFile": {
+      "start": {
+        "line": 52,
+        "column": 7,
+        "offset": 1230
+      },
+      "end": {
+        "line": 60,
+        "column": 14,
+        "offset": 1573
+      }
+    },
+    "referenceJSX": "<ul className='main'>\n            {todos.map((todo, todoIndex) => {\n                return (\n                    <TodoCard handleEditTodo={handleEditTodo} handleDeleteTodo={handleDeleteTodo} key={todoIndex} index={todoIndex}>\n                        <p>{todo}</p>\n                    </TodoCard>\n                )\n            })}\n        </ul>",
+    "generationNotes": [
+      "Textual JSX inlining with prop substitution. The original parent path is the compilation context."
+    ]
+  },
+  {
+    "project": "calculator-in-react",
+    "sourceRepository": "https://github.com/Falcowoski/calculator-in-react",
+    "sourceCommit": "d4a777cf6848af0001c4d170df125a0d8baffbff",
+    "sourceLicense": "MIT",
+    "licenseName": "MIT License",
+    "redistribution": "source-included-under-upstream-license",
+    "id": "003",
+    "generatedFile": "decomponentized/samples/003/calculator-in-react__App__inline__DigitButton.jsx",
+    "description": "Replace the first DigitButton call only. Other call sites are unchanged.",
+    "replaces": {
+      "parentComponentCall": "DigitButton",
+      "parentImport": "./components/DigitButton",
+      "parentSample": "raw-react/samples/005/App.jsx",
+      "inlinedChildSample": "raw-react/samples/006/DigitButton.jsx",
+      "parentProjectRelativePath": "src/App.jsx",
+      "inlinedChildProjectRelativePath": "src/components/DigitButton.jsx"
+    },
+    "originalParentCall": "<DigitButton digit=\"1\" addDigit={actions.addDigit}></DigitButton>",
+    "originalParentRange": {
+      "start": {
+        "line": 36,
+        "column": 7,
+        "offset": 1168
+      },
+      "end": {
+        "line": 36,
+        "column": 72,
+        "offset": 1233
+      }
+    },
+    "hasVFor": false,
+    "inlinedRegionInGeneratedFile": {
+      "start": {
+        "line": 36,
+        "column": 7,
+        "offset": 1168
+      },
+      "end": {
+        "line": 36,
+        "column": 63,
+        "offset": 1224
+      }
+    },
+    "referenceJSX": "<button onClick={() => actions.addDigit(\"1\")}>1</button>",
+    "generationNotes": [
+      "Textual JSX inlining with prop substitution. The original parent path is the compilation context."
+    ]
+  },
+  {
+    "project": "calculator-in-react",
+    "sourceRepository": "https://github.com/Falcowoski/calculator-in-react",
+    "sourceCommit": "d4a777cf6848af0001c4d170df125a0d8baffbff",
+    "sourceLicense": "MIT",
+    "licenseName": "MIT License",
+    "redistribution": "source-included-under-upstream-license",
+    "id": "004",
+    "generatedFile": "decomponentized/samples/004/calculator-in-react__App__inline__OperationButton.jsx",
+    "description": "Replace the first OperationButton call only. Other call sites are unchanged.",
+    "replaces": {
+      "parentComponentCall": "OperationButton",
+      "parentImport": "./components/OperationButton",
+      "parentSample": "raw-react/samples/005/App.jsx",
+      "inlinedChildSample": "raw-react/samples/007/OperationButton.jsx",
+      "parentProjectRelativePath": "src/App.jsx",
+      "inlinedChildProjectRelativePath": "src/components/OperationButton.jsx"
+    },
+    "originalParentCall": "<OperationButton operation=\"÷\" chooseOperation={actions.chooseOperation}></OperationButton>",
+    "originalParentRange": {
+      "start": {
+        "line": 33,
+        "column": 7,
+        "offset": 1049
+      },
+      "end": {
+        "line": 33,
+        "column": 98,
+        "offset": 1140
+      }
+    },
+    "hasVFor": false,
+    "inlinedRegionInGeneratedFile": {
+      "start": {
+        "line": 33,
+        "column": 7,
+        "offset": 1049
+      },
+      "end": {
+        "line": 33,
+        "column": 70,
+        "offset": 1112
+      }
+    },
+    "referenceJSX": "<button onClick={() => actions.chooseOperation(\"÷\")}>÷</button>",
+    "generationNotes": [
+      "Textual JSX inlining with prop substitution. The original parent path is the compilation context."
+    ]
+  }
+]

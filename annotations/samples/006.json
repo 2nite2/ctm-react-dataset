@@ -1,0 +1,277 @@
+{
+  "id": "006",
+  "project": "calculator-in-react",
+  "reactFile": "DigitButton.jsx",
+  "sourcePath": "raw-react/samples/006/DigitButton.jsx",
+  "structure": {
+    "ui": {
+      "nodes": [
+        {
+          "id": "u1",
+          "kind": "documentSymbol",
+          "range": {
+            "start": {
+              "line": 1,
+              "column": 1,
+              "offset": 0
+            },
+            "end": {
+              "line": 5,
+              "column": 2,
+              "offset": 143
+            }
+          }
+        },
+        {
+          "id": "u2",
+          "kind": "element",
+          "range": {
+            "start": {
+              "line": 3,
+              "column": 9,
+              "offset": 79
+            },
+            "end": {
+              "line": 3,
+              "column": 65,
+              "offset": 135
+            }
+          }
+        },
+        {
+          "id": "u3",
+          "kind": "interpolation",
+          "range": {
+            "start": {
+              "line": 3,
+              "column": 49,
+              "offset": 119
+            },
+            "end": {
+              "line": 3,
+              "column": 56,
+              "offset": 126
+            }
+          }
+        }
+      ],
+      "parentEdges": [
+        {
+          "parent": "u1",
+          "child": "u2"
+        },
+        {
+          "parent": "u2",
+          "child": "u3"
+        }
+      ]
+    },
+    "script": {
+      "nodes": [
+        {
+          "id": "s1",
+          "kind": "documentSymbol",
+          "range": {
+            "start": {
+              "line": 1,
+              "column": 1,
+              "offset": 0
+            },
+            "end": {
+              "line": 5,
+              "column": 2,
+              "offset": 143
+            }
+          }
+        },
+        {
+          "id": "s2",
+          "kind": "statement",
+          "range": {
+            "start": {
+              "line": 1,
+              "column": 1,
+              "offset": 0
+            },
+            "end": {
+              "line": 5,
+              "column": 2,
+              "offset": 143
+            }
+          }
+        },
+        {
+          "id": "s3",
+          "kind": "statement",
+          "range": {
+            "start": {
+              "line": 1,
+              "column": 16,
+              "offset": 15
+            },
+            "end": {
+              "line": 5,
+              "column": 2,
+              "offset": 143
+            }
+          }
+        },
+        {
+          "id": "s4",
+          "kind": "block",
+          "range": {
+            "start": {
+              "line": 1,
+              "column": 57,
+              "offset": 56
+            },
+            "end": {
+              "line": 5,
+              "column": 2,
+              "offset": 143
+            }
+          }
+        },
+        {
+          "id": "s5",
+          "kind": "statement",
+          "range": {
+            "start": {
+              "line": 2,
+              "column": 5,
+              "offset": 62
+            },
+            "end": {
+              "line": 4,
+              "column": 6,
+              "offset": 141
+            }
+          }
+        }
+      ],
+      "parentEdges": [
+        {
+          "parent": "s1",
+          "child": "s2"
+        },
+        {
+          "parent": "s2",
+          "child": "s3"
+        },
+        {
+          "parent": "s3",
+          "child": "s4"
+        },
+        {
+          "parent": "s4",
+          "child": "s5"
+        }
+      ]
+    },
+    "style": {
+      "nodes": [],
+      "parentEdges": []
+    }
+  },
+  "anchors": [
+    {
+      "id": "a1",
+      "range": {
+        "start": {
+          "line": 3,
+          "column": 32,
+          "offset": 102
+        },
+        "end": {
+          "line": 3,
+          "column": 40,
+          "offset": 110
+        }
+      },
+      "ownerId": "u2"
+    },
+    {
+      "id": "a2",
+      "range": {
+        "start": {
+          "line": 1,
+          "column": 39,
+          "offset": 38
+        },
+        "end": {
+          "line": 1,
+          "column": 47,
+          "offset": 46
+        }
+      },
+      "ownerId": "s3"
+    },
+    {
+      "id": "a3",
+      "range": {
+        "start": {
+          "line": 3,
+          "column": 41,
+          "offset": 111
+        },
+        "end": {
+          "line": 3,
+          "column": 46,
+          "offset": 116
+        }
+      },
+      "ownerId": "u2"
+    },
+    {
+      "id": "a4",
+      "range": {
+        "start": {
+          "line": 1,
+          "column": 49,
+          "offset": 48
+        },
+        "end": {
+          "line": 1,
+          "column": 54,
+          "offset": 53
+        }
+      },
+      "ownerId": "s3"
+    },
+    {
+      "id": "a5",
+      "range": {
+        "start": {
+          "line": 3,
+          "column": 50,
+          "offset": 120
+        },
+        "end": {
+          "line": 3,
+          "column": 55,
+          "offset": 125
+        }
+      },
+      "ownerId": "u3"
+    }
+  ],
+  "resources": [],
+  "relations": [
+    {
+      "type": "binding",
+      "from": "a1",
+      "to": "a2"
+    },
+    {
+      "type": "binding",
+      "from": "a3",
+      "to": "a4"
+    },
+    {
+      "type": "binding",
+      "from": "a5",
+      "to": "a4"
+    }
+  ],
+  "annotationStatus": "automatic-draft"
+}

@@ -1,0 +1,49 @@
+{
+  "project": "React-ToDoList",
+  "sourceRepository": "https://github.com/ravindudinushan/React-ToDoList",
+  "sourceCommit": "de6baf1de85808ed4ff51581f88088fb6da41ec8",
+  "sourceLicense": "MIT",
+  "licenseName": "MIT License",
+  "redistribution": "source-included-under-upstream-license",
+  "id": "002",
+  "generatedFile": "decomponentized/samples/002/React-ToDoList__App__inline__TodoList.jsx",
+  "description": "Replace the first TodoList call only. Other call sites are unchanged.",
+  "replaces": {
+    "parentComponentCall": "TodoList",
+    "parentImport": "./components/TodoList",
+    "parentSample": "raw-react/samples/001/App.jsx",
+    "inlinedChildSample": "raw-react/samples/003/TodoList.jsx",
+    "parentProjectRelativePath": "reactjs-todolist/src/App.jsx",
+    "inlinedChildProjectRelativePath": "reactjs-todolist/src/components/TodoList.jsx"
+  },
+  "originalParentCall": "<TodoList handleEditTodo={handleEditTodo} handleDeleteTodo={handleDeleteTodo} todos={todos} />",
+  "originalParentRange": {
+    "start": {
+      "line": 52,
+      "column": 7,
+      "offset": 1230
+    },
+    "end": {
+      "line": 52,
+      "column": 101,
+      "offset": 1324
+    }
+  },
+  "hasVFor": false,
+  "inlinedRegionInGeneratedFile": {
+    "start": {
+      "line": 52,
+      "column": 7,
+      "offset": 1230
+    },
+    "end": {
+      "line": 60,
+      "column": 14,
+      "offset": 1573
+    }
+  },
+  "referenceJSX": "<ul className='main'>\n            {todos.map((todo, todoIndex) => {\n                return (\n                    <TodoCard handleEditTodo={handleEditTodo} handleDeleteTodo={handleDeleteTodo} key={todoIndex} index={todoIndex}>\n                        <p>{todo}</p>\n                    </TodoCard>\n                )\n            })}\n        </ul>",
+  "generationNotes": [
+    "Textual JSX inlining with prop substitution. The original parent path is the compilation context."
+  ]
+}
