@@ -114,7 +114,7 @@
       "nodes": [
         {
           "id": "s1",
-          "kind": "documentSymbol",
+          "kind": "block",
           "range": {
             "start": {
               "line": 1,
@@ -145,22 +145,6 @@
           }
         },
         {
-          "id": "s3",
-          "kind": "documentSymbol",
-          "range": {
-            "start": {
-              "line": 1,
-              "column": 8,
-              "offset": 7
-            },
-            "end": {
-              "line": 1,
-              "column": 13,
-              "offset": 12
-            }
-          }
-        },
-        {
           "id": "s4",
           "kind": "statement",
           "range": {
@@ -177,22 +161,6 @@
           }
         },
         {
-          "id": "s5",
-          "kind": "documentSymbol",
-          "range": {
-            "start": {
-              "line": 2,
-              "column": 8,
-              "offset": 33
-            },
-            "end": {
-              "line": 2,
-              "column": 16,
-              "offset": 41
-            }
-          }
-        },
-        {
           "id": "s6",
           "kind": "statement",
           "range": {
@@ -200,22 +168,6 @@
               "line": 4,
               "column": 1,
               "offset": 61
-            },
-            "end": {
-              "line": 19,
-              "column": 2,
-              "offset": 448
-            }
-          }
-        },
-        {
-          "id": "s7",
-          "kind": "documentSymbol",
-          "range": {
-            "start": {
-              "line": 4,
-              "column": 16,
-              "offset": 76
             },
             "end": {
               "line": 19,
@@ -289,34 +241,18 @@
           }
         },
         {
-          "id": "s12",
+          "id": "s16",
           "kind": "documentSymbol",
           "range": {
             "start": {
               "line": 10,
-              "column": 25,
-              "offset": 200
+              "column": 24,
+              "offset": 199
             },
             "end": {
-              "line": 10,
-              "column": 29,
-              "offset": 204
-            }
-          }
-        },
-        {
-          "id": "s13",
-          "kind": "documentSymbol",
-          "range": {
-            "start": {
-              "line": 10,
-              "column": 31,
-              "offset": 206
-            },
-            "end": {
-              "line": 10,
-              "column": 40,
-              "offset": 215
+              "line": 16,
+              "column": 14,
+              "offset": 424
             }
           }
         },
@@ -359,16 +295,8 @@
           "child": "s2"
         },
         {
-          "parent": "s2",
-          "child": "s3"
-        },
-        {
           "parent": "s1",
           "child": "s4"
-        },
-        {
-          "parent": "s4",
-          "child": "s5"
         },
         {
           "parent": "s1",
@@ -376,10 +304,6 @@
         },
         {
           "parent": "s6",
-          "child": "s7"
-        },
-        {
-          "parent": "s7",
           "child": "s8"
         },
         {
@@ -396,14 +320,10 @@
         },
         {
           "parent": "u2",
-          "child": "s12"
+          "child": "s16"
         },
         {
-          "parent": "u2",
-          "child": "s13"
-        },
-        {
-          "parent": "u2",
+          "parent": "s16",
           "child": "s14"
         },
         {
@@ -464,7 +384,7 @@
           "offset": 41
         }
       },
-      "ownerId": "s5"
+      "ownerId": "s4"
     },
     {
       "id": "a4",
@@ -496,7 +416,7 @@
           "offset": 99
         }
       },
-      "ownerId": "s7"
+      "ownerId": "s6"
     },
     {
       "id": "a6",
@@ -592,7 +512,7 @@
           "offset": 215
         }
       },
-      "ownerId": "s13"
+      "ownerId": "s16"
     },
     {
       "id": "a13",
@@ -640,7 +560,7 @@
           "offset": 204
         }
       },
-      "ownerId": "s12"
+      "ownerId": "s16"
     }
   ],
   "resources": [

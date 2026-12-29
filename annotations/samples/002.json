@@ -94,7 +94,7 @@
       "nodes": [
         {
           "id": "s1",
-          "kind": "documentSymbol",
+          "kind": "block",
           "range": {
             "start": {
               "line": 1,
@@ -125,22 +125,6 @@
           }
         },
         {
-          "id": "s3",
-          "kind": "documentSymbol",
-          "range": {
-            "start": {
-              "line": 1,
-              "column": 10,
-              "offset": 9
-            },
-            "end": {
-              "line": 1,
-              "column": 18,
-              "offset": 17
-            }
-          }
-        },
-        {
           "id": "s4",
           "kind": "statement",
           "range": {
@@ -148,22 +132,6 @@
               "line": 3,
               "column": 1,
               "offset": 34
-            },
-            "end": {
-              "line": 16,
-              "column": 2,
-              "offset": 481
-            }
-          }
-        },
-        {
-          "id": "s5",
-          "kind": "documentSymbol",
-          "range": {
-            "start": {
-              "line": 3,
-              "column": 16,
-              "offset": 49
             },
             "end": {
               "line": 16,
@@ -275,19 +243,11 @@
           "child": "s2"
         },
         {
-          "parent": "s2",
-          "child": "s3"
-        },
-        {
           "parent": "s1",
           "child": "s4"
         },
         {
           "parent": "s4",
-          "child": "s5"
-        },
-        {
-          "parent": "s5",
           "child": "s6"
         },
         {
@@ -364,7 +324,7 @@
           "offset": 73
         }
       },
-      "ownerId": "s5"
+      "ownerId": "s4"
     },
     {
       "id": "a4",
