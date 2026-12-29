@@ -1,26 +1,22 @@
-# CTM React 小规模跨框架样本
+# CTM React Component Dataset
 
-用于检查 React 源码表示和候选边界恢复。两个独立的 Vite 项目，7 个组件，4 个调用位置。与 Vue 的编号分别管理，合并统计时请使用 react:001 等带框架前缀的键。原文件取自指定提交，详见 selected-files.json 和 THIRD_PARTY_NOTICES.md。
+本数据集用于组件模板挖掘方法 CTM 的 React 组件实验，包含来自 2 个开源项目的 7 个 React 组件、7 份经独立人工复核的参考标注和 4 个父子组件内联样本。
 
-| 项目 | 基础样本 | 去组件化样本 |
-|---|---|---|
-| React-ToDoList | 001 App、002 TodoInput、003 TodoList、004 TodoCard | 001、002 |
-| calculator-in-react | 005 App、006 DigitButton、007 OperationButton | 003、004 |
+## 目录结构
 
-- raw-react/samples/ 保留原始 JSX 以及 meta.json。main.jsx 只负责挂载，未纳入基础样本。
-- projects/ 保留前端项目运行所需源码、样式、入口、依赖清单、锁文件及许可证，不包含上游部署脚本。ToDoList 项目根为 projects/React-ToDoList/reactjs-todolist，计算器为 projects/calculator-in-react。使用副本运行 npm ci 和 npm run dev。待办应用图标与字体使用 CDN。
-- [annotations/](annotations/README.md) 提供 7 份经独立人工复核的组件标注，每份对应一个 JSX 文件。沿用 Vue 数据集的字段名，vueFile 存放 JSX 文件名，vueSamples 统计 React 样本数量。
-- decomponentized/ 提供用于候选排序的单调用位置内联样本。不要将答案边界或原子组件信息发送给模型。
+- [raw-react/](raw-react/) 保存原始组件，每个样本目录包含一个 JSX 文件和一份 `meta.json`。
+- [annotations/](annotations/) 保存与原始组件编号一一对应的参考标注。例如，`annotations/samples/001.json` 对应 `raw-react/samples/001/App.jsx`。
+- [decomponentized/](decomponentized/) 保存 4 个父子组件内联样本，每个样本目录包含一个 JSX 文件和记录父子组件关系的 `meta.json`。这些样本单独编号，不计入原始组件数量。
+- [selected-files.json](selected-files.json) 记录样本来源、固定提交和项目内路径。
+- [dataset-summary.json](dataset-summary.json) 记录数据集规模。
+- [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) 记录第三方项目及许可证信息。
 
-## 复现与检查
+## 标注内容
 
-在仓库根目录用 Python 3 和 Node.js 运行以下命令，需可安装 Babel 7。
+每份标注记录当前组件的源码结构树、直接父子关系、源码锚点、语义关系及外部资源。7 个组件均无内嵌样式，因此样式结构树为空，直接导入的样式文件按外部资源记录。完整字段说明见 [annotations/README.md](annotations/README.md)。
 
-```sh
-python3 tools/build.py
-npm install --no-save --package-lock=false @babel/parser@7 @babel/traverse@7
-node tools/annotate.cjs
-python3 tools/verify.py
-```
+沿用 Vue 数据集的字段名，`vueFile` 存放 JSX 文件名，`vueSamples` 记录 React 原始组件数量。
 
-仅核验已有数据时运行 `python3 tools/verify.py` 即可。重建会覆盖标注，修订时请同步更新生成规则。脚本检查原始文件一致性、JSX 语法、内联区域与 JSX 节点的精确匹配、局部导入路径及锚点范围。未验证运行时交互或 CTM 的端到端兼容性。
+## 数据来源
+
+原始组件来自 React-ToDoList 和 calculator-in-react。完整项目源码可按 [selected-files.json](selected-files.json) 中的仓库地址和固定提交获取。
