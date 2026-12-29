@@ -534,21 +534,6 @@
       "type": "binding",
       "from": "a13",
       "to": "a7"
-    },
-    {
-      "type": "mapping",
-      "from": "a11",
-      "to": "a2"
-    },
-    {
-      "type": "mapping",
-      "from": "a5",
-      "to": "a2"
-    },
-    {
-      "type": "mapping",
-      "from": "a7",
-      "to": "a2"
     }
   ]
 }

@@ -11,3 +11,7 @@
 脚本域的 `documentSymbol` 采用 TypeScript 5.9.3 和 typescript-language-server 5.3.0 返回的 `textDocument/documentSymbol` 中的 `range`。与语句范围相同时仅保留语句节点。文件级容器使用 `block`，与唯一语句范围相同时省略。参与语义关系的参数在定义和使用位置标注锚点。
 
 JSX 属性表达式中的内联事件处理函数作为所属界面节点的一部分，不单独建立脚本节点。对外部脚本成员的绑定记为 `binding`，对回调局部参数的引用记为 `reference`。
+
+`project-file` 的 `path` 以项目根目录为基准，保留完整文件扩展名，与 `meta.json` 中的 `projectRelativePath` 采用相同的路径格式。
+
+`mapping` 连接同一语义成员在不同表示中的源码锚点。解构 `props` 时，若源码中没有对应成员的定义锚点，则不建立该成员到 `props` 对象的映射。

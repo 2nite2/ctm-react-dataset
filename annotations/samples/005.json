@@ -4527,32 +4527,32 @@
     },
     {
       "id": "r2",
-      "path": "./components/DigitButton",
+      "path": "src/components/DigitButton.jsx",
       "type": "project-file"
     },
     {
       "id": "r3",
-      "path": "./components/OperationButton",
+      "path": "src/components/OperationButton.jsx",
       "type": "project-file"
     },
     {
       "id": "r4",
-      "path": "./App.css",
+      "path": "src/App.css",
       "type": "project-file"
     },
     {
       "id": "r5",
-      "path": "./constants/ActionsType.js",
+      "path": "src/constants/ActionsType.js",
       "type": "project-file"
     },
     {
       "id": "r6",
-      "path": "./constants/IntegerFormatter.js",
+      "path": "src/constants/IntegerFormatter.js",
       "type": "project-file"
     },
     {
       "id": "r7",
-      "path": "./constants/Reducers.js",
+      "path": "src/constants/Reducers.js",
       "type": "project-file"
     }
   ],

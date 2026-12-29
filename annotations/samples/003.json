@@ -571,7 +571,7 @@
     },
     {
       "id": "r2",
-      "path": "./TodoCard",
+      "path": "reactjs-todolist/src/components/TodoCard.jsx",
       "type": "project-file"
     }
   ],
@@ -625,11 +625,6 @@
       "type": "reference",
       "from": "a14",
       "to": "a15"
-    },
-    {
-      "type": "mapping",
-      "from": "a7",
-      "to": "a4"
     }
   ]
 }

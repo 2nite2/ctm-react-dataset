@@ -2155,12 +2155,12 @@
     },
     {
       "id": "r2",
-      "path": "./components/TodoInput",
+      "path": "reactjs-todolist/src/components/TodoInput.jsx",
       "type": "project-file"
     },
     {
       "id": "r3",
-      "path": "./components/TodoList",
+      "path": "reactjs-todolist/src/components/TodoList.jsx",
       "type": "project-file"
     }
   ],
