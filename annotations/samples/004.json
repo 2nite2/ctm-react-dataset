@@ -1,7 +1,7 @@
 {
   "id": "004",
   "project": "React-ToDoList",
-  "vueFile": "TodoCard.jsx",
+  "reactFile": "TodoCard.jsx",
   "sourcePath": "raw-react/samples/004/TodoCard.jsx",
   "structure": {
     "ui": {

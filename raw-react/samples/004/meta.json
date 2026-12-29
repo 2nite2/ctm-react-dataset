@@ -1,7 +1,7 @@
 {
   "id": "004",
   "project": "React-ToDoList",
-  "vueFile": "TodoCard.jsx",
+  "reactFile": "TodoCard.jsx",
   "sourceRepository": "https://github.com/ravindudinushan/React-ToDoList",
   "sourceCommit": "de6baf1de85808ed4ff51581f88088fb6da41ec8",
   "sourceLicense": "MIT",

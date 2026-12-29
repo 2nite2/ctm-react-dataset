@@ -1,7 +1,7 @@
 {
   "id": "005",
   "project": "calculator-in-react",
-  "vueFile": "App.jsx",
+  "reactFile": "App.jsx",
   "sourcePath": "raw-react/samples/005/App.jsx",
   "structure": {
     "ui": {

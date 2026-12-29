@@ -17,7 +17,6 @@
     "inlinedChildProjectRelativePath": "src/components/OperationButton.jsx"
   },
   "originalParentCall": "<OperationButton operation=\"÷\" chooseOperation={actions.chooseOperation}></OperationButton>",
-  "hasVFor": false,
   "inlinedRegionInGeneratedFile": {
     "start": {
       "line": 33,

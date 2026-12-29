@@ -17,7 +17,6 @@
     "inlinedChildProjectRelativePath": "reactjs-todolist/src/components/TodoInput.jsx"
   },
   "originalParentCall": "<TodoInput todoValue={todoValue} setTodoValue={setTodoValue} handleAddTodos={handleAddTodos} />",
-  "hasVFor": false,
   "inlinedRegionInGeneratedFile": {
     "start": {
       "line": 50,

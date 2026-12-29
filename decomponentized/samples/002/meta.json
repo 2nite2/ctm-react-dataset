@@ -17,7 +17,6 @@
     "inlinedChildProjectRelativePath": "reactjs-todolist/src/components/TodoList.jsx"
   },
   "originalParentCall": "<TodoList handleEditTodo={handleEditTodo} handleDeleteTodo={handleDeleteTodo} todos={todos} />",
-  "hasVFor": false,
   "inlinedRegionInGeneratedFile": {
     "start": {
       "line": 52,

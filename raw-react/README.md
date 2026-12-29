@@ -1,1 +1,5 @@
-每个编号包含原始 JSX 和元数据。以项目原始路径解析相对依赖，详见根目录 selected-files.json。源码未拆分、未改名。
+# React 原始组件
+
+[samples/](samples/) 下每个编号目录包含一个 JSX 文件和一份 `meta.json`，记录文件名、来源仓库、提交版本、项目内路径和许可证。
+
+按编号查找[对应标注](../annotations/samples/)，例如 [001/App.jsx](samples/001/App.jsx) 对应 [001.json](../annotations/samples/001.json)。

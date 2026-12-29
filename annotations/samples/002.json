@@ -1,7 +1,7 @@
 {
   "id": "002",
   "project": "React-ToDoList",
-  "vueFile": "TodoInput.jsx",
+  "reactFile": "TodoInput.jsx",
   "sourcePath": "raw-react/samples/002/TodoInput.jsx",
   "structure": {
     "ui": {

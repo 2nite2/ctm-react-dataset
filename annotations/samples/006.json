@@ -1,7 +1,7 @@
 {
   "id": "006",
   "project": "calculator-in-react",
-  "vueFile": "DigitButton.jsx",
+  "reactFile": "DigitButton.jsx",
   "sourcePath": "raw-react/samples/006/DigitButton.jsx",
   "structure": {
     "ui": {

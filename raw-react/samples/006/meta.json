@@ -1,7 +1,7 @@
 {
   "id": "006",
   "project": "calculator-in-react",
-  "vueFile": "DigitButton.jsx",
+  "reactFile": "DigitButton.jsx",
   "sourceRepository": "https://github.com/Falcowoski/calculator-in-react",
   "sourceCommit": "d4a777cf6848af0001c4d170df125a0d8baffbff",
   "sourceLicense": "MIT",

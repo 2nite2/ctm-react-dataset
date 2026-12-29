@@ -17,7 +17,6 @@
     "inlinedChildProjectRelativePath": "src/components/DigitButton.jsx"
   },
   "originalParentCall": "<DigitButton digit=\"1\" addDigit={actions.addDigit}></DigitButton>",
-  "hasVFor": false,
   "inlinedRegionInGeneratedFile": {
     "start": {
       "line": 36,
