@@ -343,70 +343,6 @@
               "offset": 687
             }
           }
-        },
-        {
-          "id": "s13",
-          "kind": "block",
-          "range": {
-            "start": {
-              "line": 9,
-              "column": 40,
-              "offset": 298
-            },
-            "end": {
-              "line": 11,
-              "column": 18,
-              "offset": 359
-            }
-          }
-        },
-        {
-          "id": "s14",
-          "kind": "statement",
-          "range": {
-            "start": {
-              "line": 10,
-              "column": 21,
-              "offset": 320
-            },
-            "end": {
-              "line": 10,
-              "column": 42,
-              "offset": 341
-            }
-          }
-        },
-        {
-          "id": "s15",
-          "kind": "block",
-          "range": {
-            "start": {
-              "line": 14,
-              "column": 40,
-              "offset": 493
-            },
-            "end": {
-              "line": 16,
-              "column": 18,
-              "offset": 556
-            }
-          }
-        },
-        {
-          "id": "s16",
-          "kind": "statement",
-          "range": {
-            "start": {
-              "line": 15,
-              "column": 21,
-              "offset": 515
-            },
-            "end": {
-              "line": 15,
-              "column": 44,
-              "offset": 538
-            }
-          }
         }
       ],
       "parentEdges": [
@@ -453,22 +389,6 @@
         {
           "parent": "s6",
           "child": "s12"
-        },
-        {
-          "parent": "u4",
-          "child": "s13"
-        },
-        {
-          "parent": "s13",
-          "child": "s14"
-        },
-        {
-          "parent": "u6",
-          "child": "s15"
-        },
-        {
-          "parent": "s15",
-          "child": "s16"
         }
       ]
     },
@@ -572,7 +492,7 @@
           "offset": 334
         }
       },
-      "ownerId": "s14"
+      "ownerId": "u4"
     },
     {
       "id": "a7",
@@ -604,7 +524,7 @@
           "offset": 340
         }
       },
-      "ownerId": "s14"
+      "ownerId": "u4"
     },
     {
       "id": "a9",
@@ -636,7 +556,7 @@
           "offset": 531
         }
       },
-      "ownerId": "s16"
+      "ownerId": "u6"
     },
     {
       "id": "a11",
@@ -668,7 +588,7 @@
           "offset": 537
         }
       },
-      "ownerId": "s16"
+      "ownerId": "u6"
     }
   ],
   "resources": [

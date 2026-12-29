@@ -217,22 +217,6 @@
           }
         },
         {
-          "id": "s10",
-          "kind": "documentSymbol",
-          "range": {
-            "start": {
-              "line": 5,
-              "column": 1,
-              "offset": 137
-            },
-            "end": {
-              "line": 55,
-              "column": 2,
-              "offset": 1338
-            }
-          }
-        },
-        {
           "id": "s11",
           "kind": "block",
           "range": {
@@ -361,22 +345,6 @@
           }
         },
         {
-          "id": "s19",
-          "kind": "documentSymbol",
-          "range": {
-            "start": {
-              "line": 9,
-              "column": 3,
-              "offset": 247
-            },
-            "end": {
-              "line": 11,
-              "column": 4,
-              "offset": 352
-            }
-          }
-        },
-        {
           "id": "s20",
           "kind": "block",
           "range": {
@@ -427,22 +395,6 @@
         {
           "id": "s23",
           "kind": "statement",
-          "range": {
-            "start": {
-              "line": 13,
-              "column": 3,
-              "offset": 356
-            },
-            "end": {
-              "line": 17,
-              "column": 4,
-              "offset": 493
-            }
-          }
-        },
-        {
-          "id": "s24",
-          "kind": "documentSymbol",
           "range": {
             "start": {
               "line": 13,
@@ -539,22 +491,6 @@
         {
           "id": "s30",
           "kind": "statement",
-          "range": {
-            "start": {
-              "line": 19,
-              "column": 3,
-              "offset": 497
-            },
-            "end": {
-              "line": 25,
-              "column": 4,
-              "offset": 690
-            }
-          }
-        },
-        {
-          "id": "s31",
-          "kind": "documentSymbol",
           "range": {
             "start": {
               "line": 19,
@@ -715,22 +651,6 @@
         {
           "id": "s41",
           "kind": "statement",
-          "range": {
-            "start": {
-              "line": 27,
-              "column": 3,
-              "offset": 694
-            },
-            "end": {
-              "line": 31,
-              "column": 4,
-              "offset": 833
-            }
-          }
-        },
-        {
-          "id": "s42",
-          "kind": "documentSymbol",
           "range": {
             "start": {
               "line": 27,
@@ -1100,10 +1020,6 @@
         },
         {
           "parent": "s9",
-          "child": "s10"
-        },
-        {
-          "parent": "s10",
           "child": "s11"
         },
         {
@@ -1136,10 +1052,6 @@
         },
         {
           "parent": "s18",
-          "child": "s19"
-        },
-        {
-          "parent": "s19",
           "child": "s20"
         },
         {
@@ -1156,10 +1068,6 @@
         },
         {
           "parent": "s23",
-          "child": "s24"
-        },
-        {
-          "parent": "s24",
           "child": "s25"
         },
         {
@@ -1184,10 +1092,6 @@
         },
         {
           "parent": "s30",
-          "child": "s31"
-        },
-        {
-          "parent": "s31",
           "child": "s32"
         },
         {
@@ -1228,10 +1132,6 @@
         },
         {
           "parent": "s41",
-          "child": "s42"
-        },
-        {
-          "parent": "s42",
           "child": "s43"
         },
         {
@@ -1492,7 +1392,7 @@
           "offset": 275
         }
       },
-      "ownerId": "s19"
+      "ownerId": "s18"
     },
     {
       "id": "a12",
@@ -1556,7 +1456,7 @@
           "offset": 387
         }
       },
-      "ownerId": "s24"
+      "ownerId": "s23"
     },
     {
       "id": "a16",
@@ -1588,7 +1488,7 @@
           "offset": 267
         }
       },
-      "ownerId": "s19"
+      "ownerId": "s18"
     },
     {
       "id": "a18",
@@ -1748,7 +1648,7 @@
           "offset": 528
         }
       },
-      "ownerId": "s31"
+      "ownerId": "s30"
     },
     {
       "id": "a28",
@@ -1876,7 +1776,7 @@
           "offset": 723
         }
       },
-      "ownerId": "s42"
+      "ownerId": "s41"
     },
     {
       "id": "a36",
@@ -1972,7 +1872,7 @@
           "offset": 522
         }
       },
-      "ownerId": "s31"
+      "ownerId": "s30"
     },
     {
       "id": "a42",
@@ -2196,7 +2096,7 @@
           "offset": 379
         }
       },
-      "ownerId": "s24"
+      "ownerId": "s23"
     },
     {
       "id": "a59",
@@ -2244,7 +2144,7 @@
           "offset": 717
         }
       },
-      "ownerId": "s42"
+      "ownerId": "s41"
     },
     {
       "id": "a64",
@@ -2308,7 +2208,7 @@
           "offset": 149
         }
       },
-      "ownerId": "s10"
+      "ownerId": "s9"
     },
     {
       "id": "a69",

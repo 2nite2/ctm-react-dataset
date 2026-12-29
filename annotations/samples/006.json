@@ -53,22 +53,6 @@
     "script": {
       "nodes": [
         {
-          "id": "s1",
-          "kind": "documentSymbol",
-          "range": {
-            "start": {
-              "line": 1,
-              "column": 1,
-              "offset": 0
-            },
-            "end": {
-              "line": 5,
-              "column": 2,
-              "offset": 143
-            }
-          }
-        },
-        {
           "id": "s2",
           "kind": "statement",
           "range": {
@@ -166,10 +150,6 @@
         }
       ],
       "parentEdges": [
-        {
-          "parent": "s1",
-          "child": "s2"
-        },
         {
           "parent": "s2",
           "child": "s3"

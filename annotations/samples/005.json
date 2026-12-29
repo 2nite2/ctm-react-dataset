@@ -1405,22 +1405,6 @@
           }
         },
         {
-          "id": "s53",
-          "kind": "documentSymbol",
-          "range": {
-            "start": {
-              "line": 70,
-              "column": 1,
-              "offset": 2774
-            },
-            "end": {
-              "line": 85,
-              "column": 2,
-              "offset": 3215
-            }
-          }
-        },
-        {
           "id": "s54",
           "kind": "documentSymbol",
           "range": {
@@ -1599,22 +1583,6 @@
         {
           "id": "s65",
           "kind": "statement",
-          "range": {
-            "start": {
-              "line": 87,
-              "column": 1,
-              "offset": 3218
-            },
-            "end": {
-              "line": 106,
-              "column": 2,
-              "offset": 3744
-            }
-          }
-        },
-        {
-          "id": "s66",
-          "kind": "documentSymbol",
           "range": {
             "start": {
               "line": 87,
@@ -1903,22 +1871,6 @@
         {
           "id": "s84",
           "kind": "statement",
-          "range": {
-            "start": {
-              "line": 108,
-              "column": 1,
-              "offset": 3747
-            },
-            "end": {
-              "line": 118,
-              "column": 2,
-              "offset": 3970
-            }
-          }
-        },
-        {
-          "id": "s85",
-          "kind": "documentSymbol",
           "range": {
             "start": {
               "line": 108,
@@ -2300,18 +2252,14 @@
         },
         {
           "parent": "s52",
-          "child": "s53"
-        },
-        {
-          "parent": "s53",
           "child": "s54"
         },
         {
-          "parent": "s53",
+          "parent": "s52",
           "child": "s55"
         },
         {
-          "parent": "s53",
+          "parent": "s52",
           "child": "s56"
         },
         {
@@ -2352,22 +2300,18 @@
         },
         {
           "parent": "s65",
-          "child": "s66"
-        },
-        {
-          "parent": "s66",
           "child": "s67"
         },
         {
-          "parent": "s66",
+          "parent": "s65",
           "child": "s68"
         },
         {
-          "parent": "s66",
+          "parent": "s65",
           "child": "s69"
         },
         {
-          "parent": "s66",
+          "parent": "s65",
           "child": "s70"
         },
         {
@@ -2428,10 +2372,6 @@
         },
         {
           "parent": "s84",
-          "child": "s85"
-        },
-        {
-          "parent": "s85",
           "child": "s86"
         },
         {
@@ -2732,7 +2672,7 @@
           "offset": 2790
         }
       },
-      "ownerId": "s53"
+      "ownerId": "s52"
     },
     {
       "id": "a17",
@@ -2860,7 +2800,7 @@
           "offset": 3769
         }
       },
-      "ownerId": "s85"
+      "ownerId": "s84"
     },
     {
       "id": "a25",
@@ -4220,7 +4160,7 @@
           "offset": 2796
         }
       },
-      "ownerId": "s53"
+      "ownerId": "s52"
     },
     {
       "id": "a125",
@@ -4348,7 +4288,7 @@
           "offset": 3243
         }
       },
-      "ownerId": "s66"
+      "ownerId": "s65"
     },
     {
       "id": "a133",
@@ -4812,7 +4752,7 @@
           "offset": 3777
         }
       },
-      "ownerId": "s85"
+      "ownerId": "s84"
     },
     {
       "id": "a162",
