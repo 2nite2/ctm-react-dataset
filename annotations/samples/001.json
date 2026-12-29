@@ -2393,42 +2393,7 @@
     {
       "type": "support",
       "from": "a13",
-      "to": "a17"
-    },
-    {
-      "type": "support",
-      "from": "a13",
-      "to": "a43"
-    },
-    {
-      "type": "support",
-      "from": "a13",
-      "to": "a8"
-    },
-    {
-      "type": "support",
-      "from": "a13",
-      "to": "a20"
-    },
-    {
-      "type": "support",
-      "from": "a13",
-      "to": "a31"
-    },
-    {
-      "type": "support",
-      "from": "a13",
       "to": "a48"
-    },
-    {
-      "type": "support",
-      "from": "a53",
-      "to": "a9"
-    },
-    {
-      "type": "support",
-      "from": "a53",
-      "to": "a36"
     }
   ]
 }

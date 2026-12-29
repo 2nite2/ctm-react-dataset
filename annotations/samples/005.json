@@ -5186,51 +5186,6 @@
       "type": "reference",
       "from": "a170",
       "to": "a164"
-    },
-    {
-      "type": "support",
-      "from": "a26",
-      "to": "a14"
-    },
-    {
-      "type": "support",
-      "from": "a26",
-      "to": "a18"
-    },
-    {
-      "type": "support",
-      "from": "a26",
-      "to": "a16"
-    },
-    {
-      "type": "support",
-      "from": "a28",
-      "to": "a14"
-    },
-    {
-      "type": "support",
-      "from": "a28",
-      "to": "a18"
-    },
-    {
-      "type": "support",
-      "from": "a28",
-      "to": "a16"
-    },
-    {
-      "type": "support",
-      "from": "a31",
-      "to": "a14"
-    },
-    {
-      "type": "support",
-      "from": "a31",
-      "to": "a18"
-    },
-    {
-      "type": "support",
-      "from": "a31",
-      "to": "a16"
     }
   ]
 }
