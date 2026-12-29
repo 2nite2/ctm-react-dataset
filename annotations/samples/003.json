@@ -591,22 +591,6 @@
       "ownerId": "s13"
     },
     {
-      "id": "a12",
-      "range": {
-        "start": {
-          "line": 12,
-          "column": 58,
-          "offset": 304
-        },
-        "end": {
-          "line": 12,
-          "column": 63,
-          "offset": 309
-        }
-      },
-      "ownerId": "u3"
-    },
-    {
       "id": "a13",
       "range": {
         "start": {
@@ -707,11 +691,6 @@
       "type": "reference",
       "from": "a10",
       "to": "a11"
-    },
-    {
-      "type": "mapping",
-      "from": "a12",
-      "to": "a13"
     },
     {
       "type": "reference",
