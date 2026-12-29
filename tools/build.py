@@ -1,5 +1,5 @@
 from pathlib import Path as P
-import json,re,hashlib
+import json,re
 def save(p,x):
  p=P(p);p.parent.mkdir(exist_ok=True,parents=True);p.write_bytes(x.encode() if isinstance(x,str) else (json.dumps(x,ensure_ascii=False,indent=2)+'\n').encode())
 def loc(s,i):
@@ -15,11 +15,11 @@ for repo,sha,prefix,names in [('ravindudinushan/React-ToDoList','de6baf1de85808e
  for n in names:
   id=f'{len(files)+1:03}';fn=n+'.jsx';path=prefix+'src/'+('' if n=='App' else 'components/')+fn
   dst='raw-react/samples/'+id+'/'+fn;s=(base/path).read_bytes().decode();src.append(s)
-  meta=dict(id=id,project=project,reactFile=fn,sourceRepository='https://github.com/'+repo,sourceCommit=sha,sourceLicense='MIT',projectRelativePath=path,datasetPath=dst,licenseName='MIT License',redistribution='source-included-under-upstream-license',sha256=hashlib.sha256(s.encode()).hexdigest())
+  meta=dict(id=id,project=project,vueFile=fn,sourceRepository='https://github.com/'+repo,sourceCommit=sha,sourceLicense='MIT',projectRelativePath=path,datasetPath=dst,licenseName='MIT License',redistribution='source-included-under-upstream-license')
   save(dst,s);save(P(dst).with_name('meta.json'),meta);files.append(meta)
 save('THIRD_PARTY_NOTICES.md',notices);save('selected-files.json',files)
 for pi,ci in [(1,2),(1,3),(5,6),(5,7)]:
- p,c=files[pi-1],files[ci-1];s=src[pi-1];child=src[ci-1];n=c['reactFile'][:-4]
+ p,c=files[pi-1],files[ci-1];s=src[pi-1];child=src[ci-1];n=c['vueFile'][:-4]
  calls=list(re.finditer('<'+n+r'\b[^>]*>(?:</'+n+'>)?',s));call=calls[0].group()
  x=child.split('return (',1)[1].rsplit(')',1)[0].strip()
  if ci==3:
@@ -33,6 +33,6 @@ for pi,ci in [(1,2),(1,3),(5,6),(5,7)]:
  assert s.count(call)==1
  g=s.replace(call,x);id=f'{len(manifest)+1:03}';path=f'decomponentized/samples/{id}/'+p['project']+'__App__inline__'+n+'.jsx'
  m={k:p[k] for k in ['project','sourceRepository','sourceCommit','sourceLicense','licenseName','redistribution']}
- m.update(id=id,generatedFile=path,description='Replace the first '+n+' call only. Other call sites are unchanged.',replaces=dict(parentComponentCall=n,parentImport='./components/'+n,parentSample=p['datasetPath'],inlinedChildSample=c['datasetPath'],parentProjectRelativePath=p['projectRelativePath'],inlinedChildProjectRelativePath=c['projectRelativePath']),originalParentCall=call,originalParentRange=region(src[pi-1],call),hasVFor=False,inlinedRegionInGeneratedFile=region(g,x),referenceJSX=x,generationNotes=['Textual JSX inlining with prop substitution. The original parent path is the compilation context.'])
+ m.update(id=id,generatedFile=path,description='Replace the first '+n+' call only. Other call sites are unchanged.',replaces=dict(parentComponentCall=n,parentImport='./components/'+n,parentSample=p['datasetPath'],inlinedChildSample=c['datasetPath'],parentProjectRelativePath=p['projectRelativePath'],inlinedChildProjectRelativePath=c['projectRelativePath']),originalParentCall=call,hasVFor=False,inlinedRegionInGeneratedFile=region(g,x),generationNotes=['Textual JSX inlining with prop substitution. The original parent path is the compilation context.'])
  save(path,g);save(P(path).with_name('meta.json'),m);manifest.append(m)
 save('decomponentized/manifest.json',manifest)

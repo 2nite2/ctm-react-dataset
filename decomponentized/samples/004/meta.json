@@ -17,18 +17,6 @@
     "inlinedChildProjectRelativePath": "src/components/OperationButton.jsx"
   },
   "originalParentCall": "<OperationButton operation=\"÷\" chooseOperation={actions.chooseOperation}></OperationButton>",
-  "originalParentRange": {
-    "start": {
-      "line": 33,
-      "column": 7,
-      "offset": 1049
-    },
-    "end": {
-      "line": 33,
-      "column": 98,
-      "offset": 1140
-    }
-  },
   "hasVFor": false,
   "inlinedRegionInGeneratedFile": {
     "start": {
@@ -42,7 +30,6 @@
       "offset": 1112
     }
   },
-  "referenceJSX": "<button onClick={() => actions.chooseOperation(\"÷\")}>÷</button>",
   "generationNotes": [
     "Textual JSX inlining with prop substitution. The original parent path is the compilation context."
   ]

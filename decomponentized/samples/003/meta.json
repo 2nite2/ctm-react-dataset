@@ -17,18 +17,6 @@
     "inlinedChildProjectRelativePath": "src/components/DigitButton.jsx"
   },
   "originalParentCall": "<DigitButton digit=\"1\" addDigit={actions.addDigit}></DigitButton>",
-  "originalParentRange": {
-    "start": {
-      "line": 36,
-      "column": 7,
-      "offset": 1168
-    },
-    "end": {
-      "line": 36,
-      "column": 72,
-      "offset": 1233
-    }
-  },
   "hasVFor": false,
   "inlinedRegionInGeneratedFile": {
     "start": {
@@ -42,7 +30,6 @@
       "offset": 1224
     }
   },
-  "referenceJSX": "<button onClick={() => actions.addDigit(\"1\")}>1</button>",
   "generationNotes": [
     "Textual JSX inlining with prop substitution. The original parent path is the compilation context."
   ]

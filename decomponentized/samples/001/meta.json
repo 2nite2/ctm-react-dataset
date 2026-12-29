@@ -17,18 +17,6 @@
     "inlinedChildProjectRelativePath": "reactjs-todolist/src/components/TodoInput.jsx"
   },
   "originalParentCall": "<TodoInput todoValue={todoValue} setTodoValue={setTodoValue} handleAddTodos={handleAddTodos} />",
-  "originalParentRange": {
-    "start": {
-      "line": 51,
-      "column": 7,
-      "offset": 1128
-    },
-    "end": {
-      "line": 51,
-      "column": 102,
-      "offset": 1223
-    }
-  },
   "hasVFor": false,
   "inlinedRegionInGeneratedFile": {
     "start": {
@@ -42,7 +30,6 @@
       "offset": 1394
     }
   },
-  "referenceJSX": "<header>\n            <input value={todoValue} onChange={(e) => {\n                setTodoValue(e.target.value)\n            }} placeholder=\"Enter todo...\" />\n            <button onClick={() => {\n                handleAddTodos(todoValue)\n                setTodoValue('')\n            }}>Add</button>\n        </header>",
   "generationNotes": [
     "Textual JSX inlining with prop substitution. The original parent path is the compilation context."
   ]

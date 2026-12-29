@@ -17,18 +17,6 @@
     "inlinedChildProjectRelativePath": "reactjs-todolist/src/components/TodoList.jsx"
   },
   "originalParentCall": "<TodoList handleEditTodo={handleEditTodo} handleDeleteTodo={handleDeleteTodo} todos={todos} />",
-  "originalParentRange": {
-    "start": {
-      "line": 52,
-      "column": 7,
-      "offset": 1230
-    },
-    "end": {
-      "line": 52,
-      "column": 101,
-      "offset": 1324
-    }
-  },
   "hasVFor": false,
   "inlinedRegionInGeneratedFile": {
     "start": {
@@ -42,7 +30,6 @@
       "offset": 1573
     }
   },
-  "referenceJSX": "<ul className='main'>\n            {todos.map((todo, todoIndex) => {\n                return (\n                    <TodoCard handleEditTodo={handleEditTodo} handleDeleteTodo={handleDeleteTodo} key={todoIndex} index={todoIndex}>\n                        <p>{todo}</p>\n                    </TodoCard>\n                )\n            })}\n        </ul>",
   "generationNotes": [
     "Textual JSX inlining with prop substitution. The original parent path is the compilation context."
   ]

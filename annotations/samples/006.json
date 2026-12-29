@@ -1,7 +1,7 @@
 {
   "id": "006",
   "project": "calculator-in-react",
-  "reactFile": "DigitButton.jsx",
+  "vueFile": "DigitButton.jsx",
   "sourcePath": "raw-react/samples/006/DigitButton.jsx",
   "structure": {
     "ui": {
@@ -20,8 +20,7 @@
               "column": 65,
               "offset": 135
             }
-          },
-          "name": "button"
+          }
         },
         {
           "id": "u2",
@@ -63,8 +62,7 @@
               "column": 2,
               "offset": 143
             }
-          },
-          "name": "module"
+          }
         },
         {
           "id": "s2",
@@ -96,8 +94,7 @@
               "column": 2,
               "offset": 143
             }
-          },
-          "name": "DigitButton"
+          }
         },
         {
           "id": "s4",
@@ -113,8 +110,7 @@
               "column": 47,
               "offset": 46
             }
-          },
-          "name": "addDigit"
+          }
         },
         {
           "id": "s5",
@@ -130,8 +126,7 @@
               "column": 54,
               "offset": 53
             }
-          },
-          "name": "digit"
+          }
         },
         {
           "id": "s6",
@@ -278,22 +273,6 @@
         }
       },
       "ownerId": "u2"
-    },
-    {
-      "id": "a6",
-      "range": {
-        "start": {
-          "line": 3,
-          "column": 10,
-          "offset": 80
-        },
-        "end": {
-          "line": 3,
-          "column": 16,
-          "offset": 86
-        }
-      },
-      "ownerId": "u1"
     }
   ],
   "resources": [],
@@ -313,7 +292,5 @@
       "from": "a5",
       "to": "a4"
     }
-  ],
-  "styleContext": "annotations/styles/calculator.json",
-  "annotationStatus": "independently-human-reviewed"
+  ]
 }

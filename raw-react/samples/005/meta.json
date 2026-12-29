@@ -1,13 +1,12 @@
 {
   "id": "005",
   "project": "calculator-in-react",
-  "reactFile": "App.jsx",
+  "vueFile": "App.jsx",
   "sourceRepository": "https://github.com/Falcowoski/calculator-in-react",
   "sourceCommit": "d4a777cf6848af0001c4d170df125a0d8baffbff",
   "sourceLicense": "MIT",
   "projectRelativePath": "src/App.jsx",
   "datasetPath": "raw-react/samples/005/App.jsx",
   "licenseName": "MIT License",
-  "redistribution": "source-included-under-upstream-license",
-  "sha256": "b2306631a5a441cb35f6aa2d2633414810ca2ae8364f42e1b1f9e7e5b25b5ac0"
+  "redistribution": "source-included-under-upstream-license"
 }

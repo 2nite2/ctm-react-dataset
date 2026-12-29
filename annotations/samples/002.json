@@ -1,7 +1,7 @@
 {
   "id": "002",
   "project": "React-ToDoList",
-  "reactFile": "TodoInput.jsx",
+  "vueFile": "TodoInput.jsx",
   "sourcePath": "raw-react/samples/002/TodoInput.jsx",
   "structure": {
     "ui": {
@@ -20,8 +20,7 @@
               "column": 18,
               "offset": 473
             }
-          },
-          "name": "header"
+          }
         },
         {
           "id": "u2",
@@ -37,8 +36,7 @@
               "column": 46,
               "offset": 315
             }
-          },
-          "name": "input"
+          }
         },
         {
           "id": "u3",
@@ -54,8 +52,7 @@
               "column": 28,
               "offset": 455
             }
-          },
-          "name": "button"
+          }
         },
         {
           "id": "u4",
@@ -105,8 +102,7 @@
               "column": 2,
               "offset": 481
             }
-          },
-          "name": "module"
+          }
         },
         {
           "id": "s2",
@@ -138,8 +134,7 @@
               "column": 18,
               "offset": 17
             }
-          },
-          "name": "useState"
+          }
         },
         {
           "id": "s4",
@@ -171,8 +166,7 @@
               "column": 2,
               "offset": 481
             }
-          },
-          "name": "TodoInput"
+          }
         },
         {
           "id": "s6",
@@ -220,8 +214,7 @@
               "column": 27,
               "offset": 103
             }
-          },
-          "name": "handleAddTodos"
+          }
         },
         {
           "id": "s9",
@@ -237,8 +230,7 @@
               "column": 38,
               "offset": 114
             }
-          },
-          "name": "todoValue"
+          }
         },
         {
           "id": "s10",
@@ -254,8 +246,7 @@
               "column": 52,
               "offset": 128
             }
-          },
-          "name": "setTodoValue"
+          }
         },
         {
           "id": "s11",
@@ -287,8 +278,7 @@
               "column": 50,
               "offset": 218
             }
-          },
-          "name": "e"
+          }
         },
         {
           "id": "s13",
@@ -651,54 +641,6 @@
         }
       },
       "ownerId": "u3"
-    },
-    {
-      "id": "a14",
-      "range": {
-        "start": {
-          "line": 6,
-          "column": 10,
-          "offset": 161
-        },
-        "end": {
-          "line": 6,
-          "column": 16,
-          "offset": 167
-        }
-      },
-      "ownerId": "u1"
-    },
-    {
-      "id": "a15",
-      "range": {
-        "start": {
-          "line": 7,
-          "column": 14,
-          "offset": 182
-        },
-        "end": {
-          "line": 7,
-          "column": 19,
-          "offset": 187
-        }
-      },
-      "ownerId": "u2"
-    },
-    {
-      "id": "a16",
-      "range": {
-        "start": {
-          "line": 10,
-          "column": 14,
-          "offset": 329
-        },
-        "end": {
-          "line": 10,
-          "column": 20,
-          "offset": 335
-        }
-      },
-      "ownerId": "u3"
     }
   ],
   "resources": [
@@ -752,22 +694,17 @@
     {
       "type": "mapping",
       "from": "a11",
-      "to": "a2",
-      "property": "handleAddTodos"
+      "to": "a2"
     },
     {
       "type": "mapping",
       "from": "a5",
-      "to": "a2",
-      "property": "todoValue"
+      "to": "a2"
     },
     {
       "type": "mapping",
       "from": "a7",
-      "to": "a2",
-      "property": "setTodoValue"
+      "to": "a2"
     }
-  ],
-  "styleContext": "annotations/styles/todo.json",
-  "annotationStatus": "independently-human-reviewed"
+  ]
 }

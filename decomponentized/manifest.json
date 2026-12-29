@@ -18,18 +18,6 @@
       "inlinedChildProjectRelativePath": "reactjs-todolist/src/components/TodoInput.jsx"
     },
     "originalParentCall": "<TodoInput todoValue={todoValue} setTodoValue={setTodoValue} handleAddTodos={handleAddTodos} />",
-    "originalParentRange": {
-      "start": {
-        "line": 51,
-        "column": 7,
-        "offset": 1128
-      },
-      "end": {
-        "line": 51,
-        "column": 102,
-        "offset": 1223
-      }
-    },
     "hasVFor": false,
     "inlinedRegionInGeneratedFile": {
       "start": {
@@ -43,7 +31,6 @@
         "offset": 1394
       }
     },
-    "referenceJSX": "<header>\n            <input value={todoValue} onChange={(e) => {\n                setTodoValue(e.target.value)\n            }} placeholder=\"Enter todo...\" />\n            <button onClick={() => {\n                handleAddTodos(todoValue)\n                setTodoValue('')\n            }}>Add</button>\n        </header>",
     "generationNotes": [
       "Textual JSX inlining with prop substitution. The original parent path is the compilation context."
     ]
@@ -67,18 +54,6 @@
       "inlinedChildProjectRelativePath": "reactjs-todolist/src/components/TodoList.jsx"
     },
     "originalParentCall": "<TodoList handleEditTodo={handleEditTodo} handleDeleteTodo={handleDeleteTodo} todos={todos} />",
-    "originalParentRange": {
-      "start": {
-        "line": 52,
-        "column": 7,
-        "offset": 1230
-      },
-      "end": {
-        "line": 52,
-        "column": 101,
-        "offset": 1324
-      }
-    },
     "hasVFor": false,
     "inlinedRegionInGeneratedFile": {
       "start": {
@@ -92,7 +67,6 @@
         "offset": 1573
       }
     },
-    "referenceJSX": "<ul className='main'>\n            {todos.map((todo, todoIndex) => {\n                return (\n                    <TodoCard handleEditTodo={handleEditTodo} handleDeleteTodo={handleDeleteTodo} key={todoIndex} index={todoIndex}>\n                        <p>{todo}</p>\n                    </TodoCard>\n                )\n            })}\n        </ul>",
     "generationNotes": [
       "Textual JSX inlining with prop substitution. The original parent path is the compilation context."
     ]
@@ -116,18 +90,6 @@
       "inlinedChildProjectRelativePath": "src/components/DigitButton.jsx"
     },
     "originalParentCall": "<DigitButton digit=\"1\" addDigit={actions.addDigit}></DigitButton>",
-    "originalParentRange": {
-      "start": {
-        "line": 36,
-        "column": 7,
-        "offset": 1168
-      },
-      "end": {
-        "line": 36,
-        "column": 72,
-        "offset": 1233
-      }
-    },
     "hasVFor": false,
     "inlinedRegionInGeneratedFile": {
       "start": {
@@ -141,7 +103,6 @@
         "offset": 1224
       }
     },
-    "referenceJSX": "<button onClick={() => actions.addDigit(\"1\")}>1</button>",
     "generationNotes": [
       "Textual JSX inlining with prop substitution. The original parent path is the compilation context."
     ]
@@ -165,18 +126,6 @@
       "inlinedChildProjectRelativePath": "src/components/OperationButton.jsx"
     },
     "originalParentCall": "<OperationButton operation=\"÷\" chooseOperation={actions.chooseOperation}></OperationButton>",
-    "originalParentRange": {
-      "start": {
-        "line": 33,
-        "column": 7,
-        "offset": 1049
-      },
-      "end": {
-        "line": 33,
-        "column": 98,
-        "offset": 1140
-      }
-    },
     "hasVFor": false,
     "inlinedRegionInGeneratedFile": {
       "start": {
@@ -190,7 +139,6 @@
         "offset": 1112
       }
     },
-    "referenceJSX": "<button onClick={() => actions.chooseOperation(\"÷\")}>÷</button>",
     "generationNotes": [
       "Textual JSX inlining with prop substitution. The original parent path is the compilation context."
     ]

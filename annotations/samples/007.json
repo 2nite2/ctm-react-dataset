@@ -1,7 +1,7 @@
 {
   "id": "007",
   "project": "calculator-in-react",
-  "reactFile": "OperationButton.jsx",
+  "vueFile": "OperationButton.jsx",
   "sourcePath": "raw-react/samples/007/OperationButton.jsx",
   "structure": {
     "ui": {
@@ -20,8 +20,7 @@
               "column": 80,
               "offset": 165
             }
-          },
-          "name": "button"
+          }
         },
         {
           "id": "u2",
@@ -63,8 +62,7 @@
               "column": 2,
               "offset": 173
             }
-          },
-          "name": "module"
+          }
         },
         {
           "id": "s2",
@@ -96,8 +94,7 @@
               "column": 2,
               "offset": 173
             }
-          },
-          "name": "OperationButton"
+          }
         },
         {
           "id": "s4",
@@ -113,8 +110,7 @@
               "column": 58,
               "offset": 57
             }
-          },
-          "name": "chooseOperation"
+          }
         },
         {
           "id": "s5",
@@ -130,8 +126,7 @@
               "column": 69,
               "offset": 68
             }
-          },
-          "name": "operation"
+          }
         },
         {
           "id": "s6",
@@ -278,22 +273,6 @@
         }
       },
       "ownerId": "u2"
-    },
-    {
-      "id": "a6",
-      "range": {
-        "start": {
-          "line": 3,
-          "column": 10,
-          "offset": 95
-        },
-        "end": {
-          "line": 3,
-          "column": 16,
-          "offset": 101
-        }
-      },
-      "ownerId": "u1"
     }
   ],
   "resources": [],
@@ -313,7 +292,5 @@
       "from": "a5",
       "to": "a4"
     }
-  ],
-  "styleContext": "annotations/styles/calculator.json",
-  "annotationStatus": "independently-human-reviewed"
+  ]
 }

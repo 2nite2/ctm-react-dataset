@@ -1,7 +1,7 @@
 {
   "id": "005",
   "project": "calculator-in-react",
-  "reactFile": "App.jsx",
+  "vueFile": "App.jsx",
   "sourcePath": "raw-react/samples/005/App.jsx",
   "structure": {
     "ui": {
@@ -20,8 +20,7 @@
               "column": 11,
               "offset": 2401
             }
-          },
-          "name": "div"
+          }
         },
         {
           "id": "u2",
@@ -37,8 +36,7 @@
               "column": 13,
               "offset": 893
             }
-          },
-          "name": "div"
+          }
         },
         {
           "id": "u3",
@@ -54,8 +52,7 @@
               "column": 93,
               "offset": 801
             }
-          },
-          "name": "div"
+          }
         },
         {
           "id": "u4",
@@ -103,8 +100,7 @@
               "column": 79,
               "offset": 880
             }
-          },
-          "name": "div"
+          }
         },
         {
           "id": "u7",
@@ -136,8 +132,7 @@
               "column": 71,
               "offset": 985
             }
-          },
-          "name": "button"
+          }
         },
         {
           "id": "u9",
@@ -169,8 +164,7 @@
               "column": 57,
               "offset": 1042
             }
-          },
-          "name": "button"
+          }
         },
         {
           "id": "u11",
@@ -202,8 +196,7 @@
               "column": 98,
               "offset": 1140
             }
-          },
-          "name": "OperationButton"
+          }
         },
         {
           "id": "u13",
@@ -219,8 +212,7 @@
               "column": 72,
               "offset": 1233
             }
-          },
-          "name": "DigitButton"
+          }
         },
         {
           "id": "u14",
@@ -236,8 +228,7 @@
               "column": 72,
               "offset": 1305
             }
-          },
-          "name": "DigitButton"
+          }
         },
         {
           "id": "u15",
@@ -253,8 +244,7 @@
               "column": 72,
               "offset": 1377
             }
-          },
-          "name": "DigitButton"
+          }
         },
         {
           "id": "u16",
@@ -270,8 +260,7 @@
               "column": 98,
               "offset": 1475
             }
-          },
-          "name": "OperationButton"
+          }
         },
         {
           "id": "u17",
@@ -287,8 +276,7 @@
               "column": 72,
               "offset": 1568
             }
-          },
-          "name": "DigitButton"
+          }
         },
         {
           "id": "u18",
@@ -304,8 +292,7 @@
               "column": 72,
               "offset": 1640
             }
-          },
-          "name": "DigitButton"
+          }
         },
         {
           "id": "u19",
@@ -321,8 +308,7 @@
               "column": 72,
               "offset": 1712
             }
-          },
-          "name": "DigitButton"
+          }
         },
         {
           "id": "u20",
@@ -338,8 +324,7 @@
               "column": 98,
               "offset": 1810
             }
-          },
-          "name": "OperationButton"
+          }
         },
         {
           "id": "u21",
@@ -355,8 +340,7 @@
               "column": 72,
               "offset": 1903
             }
-          },
-          "name": "DigitButton"
+          }
         },
         {
           "id": "u22",
@@ -372,8 +356,7 @@
               "column": 72,
               "offset": 1975
             }
-          },
-          "name": "DigitButton"
+          }
         },
         {
           "id": "u23",
@@ -389,8 +372,7 @@
               "column": 72,
               "offset": 2047
             }
-          },
-          "name": "DigitButton"
+          }
         },
         {
           "id": "u24",
@@ -406,8 +388,7 @@
               "column": 98,
               "offset": 2145
             }
-          },
-          "name": "OperationButton"
+          }
         },
         {
           "id": "u25",
@@ -423,8 +404,7 @@
               "column": 72,
               "offset": 2238
             }
-          },
-          "name": "DigitButton"
+          }
         },
         {
           "id": "u26",
@@ -440,8 +420,7 @@
               "column": 72,
               "offset": 2310
             }
-          },
-          "name": "DigitButton"
+          }
         },
         {
           "id": "u27",
@@ -457,8 +436,7 @@
               "column": 73,
               "offset": 2383
             }
-          },
-          "name": "button"
+          }
         },
         {
           "id": "u28",
@@ -604,8 +582,7 @@
               "column": 3,
               "offset": 3971
             }
-          },
-          "name": "module"
+          }
         },
         {
           "id": "s2",
@@ -637,8 +614,7 @@
               "column": 20,
               "offset": 19
             }
-          },
-          "name": "useReducer"
+          }
         },
         {
           "id": "s4",
@@ -670,8 +646,7 @@
               "column": 19,
               "offset": 54
             }
-          },
-          "name": "DigitButton"
+          }
         },
         {
           "id": "s6",
@@ -703,8 +678,7 @@
               "column": 23,
               "offset": 110
             }
-          },
-          "name": "OperationButton"
+          }
         },
         {
           "id": "s8",
@@ -752,8 +726,7 @@
               "column": 9,
               "offset": 177
             }
-          },
-          "name": "A"
+          }
         },
         {
           "id": "s11",
@@ -785,8 +758,7 @@
               "column": 9,
               "offset": 221
             }
-          },
-          "name": "I"
+          }
         },
         {
           "id": "s13",
@@ -818,8 +790,7 @@
               "column": 9,
               "offset": 270
             }
-          },
-          "name": "R"
+          }
         },
         {
           "id": "s15",
@@ -851,8 +822,7 @@
               "column": 2,
               "offset": 2407
             }
-          },
-          "name": "App"
+          }
         },
         {
           "id": "s17",
@@ -900,8 +870,7 @@
               "column": 4,
               "offset": 459
             }
-          },
-          "name": "initialState"
+          }
         },
         {
           "id": "s20",
@@ -917,8 +886,7 @@
               "column": 26,
               "offset": 386
             }
-          },
-          "name": "previousOperand"
+          }
         },
         {
           "id": "s21",
@@ -934,8 +902,7 @@
               "column": 20,
               "offset": 407
             }
-          },
-          "name": "operation"
+          }
         },
         {
           "id": "s22",
@@ -951,8 +918,7 @@
               "column": 25,
               "offset": 433
             }
-          },
-          "name": "currentOperand"
+          }
         },
         {
           "id": "s23",
@@ -968,8 +934,7 @@
               "column": 21,
               "offset": 455
             }
-          },
-          "name": "overwrite"
+          }
         },
         {
           "id": "s24",
@@ -1001,8 +966,7 @@
               "column": 26,
               "offset": 487
             }
-          },
-          "name": "currentOperand"
+          }
         },
         {
           "id": "s26",
@@ -1018,8 +982,7 @@
               "column": 43,
               "offset": 504
             }
-          },
-          "name": "previousOperand"
+          }
         },
         {
           "id": "s27",
@@ -1035,8 +998,7 @@
               "column": 54,
               "offset": 515
             }
-          },
-          "name": "operation"
+          }
         },
         {
           "id": "s28",
@@ -1052,8 +1014,7 @@
               "column": 66,
               "offset": 527
             }
-          },
-          "name": "dispatch"
+          }
         },
         {
           "id": "s29",
@@ -1085,8 +1046,7 @@
               "column": 40,
               "offset": 605
             }
-          },
-          "name": "actions"
+          }
         },
         {
           "id": "s31",
@@ -1150,8 +1110,7 @@
               "column": 3,
               "offset": 2771
             }
-          },
-          "name": "mapDispatch"
+          }
         },
         {
           "id": "s35",
@@ -1167,8 +1126,7 @@
               "column": 30,
               "offset": 2439
             }
-          },
-          "name": "dispatch"
+          }
         },
         {
           "id": "s36",
@@ -1184,8 +1142,7 @@
               "column": 74,
               "offset": 2520
             }
-          },
-          "name": "addDigit"
+          }
         },
         {
           "id": "s37",
@@ -1201,8 +1158,7 @@
               "column": 19,
               "offset": 2465
             }
-          },
-          "name": "digit"
+          }
         },
         {
           "id": "s38",
@@ -1218,8 +1174,7 @@
               "column": 52,
               "offset": 2498
             }
-          },
-          "name": "type"
+          }
         },
         {
           "id": "s39",
@@ -1235,8 +1190,7 @@
               "column": 72,
               "offset": 2518
             }
-          },
-          "name": "payload"
+          }
         },
         {
           "id": "s40",
@@ -1252,8 +1206,7 @@
               "column": 70,
               "offset": 2516
             }
-          },
-          "name": "digit"
+          }
         },
         {
           "id": "s41",
@@ -1269,8 +1222,7 @@
               "column": 96,
               "offset": 2617
             }
-          },
-          "name": "chooseOperation"
+          }
         },
         {
           "id": "s42",
@@ -1286,8 +1238,7 @@
               "column": 30,
               "offset": 2551
             }
-          },
-          "name": "operation"
+          }
         },
         {
           "id": "s43",
@@ -1303,8 +1254,7 @@
               "column": 70,
               "offset": 2591
             }
-          },
-          "name": "type"
+          }
         },
         {
           "id": "s44",
@@ -1320,8 +1270,7 @@
               "column": 94,
               "offset": 2615
             }
-          },
-          "name": "payload"
+          }
         },
         {
           "id": "s45",
@@ -1337,8 +1286,7 @@
               "column": 92,
               "offset": 2613
             }
-          },
-          "name": "operation"
+          }
         },
         {
           "id": "s46",
@@ -1354,8 +1302,7 @@
               "column": 43,
               "offset": 2661
             }
-          },
-          "name": "clear"
+          }
         },
         {
           "id": "s47",
@@ -1371,8 +1318,7 @@
               "column": 40,
               "offset": 2658
             }
-          },
-          "name": "type"
+          }
         },
         {
           "id": "s48",
@@ -1388,8 +1334,7 @@
               "column": 56,
               "offset": 2718
             }
-          },
-          "name": "deleteDigit"
+          }
         },
         {
           "id": "s49",
@@ -1405,8 +1350,7 @@
               "column": 53,
               "offset": 2715
             }
-          },
-          "name": "type"
+          }
         },
         {
           "id": "s50",
@@ -1422,8 +1366,7 @@
               "column": 49,
               "offset": 2768
             }
-          },
-          "name": "evaluate"
+          }
         },
         {
           "id": "s51",
@@ -1439,8 +1382,7 @@
               "column": 46,
               "offset": 2765
             }
-          },
-          "name": "type"
+          }
         },
         {
           "id": "s52",
@@ -1472,8 +1414,7 @@
               "column": 2,
               "offset": 3215
             }
-          },
-          "name": "reducer"
+          }
         },
         {
           "id": "s54",
@@ -1489,8 +1430,7 @@
               "column": 31,
               "offset": 2804
             }
-          },
-          "name": "type"
+          }
         },
         {
           "id": "s55",
@@ -1506,8 +1446,7 @@
               "column": 40,
               "offset": 2813
             }
-          },
-          "name": "payload"
+          }
         },
         {
           "id": "s56",
@@ -1683,8 +1622,7 @@
               "column": 2,
               "offset": 3744
             }
-          },
-          "name": "evaluateFunction"
+          }
         },
         {
           "id": "s67",
@@ -1700,8 +1638,7 @@
               "column": 43,
               "offset": 3260
             }
-          },
-          "name": "currentOperand"
+          }
         },
         {
           "id": "s68",
@@ -1717,8 +1654,7 @@
               "column": 60,
               "offset": 3277
             }
-          },
-          "name": "previousOperand"
+          }
         },
         {
           "id": "s69",
@@ -1734,8 +1670,7 @@
               "column": 71,
               "offset": 3288
             }
-          },
-          "name": "operation"
+          }
         },
         {
           "id": "s70",
@@ -1783,8 +1718,7 @@
               "column": 45,
               "offset": 3338
             }
-          },
-          "name": "current"
+          }
         },
         {
           "id": "s73",
@@ -1816,8 +1750,7 @@
               "column": 47,
               "offset": 3386
             }
-          },
-          "name": "previous"
+          }
         },
         {
           "id": "s75",
@@ -1993,8 +1926,7 @@
               "column": 2,
               "offset": 3970
             }
-          },
-          "name": "formatOperand"
+          }
         },
         {
           "id": "s86",
@@ -2074,8 +2006,7 @@
               "column": 17,
               "offset": 3836
             }
-          },
-          "name": "integer"
+          }
         },
         {
           "id": "s91",
@@ -2091,8 +2022,7 @@
               "column": 26,
               "offset": 3845
             }
-          },
-          "name": "decimal"
+          }
         },
         {
           "id": "s92",
@@ -5311,214 +5241,6 @@
         }
       },
       "ownerId": "s22"
-    },
-    {
-      "id": "a174",
-      "range": {
-        "start": {
-          "line": 22,
-          "column": 6,
-          "offset": 624
-        },
-        "end": {
-          "line": 22,
-          "column": 9,
-          "offset": 627
-        }
-      },
-      "ownerId": "u1"
-    },
-    {
-      "id": "a175",
-      "range": {
-        "start": {
-          "line": 22,
-          "column": 21,
-          "offset": 639
-        },
-        "end": {
-          "line": 22,
-          "column": 36,
-          "offset": 654
-        }
-      },
-      "ownerId": "u1"
-    },
-    {
-      "id": "a176",
-      "range": {
-        "start": {
-          "line": 25,
-          "column": 8,
-          "offset": 685
-        },
-        "end": {
-          "line": 25,
-          "column": 11,
-          "offset": 688
-        }
-      },
-      "ownerId": "u2"
-    },
-    {
-      "id": "a177",
-      "range": {
-        "start": {
-          "line": 25,
-          "column": 23,
-          "offset": 700
-        },
-        "end": {
-          "line": 25,
-          "column": 29,
-          "offset": 706
-        }
-      },
-      "ownerId": "u2"
-    },
-    {
-      "id": "a178",
-      "range": {
-        "start": {
-          "line": 26,
-          "column": 10,
-          "offset": 718
-        },
-        "end": {
-          "line": 26,
-          "column": 13,
-          "offset": 721
-        }
-      },
-      "ownerId": "u3"
-    },
-    {
-      "id": "a179",
-      "range": {
-        "start": {
-          "line": 26,
-          "column": 25,
-          "offset": 733
-        },
-        "end": {
-          "line": 26,
-          "column": 41,
-          "offset": 749
-        }
-      },
-      "ownerId": "u3"
-    },
-    {
-      "id": "a180",
-      "range": {
-        "start": {
-          "line": 27,
-          "column": 10,
-          "offset": 811
-        },
-        "end": {
-          "line": 27,
-          "column": 13,
-          "offset": 814
-        }
-      },
-      "ownerId": "u6"
-    },
-    {
-      "id": "a181",
-      "range": {
-        "start": {
-          "line": 27,
-          "column": 25,
-          "offset": 826
-        },
-        "end": {
-          "line": 27,
-          "column": 40,
-          "offset": 841
-        }
-      },
-      "ownerId": "u6"
-    },
-    {
-      "id": "a182",
-      "range": {
-        "start": {
-          "line": 31,
-          "column": 8,
-          "offset": 922
-        },
-        "end": {
-          "line": 31,
-          "column": 14,
-          "offset": 928
-        }
-      },
-      "ownerId": "u8"
-    },
-    {
-      "id": "a183",
-      "range": {
-        "start": {
-          "line": 31,
-          "column": 26,
-          "offset": 940
-        },
-        "end": {
-          "line": 31,
-          "column": 34,
-          "offset": 948
-        }
-      },
-      "ownerId": "u8"
-    },
-    {
-      "id": "a184",
-      "range": {
-        "start": {
-          "line": 32,
-          "column": 8,
-          "offset": 993
-        },
-        "end": {
-          "line": 32,
-          "column": 14,
-          "offset": 999
-        }
-      },
-      "ownerId": "u10"
-    },
-    {
-      "id": "a185",
-      "range": {
-        "start": {
-          "line": 56,
-          "column": 8,
-          "offset": 2318
-        },
-        "end": {
-          "line": 56,
-          "column": 14,
-          "offset": 2324
-        }
-      },
-      "ownerId": "u27"
-    },
-    {
-      "id": "a186",
-      "range": {
-        "start": {
-          "line": 56,
-          "column": 26,
-          "offset": 2336
-        },
-        "end": {
-          "line": 56,
-          "column": 34,
-          "offset": 2344
-        }
-      },
-      "ownerId": "u27"
     }
   ],
   "resources": [
@@ -6329,7 +6051,5 @@
       "from": "a105",
       "to": "a21"
     }
-  ],
-  "styleContext": "annotations/styles/calculator.json",
-  "annotationStatus": "independently-human-reviewed"
+  ]
 }

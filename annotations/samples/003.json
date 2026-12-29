@@ -1,7 +1,7 @@
 {
   "id": "003",
   "project": "React-ToDoList",
-  "reactFile": "TodoList.jsx",
+  "vueFile": "TodoList.jsx",
   "sourcePath": "raw-react/samples/003/TodoList.jsx",
   "structure": {
     "ui": {
@@ -20,8 +20,7 @@
               "column": 14,
               "offset": 440
             }
-          },
-          "name": "ul"
+          }
         },
         {
           "id": "u2",
@@ -53,8 +52,7 @@
               "column": 32,
               "offset": 392
             }
-          },
-          "name": "TodoCard"
+          }
         },
         {
           "id": "u4",
@@ -70,8 +68,7 @@
               "column": 38,
               "offset": 360
             }
-          },
-          "name": "p"
+          }
         },
         {
           "id": "u5",
@@ -125,8 +122,7 @@
               "column": 1,
               "offset": 449
             }
-          },
-          "name": "module"
+          }
         },
         {
           "id": "s2",
@@ -158,8 +154,7 @@
               "column": 13,
               "offset": 12
             }
-          },
-          "name": "React"
+          }
         },
         {
           "id": "s4",
@@ -191,8 +186,7 @@
               "column": 16,
               "offset": 41
             }
-          },
-          "name": "TodoCard"
+          }
         },
         {
           "id": "s6",
@@ -224,8 +218,7 @@
               "column": 2,
               "offset": 448
             }
-          },
-          "name": "TodoList"
+          }
         },
         {
           "id": "s8",
@@ -273,8 +266,7 @@
               "column": 18,
               "offset": 120
             }
-          },
-          "name": "todos"
+          }
         },
         {
           "id": "s11",
@@ -306,8 +298,7 @@
               "column": 29,
               "offset": 204
             }
-          },
-          "name": "todo"
+          }
         },
         {
           "id": "s13",
@@ -323,8 +314,7 @@
               "column": 40,
               "offset": 215
             }
-          },
-          "name": "todoIndex"
+          }
         },
         {
           "id": "s14",
@@ -663,54 +653,6 @@
         }
       },
       "ownerId": "s12"
-    },
-    {
-      "id": "a16",
-      "range": {
-        "start": {
-          "line": 9,
-          "column": 10,
-          "offset": 155
-        },
-        "end": {
-          "line": 9,
-          "column": 12,
-          "offset": 157
-        }
-      },
-      "ownerId": "u1"
-    },
-    {
-      "id": "a17",
-      "range": {
-        "start": {
-          "line": 9,
-          "column": 24,
-          "offset": 169
-        },
-        "end": {
-          "line": 9,
-          "column": 28,
-          "offset": 173
-        }
-      },
-      "ownerId": "u1"
-    },
-    {
-      "id": "a18",
-      "range": {
-        "start": {
-          "line": 13,
-          "column": 26,
-          "offset": 348
-        },
-        "end": {
-          "line": 13,
-          "column": 27,
-          "offset": 349
-        }
-      },
-      "ownerId": "u4"
     }
   ],
   "resources": [
@@ -784,10 +726,7 @@
     {
       "type": "mapping",
       "from": "a7",
-      "to": "a4",
-      "property": "todos"
+      "to": "a4"
     }
-  ],
-  "styleContext": "annotations/styles/todo.json",
-  "annotationStatus": "independently-human-reviewed"
+  ]
 }

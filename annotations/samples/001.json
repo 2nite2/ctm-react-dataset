@@ -1,7 +1,7 @@
 {
   "id": "001",
   "project": "React-ToDoList",
-  "reactFile": "App.jsx",
+  "vueFile": "App.jsx",
   "sourcePath": "raw-react/samples/001/App.jsx",
   "structure": {
     "ui": {
@@ -36,8 +36,7 @@
               "column": 102,
               "offset": 1223
             }
-          },
-          "name": "TodoInput"
+          }
         },
         {
           "id": "u3",
@@ -53,8 +52,7 @@
               "column": 101,
               "offset": 1324
             }
-          },
-          "name": "TodoList"
+          }
         }
       ],
       "parentEdges": [
@@ -84,8 +82,7 @@
               "column": 1,
               "offset": 1359
             }
-          },
-          "name": "module"
+          }
         },
         {
           "id": "s2",
@@ -117,8 +114,7 @@
               "column": 18,
               "offset": 17
             }
-          },
-          "name": "useState"
+          }
         },
         {
           "id": "s4",
@@ -134,8 +130,7 @@
               "column": 29,
               "offset": 28
             }
-          },
-          "name": "useEffect"
+          }
         },
         {
           "id": "s5",
@@ -167,8 +162,7 @@
               "column": 17,
               "offset": 60
             }
-          },
-          "name": "TodoInput"
+          }
         },
         {
           "id": "s7",
@@ -200,8 +194,7 @@
               "column": 16,
               "offset": 106
             }
-          },
-          "name": "TodoList"
+          }
         },
         {
           "id": "s9",
@@ -233,8 +226,7 @@
               "column": 2,
               "offset": 1338
             }
-          },
-          "name": "App"
+          }
         },
         {
           "id": "s11",
@@ -282,8 +274,7 @@
               "column": 15,
               "offset": 168
             }
-          },
-          "name": "todos"
+          }
         },
         {
           "id": "s14",
@@ -299,8 +290,7 @@
               "column": 25,
               "offset": 178
             }
-          },
-          "name": "setTodos"
+          }
         },
         {
           "id": "s15",
@@ -332,8 +322,7 @@
               "column": 19,
               "offset": 213
             }
-          },
-          "name": "todoValue"
+          }
         },
         {
           "id": "s17",
@@ -349,8 +338,7 @@
               "column": 33,
               "offset": 227
             }
-          },
-          "name": "setTodoValue"
+          }
         },
         {
           "id": "s18",
@@ -382,8 +370,7 @@
               "column": 4,
               "offset": 352
             }
-          },
-          "name": "persistData"
+          }
         },
         {
           "id": "s20",
@@ -431,8 +418,7 @@
               "column": 66,
               "offset": 344
             }
-          },
-          "name": "todos"
+          }
         },
         {
           "id": "s23",
@@ -464,8 +450,7 @@
               "column": 4,
               "offset": 493
             }
-          },
-          "name": "handleAddTodos"
+          }
         },
         {
           "id": "s25",
@@ -513,8 +498,7 @@
               "column": 44,
               "offset": 434
             }
-          },
-          "name": "newTodoList"
+          }
         },
         {
           "id": "s28",
@@ -578,8 +562,7 @@
               "column": 4,
               "offset": 690
             }
-          },
-          "name": "handleDeleteTodo"
+          }
         },
         {
           "id": "s32",
@@ -627,8 +610,7 @@
               "column": 7,
               "offset": 631
             }
-          },
-          "name": "newTodoList"
+          }
         },
         {
           "id": "s35",
@@ -644,8 +626,7 @@
               "column": 43,
               "offset": 574
             }
-          },
-          "name": "todo"
+          }
         },
         {
           "id": "s36",
@@ -661,8 +642,7 @@
               "column": 54,
               "offset": 585
             }
-          },
-          "name": "todoIndex"
+          }
         },
         {
           "id": "s37",
@@ -758,8 +738,7 @@
               "column": 4,
               "offset": 833
             }
-          },
-          "name": "handleEditTodo"
+          }
         },
         {
           "id": "s43",
@@ -807,8 +786,7 @@
               "column": 41,
               "offset": 767
             }
-          },
-          "name": "valueToBeEdited"
+          }
         },
         {
           "id": "s46",
@@ -952,8 +930,7 @@
               "column": 51,
               "offset": 950
             }
-          },
-          "name": "localTodos"
+          }
         },
         {
           "id": "s55",
@@ -2755,7 +2732,5 @@
       "from": "a53",
       "to": "a36"
     }
-  ],
-  "styleContext": "annotations/styles/todo.json",
-  "annotationStatus": "independently-human-reviewed"
+  ]
 }
