@@ -121,6 +121,10 @@
       ],
       "parentEdges": [
         {
+          "parent": "s12",
+          "child": "u1"
+        },
+        {
           "parent": "u1",
           "child": "u2"
         },
@@ -451,7 +455,7 @@
           "child": "s12"
         },
         {
-          "parent": "s12",
+          "parent": "u4",
           "child": "s13"
         },
         {
@@ -459,7 +463,7 @@
           "child": "s14"
         },
         {
-          "parent": "s12",
+          "parent": "u6",
           "child": "s15"
         },
         {
@@ -568,7 +572,7 @@
           "offset": 334
         }
       },
-      "ownerId": "u4"
+      "ownerId": "s14"
     },
     {
       "id": "a7",
@@ -600,7 +604,7 @@
           "offset": 340
         }
       },
-      "ownerId": "u4"
+      "ownerId": "s14"
     },
     {
       "id": "a9",
@@ -632,7 +636,7 @@
           "offset": 531
         }
       },
-      "ownerId": "u6"
+      "ownerId": "s16"
     },
     {
       "id": "a11",
@@ -664,7 +668,7 @@
           "offset": 537
         }
       },
-      "ownerId": "u6"
+      "ownerId": "s16"
     }
   ],
   "resources": [

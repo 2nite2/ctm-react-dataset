@@ -41,6 +41,10 @@
       ],
       "parentEdges": [
         {
+          "parent": "s7",
+          "child": "u1"
+        },
+        {
           "parent": "u1",
           "child": "u2"
         }

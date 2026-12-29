@@ -457,6 +457,10 @@
       ],
       "parentEdges": [
         {
+          "parent": "s31",
+          "child": "u1"
+        },
+        {
           "parent": "u1",
           "child": "u2"
         },
